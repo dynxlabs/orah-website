@@ -3,8 +3,6 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <!-- TEMPORAL: noindex mientras validamos el portado. Quitar al publicar oficialmente. -->
-  <meta name="robots" content="noindex">
   <title>Orah — Reservas que se llenan solas</title>
   <meta name="description" content="Orah convierte tu disponibilidad en reservas confirmadas: sin llamadas, sin planillas, sin horas perdidas. La plataforma de reservas de DYNX Labs.">
   <meta name="theme-color" content="#0e5e68">
@@ -17,7 +15,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Figtree:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="/assets/css/site.css?v=20261128d">
+  <link rel="stylesheet" href="/assets/css/site.css?v=20261201">
   <style>
     /* La app asigna Figtree a --font-sans vía next/font; aquí la definimos nosotros. */
     :root{--font-sans:'Figtree';}
@@ -25,6 +23,77 @@
     button,input,select,textarea{font-family:inherit;}
     [hidden]{display:none !important;}
   </style>
+  <style>
+    /* ===== Legibilidad (impeccable typeset): mínimos por rol para todo el sitio — al publicar va a site.css ===== */
+    .prd-eyebrow, .lp-eyebrow{font-size:12px;letter-spacing:.14em;}
+    .prd-detail-number{font-size:12px;}
+    .prd-detail-status{font-size:12px;}
+    .prd-detail-card p{font-size:14px;}
+    .prd-roadmap-items strong{font-size:16px;}
+    .prd-roadmap-items p{font-size:14px;line-height:1.6;}
+    .prd-roadmap-items span{font-size:11px;}
+    .prd-feature-heading > span{font-size:11px;}
+    .prd-feature p{font-size:13px;}
+    .prd-page-copy > p:not(.prd-page-disclosure){color:var(--ink2);}
+    .prd-page-disclosure{font-size:12px;line-height:1.6;color:var(--ink2);}
+    .prd-demo-note{font-size:12px;color:var(--ink2);}
+    .prd-preview-copy span{font-size:13px;}
+    @media (max-width:600px){.prd-tabs button{font-size:12px;}}
+    .mk-chip-tx b{font-size:14px;}
+    .mk-chip-tx small{font-size:12px;}
+    .ftr-ct{font-size:12px;}
+    @media (min-width:901px){.prd-page-hero .prd-tabs{gap:5px;}.prd-page-hero .prd-tabs button{padding:8px 10px;}}
+    /* Etiqueta "Próximamente" junto al antetítulo de lo que aún no está listo */
+    .soon-row{display:flex;align-items:center;flex-wrap:wrap;gap:10px;}
+    .soon-pill{border-radius:999px;padding:4px 9px;background:color-mix(in srgb,var(--warn) 12%,var(--surface));color:var(--warn);font-size:11px;font-weight:700;letter-spacing:.04em;}
+    /* ===== Polish (impeccable polish) ===== */
+    /* Cortes de línea: títulos equilibrados y párrafos sin palabras sueltas al final */
+    h1, h2, h3, .prd-roadmap-items strong{text-wrap:balance;}
+    p, li{text-wrap:pretty;}
+    .prd-page-disclosure{max-width:54ch;}
+    /* Botón principal en modo oscuro: sombra neutra, sin brillo turquesa */
+    @media (prefers-color-scheme:dark){:root:not([data-theme="light"]) .prd-primary-link{box-shadow:0 10px 22px -12px rgba(0,0,0,.7);}}
+    :root[data-theme="dark"] .prd-primary-link{box-shadow:0 10px 22px -12px rgba(0,0,0,.7);}
+    /* Enlaces de navegación (footer y mega-menú): turquesa visible al pasar el cursor (y con teclado) */
+    :root{--link-hover:#0f7d89;}
+    @media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--link-hover:#4FB3BF;}}
+    :root[data-theme="dark"]{--link-hover:#4FB3BF;}
+    .ftr-links a:hover, .ftr-panel:hover, .ftr-dynx:hover, .ftr-social a:hover,
+    .ftr-links a:focus-visible, .ftr-panel:focus-visible, .ftr-dynx:focus-visible, .ftr-social a:focus-visible{color:var(--link-hover);}
+    .ftr-startcta:focus-visible{color:var(--ink);}
+    .ftr-panel, .ftr-startcta{transition:color .15s ease;}
+    .mm-navbtn:hover, .mm-navbtn.active, .mm-navbtn:focus-visible,
+    .mm-p-link:hover, .mm-s-link:hover, .mm-p-link:focus-visible, .mm-s-link:focus-visible,
+    .mm-res:hover .mm-res-t, .mm-res:focus-visible .mm-res-t, .mm-dlinks a:hover, .mm-dlinks a:focus-visible{color:var(--link-hover);}
+    .mm-res-t, .mm-dlinks a{transition:color .15s ease;}
+    /* Aria: siempre en negrita y con su color (turquesa de "rah" del logo; en claro, versión profunda por contraste) */
+    :root{--aria:#146a75;}
+    @media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--aria:#4FB3BF;}}
+    :root[data-theme="dark"]{--aria:#4FB3BF;}
+    .aria-name{font-weight:700;color:var(--aria);}
+  </style>
+  <style>
+    .sol-section{padding:clamp(76px,10vw,136px) clamp(24px,5vw,72px);background:var(--surface);border-top:1px solid var(--line);}
+    .sol-inner{width:100%;max-width:1200px;margin-inline:auto;}
+    a.prd-detail-card{text-decoration:none;transition:border-color .2s ease,transform .16s var(--ease-out);} 
+    @media (hover:hover){a.prd-detail-card:hover{border-color:var(--acc-text);transform:translateY(-2px);}a.prd-detail-card:hover .prd-detail-status{color:var(--acc-text);}}
+    a.prd-detail-card .prd-detail-status{color:var(--acc-text);font-weight:700;}
+    .sol-aria{margin-top:40px;}
+    .sol-aria-h{color:var(--ink);font-size:14px;font-weight:700;}
+    .sol-aria-p{margin:7px 0 0;color:var(--muted);font-size:13px;line-height:1.6;max-width:580px;}
+    .mk-chip-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:11px;margin-top:16px;}
+    .mk-chip{display:flex;align-items:center;gap:12px;padding:12px 14px;border:1px solid var(--line);border-radius:13px;background:var(--surface);}
+    .mk-chip-ic{width:36px;height:36px;flex:none;display:grid;place-items:center;}
+    .mk-chip-ic img{width:26px;height:26px;display:block;}
+    .mk-chip-tx{min-width:0;display:grid;gap:1px;}
+    .sol-more{margin:30px 0 0;color:var(--muted);font-size:13px;line-height:1.6;}
+    @media (max-width:900px){.mk-chip-grid{grid-template-columns:repeat(2,1fr);}}
+    @media (max-width:560px){.mk-chip-grid{grid-template-columns:1fr;}.sol-section{padding-inline:22px;}}
+  </style>
+  <link rel="alternate" hreflang="es" href="https://useorah.com/"/>
+  <link rel="alternate" hreflang="en" href="https://useorah.com/en/"/>
+  <link rel="alternate" hreflang="pt-br" href="https://useorah.com/pt-br/"/>
+  <link rel="alternate" hreflang="x-default" href="https://useorah.com/"/>
 </head>
 <body>
 
@@ -47,7 +116,7 @@
       <nav class="mm-langsw" id="mm-langsw" aria-label="Idioma" data-i="0">
         <span class="mm-langsw-knob" aria-hidden="true"></span>
         <a href="/" lang="es" hreflang="es" aria-current="true" title="Español">ES</a>
-        <a href="/pt-br/" lang="pt-BR" hreflang="pt-BR" title="Português (Brasil)">PT</a>
+        <a href="/pt-br/" lang="pt-BR" hreflang="pt-br" title="Português (Brasil)">PT</a>
         <a href="/en/" lang="en" hreflang="en" title="English">EN</a>
       </nav>
       <button type="button" class="mm-themesw" id="mm-theme" role="switch" aria-checked="false" aria-label="Modo oscuro" title="Modo oscuro">
@@ -181,8 +250,8 @@
         <article class="prd-feature" id="reservas"><span class="prd-feat-badge"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg></span><div class="prd-feature-heading"><svg class="prd-feat-ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M3 12h18"/><path d="M12 3c2.6 2.6 2.6 15.4 0 18M12 3c-2.6 2.6-2.6 15.4 0 18"/></svg><h3>Reservas online</h3></div><p>Comparte una página pública para que tus clientes exploren servicios y soliciten una hora.</p></article>
         <article class="prd-feature" id="equipo"><span class="prd-feat-badge"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg></span><div class="prd-feature-heading"><svg class="prd-feat-ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="9" cy="8" r="3.3"/><path d="M3.5 20c.6-3.3 2.8-5.2 5.5-5.2S14 16.7 14.5 20"/><path d="M15.5 5.1a3.3 3.3 0 0 1 0 6.3M16 14.9c2.3.4 4 2.2 4.5 5.1"/></svg><h3>Servicios y equipo</h3></div><p>Mantén a mano la oferta de tu negocio y las personas que la atienden. La gestión multi-sucursal aún no está disponible.</p></article>
         <article class="prd-feature" id="reportes"><span class="prd-feat-badge"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg></span><div class="prd-feature-heading"><svg class="prd-feat-ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 20h16"/><path d="M6.5 20v-6M12 20V7M17.5 20v-9"/></svg><h3>Actividad y reportes</h3></div><p>Revisa indicadores de ejemplo para entender cómo se presenta la actividad de la agenda.</p></article>
-        <article class="prd-feature" id="automatizaciones"><div class="prd-feature-heading"><svg class="prd-feat-ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20.5 12a8.5 8.5 0 0 1-12.4 7.5L3.5 21l1.5-4.3A8.5 8.5 0 1 1 20.5 12z"/></svg><h3>Recordatorios por WhatsApp</h3><span>En desarrollo</span></div><p>La integración con WhatsApp está prevista; todavía no está disponible en la demostración actual.</p></article>
-        <article class="prd-feature" id="pagos"><div class="prd-feature-heading"><svg class="prd-feat-ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2.5" y="5.5" width="19" height="13" rx="2.5"/><path d="M2.5 10h19"/></svg><h3>Pagos y anticipos</h3><span>En desarrollo</span></div><p>El cobro de anticipos está en desarrollo; todavía no está disponible en la demostración actual.</p></article>
+        <article class="prd-feature" id="automatizaciones"><div class="prd-feature-heading"><svg class="prd-feat-ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20.5 12a8.5 8.5 0 0 1-12.4 7.5L3.5 21l1.5-4.3A8.5 8.5 0 1 1 20.5 12z"/></svg><h3>Recordatorios por WhatsApp</h3><span>Próximamente</span></div><p>La integración con WhatsApp está prevista; todavía no está disponible en la demostración actual.</p></article>
+        <article class="prd-feature" id="pagos"><div class="prd-feature-heading"><svg class="prd-feat-ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2.5" y="5.5" width="19" height="13" rx="2.5"/><path d="M2.5 10h19"/></svg><h3>Pagos y anticipos</h3><span>Próximamente</span></div><p>El cobro de anticipos está en desarrollo; todavía no está disponible en la demostración actual.</p></article>
       </div>
     </div>
 
@@ -190,6 +259,35 @@
       <a href="#producto" class="prd-primary-link">Conoce el producto <span aria-hidden="true">↗</span></a>
       <a href="#producto" class="prd-secondary-link">Explorar la demostración</a>
     </div>
+  </div>
+</section>
+
+
+<!-- ───────────── Soluciones / Rubros ───────────── -->
+<section class="sol-section" id="rubros" aria-labelledby="sol-heading">
+  <div class="sol-inner">
+    <div class="prd-intro">
+      <span class="prd-eyebrow">SOLUCIONES POR RUBRO</span>
+      <h2 id="sol-heading">Pensado para tu rubro, listo para tu agenda.</h2>
+      <p>De la primera consulta a la cita confirmada. Sin llamadas, sin planillas, sin horas perdidas: Orah se adapta a cómo trabaja tu negocio.</p>
+    </div>
+    <div class="prd-detail-grid">
+      <a class="prd-detail-card" href="/rubros/clinicas-dentales/"><span class="prd-detail-number">01</span><h3>Clínicas y centros dentales</h3><p>Tus pacientes eligen servicio, profesional y hora desde una página de reservas, sin llamadas. Orah ordena la agenda del equipo.</p><span class="prd-detail-status">Ver el rubro →</span></a>
+      <a class="prd-detail-card" href="/rubros/belleza-estetica/"><span class="prd-detail-number">02</span><h3>Belleza, estética y cuidado personal</h3><p>Estética, spa, barberías, peluquerías, uñas y pestañas: tus clientes agendan solos mientras tú atiendes.</p><span class="prd-detail-status">Ver el rubro →</span></a>
+    </div>
+    <div class="sol-aria">
+      <div class="soon-row"><span class="sol-aria-h">Atención conversacional por todos tus canales</span><span class="soon-pill">Próximamente</span></div>
+      <p class="sol-aria-p"><b class="aria-name">Aria</b>, la recepcionista con IA de Orah, responde y toma la reserva en el canal que tu cliente prefiera. Tú activas los que tu negocio necesita.</p>
+      <div class="mk-chip-grid">
+        <div class="mk-chip"><span class="mk-chip-ic"><img src="/assets/brands/whatsapp.svg" alt="" width="26" height="26"/></span><span class="mk-chip-tx"><b>WhatsApp</b><small>Mensajería</small></span></div>
+        <div class="mk-chip"><span class="mk-chip-ic"><img src="/assets/brands/instagram.svg" alt="" width="26" height="26"/></span><span class="mk-chip-tx"><b>Instagram</b><small>Mensajes directos</small></span></div>
+        <div class="mk-chip"><span class="mk-chip-ic"><img src="/assets/brands/telegram.svg" alt="" width="26" height="26"/></span><span class="mk-chip-tx"><b>Telegram</b><small>Mensajería</small></span></div>
+        <div class="mk-chip"><span class="mk-chip-ic"><img src="/assets/brands/messenger.svg" alt="" width="26" height="26"/></span><span class="mk-chip-tx"><b>Facebook Messenger</b><small>Mensajes directos</small></span></div>
+        <div class="mk-chip"><span class="mk-chip-ic"><img src="/assets/brands/chat-web.svg" alt="" width="26" height="26"/></span><span class="mk-chip-tx"><b>Chat web</b><small>En tu propio sitio</small></span></div>
+        <div class="mk-chip"><span class="mk-chip-ic"><img src="/assets/brands/formulario-web.svg" alt="" width="26" height="26"/></span><span class="mk-chip-tx"><b>Formulario web</b><small>En tu propio sitio</small></span></div>
+      </div>
+    </div>
+    <p class="sol-more">Más rubros en camino — servicios profesionales y nuevas verticales se sumarán próximamente.</p>
   </div>
 </section>
 
@@ -209,7 +307,7 @@
         </div>
       </div>
       <div class="ftr-col"><h3 class="ftr-ct">Producto</h3><ul class="ftr-links"><li><a href="#producto">Agenda</a></li><li><a href="#producto">Página de reservas</a></li><li><a href="#producto">Recordatorios por WhatsApp</a></li><li><a href="#producto">Pagos y anticipos</a></li><li><a href="#producto">Equipo y multi-sucursal</a></li><li><a href="#producto">Reportes</a></li></ul></div>
-      <div class="ftr-col"><h3 class="ftr-ct">Rubros</h3><ul class="ftr-links"><li><a href="#producto">Clínicas y dental</a></li><li><a href="#producto">Estética y spa</a></li><li><a href="#producto">Hospedaje</a></li><li><a href="#producto">Barbería y peluquería</a></li><li><a href="#producto">Servicios profesionales</a></li></ul></div>
+      <div class="ftr-col"><h3 class="ftr-ct">Rubros</h3><ul class="ftr-links"><li><a href="/rubros/clinicas-dentales/">Clínicas y centros dentales</a></li><li><a href="/rubros/belleza-estetica/">Belleza y estética</a></li></ul></div>
       <div class="ftr-col"><h3 class="ftr-ct">Recursos</h3><ul class="ftr-links"><li><a href="#recursos">Guías</a></li><li><a href="#recursos">Centro de ayuda</a></li><li><a href="#recursos">Casos de éxito</a></li></ul></div>
       <div class="ftr-col"><h3 class="ftr-ct">Legal</h3><ul class="ftr-links"><li><a href="#privacidad">Privacidad</a></li><li><a href="#terminos">Términos</a></li><li><a href="#cookies">Cookies</a></li></ul></div>
     </div>
@@ -223,7 +321,7 @@
   </div>
 </footer>
 
-<script src="/assets/js/orb.js?v=20261128d" defer></script>
-<script src="/assets/js/site.js?v=20261128d" defer></script>
+<script src="/assets/js/orb.js?v=20261201" defer></script>
+<script src="/assets/js/site.js?v=20261201" defer></script>
 </body>
 </html>

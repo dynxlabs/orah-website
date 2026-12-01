@@ -1,0 +1,410 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Online scheduling for dental clinics and offices | Orah</title>
+  <meta name="description" content="Online scheduling for dental clinics and offices: your patients book consultations and treatments based on each professional&#x27;s real availability.">
+  <meta name="theme-color" content="#0e5e68">
+  <link rel="icon" type="image/svg+xml" href="/assets/icons/logo-square.svg">
+  <link rel="canonical" href="https://useorah.com/en/rubros/clinicas-dentales/">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://useorah.com/en/rubros/clinicas-dentales/">
+  <meta property="og:title" content="Online scheduling for dental clinics and offices | Orah">
+  <meta property="og:description" content="Online scheduling for dental clinics and offices: your patients book consultations and treatments based on each professional&#x27;s real availability.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Figtree:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/assets/css/site.css?v=20261201">
+  <style>
+    :root{--font-sans:'Figtree';}
+    *{box-sizing:border-box;}
+    body{margin:0;font-family:var(--font-sans),system-ui,sans-serif;background:var(--page);color:var(--ink);}
+    button,input,select,textarea{font-family:inherit;}
+    /* El mega-menú es position:fixed (64px); las anclas internas caen debajo de él. */
+    html{scroll-padding-top:80px;}
+    [hidden]{display:none !important;}
+    /* Páginas de rubro: ambas columnas del hero parten arriba */
+    .prd-page-hero-inner{align-items:start;}
+    /* Aria: siempre en negrita y con su color (turquesa de "rah" del logo; en claro, versión profunda por contraste) */
+    :root{--aria:#146a75;}
+    @media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--aria:#4FB3BF;}}
+    :root[data-theme="dark"]{--aria:#4FB3BF;}
+    .aria-name{font-weight:700;color:var(--aria);}
+    /* Estado "En desarrollo": pastilla ámbar (mismo patrón que .prd-feature-heading > span de la landing) */
+    .prd-detail-status.rb-dev{align-self:flex-start;border-radius:999px;padding:4px 9px;background:color-mix(in srgb,var(--warn) 12%,var(--surface));color:var(--warn);}
+    #demo{scroll-margin-top:96px;}
+    #especialidades .prd-detail-card{min-height:0;}
+    /* Migas de pan visibles */
+    .rb-crumbs{display:flex;flex-wrap:wrap;align-items:center;gap:7px;margin:0 0 20px;padding:0;list-style:none;color:var(--muted);font-size:13px;}
+    .rb-crumbs a{display:inline-block;padding:5px 0;color:var(--muted);text-decoration:none;transition:color .15s ease;}
+    .rb-crumbs a:hover{color:var(--acc-text);}
+    .rb-crumbs li+li::before{content:"›";margin-right:7px;opacity:.6;}
+    .rb-crumbs [aria-current]{color:var(--ink2);font-weight:600;}
+    /* Layout (impeccable layout): ritmo de fondos alternados, títulos que acompañan a su lista, densidad móvil */
+    #problemas, #como-funciona{background:var(--surface);border-top:1px solid var(--line);}
+    #especialidades{background:var(--page);}
+    .prd-roadmap-inner{align-items:start;}
+    @media (min-width:901px){.prd-roadmap-inner > div:first-child{position:sticky;top:104px;}}
+    @media (max-width:600px){
+      .prd-page-hero{padding-top:96px;}
+      .prd-detail-card{min-height:0;}
+      .prd-detail-card h3{margin-top:14px;}
+      .prd-detail-card p{margin-bottom:14px;}
+    }
+    /* Títulos internos de la demo sin rango de título (mismo aspecto que h5/h6 de site.css) */
+    .prd-ag-grp .prd-h5{margin:0 0 6px;display:flex;justify-content:space-between;align-items:baseline;gap:6px;color:var(--ink);font-size:9px;font-weight:700;}
+    .prd-ag-grp .prd-h5 span{color:var(--muted);font-size:7.5px;font-weight:600;letter-spacing:.02em;}
+    .prd-rp-box .prd-h6{margin:0 0 9px;display:flex;align-items:baseline;justify-content:space-between;gap:8px;font-size:9.5px;font-weight:700;}
+    .prd-rp-box .prd-h6 span{color:var(--muted);font-size:8px;font-weight:600;}
+    /* ===== Legibilidad (impeccable typeset): mínimos por rol para todo el sitio — al publicar va a site.css ===== */
+    .prd-eyebrow, .lp-eyebrow{font-size:12px;letter-spacing:.14em;}
+    .prd-detail-number{font-size:12px;}
+    .prd-detail-status{font-size:12px;}
+    .prd-detail-card p{font-size:14px;}
+    .prd-roadmap-items strong{font-size:16px;}
+    .prd-roadmap-items p{font-size:14px;line-height:1.6;}
+    .prd-roadmap-items span{font-size:11px;}
+    .prd-feature-heading > span{font-size:11px;}
+    .prd-feature p{font-size:13px;}
+    .prd-page-copy > p:not(.prd-page-disclosure){color:var(--ink2);}
+    .prd-page-disclosure{font-size:12px;line-height:1.6;color:var(--ink2);}
+    .prd-demo-note{font-size:12px;color:var(--ink2);}
+    .prd-preview-copy span{font-size:13px;}
+    @media (max-width:600px){.prd-tabs button{font-size:12px;}}
+    .mk-chip-tx b{font-size:14px;}
+    .mk-chip-tx small{font-size:12px;}
+    .ftr-ct{font-size:12px;}
+    @media (min-width:901px){.prd-page-hero .prd-tabs{gap:5px;}.prd-page-hero .prd-tabs button{padding:8px 10px;}}
+    /* Etiqueta "Próximamente" junto al antetítulo de lo que aún no está listo */
+    .soon-row{display:flex;align-items:center;flex-wrap:wrap;gap:10px;}
+    .soon-pill{border-radius:999px;padding:4px 9px;background:color-mix(in srgb,var(--warn) 12%,var(--surface));color:var(--warn);font-size:11px;font-weight:700;letter-spacing:.04em;}
+    /* ===== Polish (impeccable polish) ===== */
+    /* Cortes de línea: títulos equilibrados y párrafos sin palabras sueltas al final */
+    h1, h2, h3, .prd-roadmap-items strong{text-wrap:balance;}
+    p, li{text-wrap:pretty;}
+    .prd-page-disclosure{max-width:54ch;}
+    /* Botón principal en modo oscuro: sombra neutra, sin brillo turquesa */
+    @media (prefers-color-scheme:dark){:root:not([data-theme="light"]) .prd-primary-link{box-shadow:0 10px 22px -12px rgba(0,0,0,.7);}}
+    :root[data-theme="dark"] .prd-primary-link{box-shadow:0 10px 22px -12px rgba(0,0,0,.7);}
+    /* Enlaces de navegación (footer y mega-menú): turquesa visible al pasar el cursor (y con teclado) */
+    :root{--link-hover:#0f7d89;}
+    @media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--link-hover:#4FB3BF;}}
+    :root[data-theme="dark"]{--link-hover:#4FB3BF;}
+    .ftr-links a:hover, .ftr-panel:hover, .ftr-dynx:hover, .ftr-social a:hover,
+    .ftr-links a:focus-visible, .ftr-panel:focus-visible, .ftr-dynx:focus-visible, .ftr-social a:focus-visible{color:var(--link-hover);}
+    .ftr-startcta:focus-visible{color:var(--ink);}
+    .ftr-panel, .ftr-startcta{transition:color .15s ease;}
+    .mm-navbtn:hover, .mm-navbtn.active, .mm-navbtn:focus-visible,
+    .mm-p-link:hover, .mm-s-link:hover, .mm-p-link:focus-visible, .mm-s-link:focus-visible,
+    .mm-res:hover .mm-res-t, .mm-res:focus-visible .mm-res-t, .mm-dlinks a:hover, .mm-dlinks a:focus-visible{color:var(--link-hover);}
+    .mm-res-t, .mm-dlinks a{transition:color .15s ease;}
+
+    /* ===== Aria · reserva multicanal ===== */
+    .mk-aria{padding:clamp(60px,8vw,104px) clamp(24px,5vw,72px);background:color-mix(in srgb,var(--acc) 5%,var(--page));border-top:1px solid var(--line);}
+    .mk-aria-inner{width:100%;max-width:1200px;margin-inline:auto;display:grid;grid-template-columns:1fr .95fr;align-items:center;gap:clamp(32px,5vw,76px);}
+    .mk-aria-copy h2{margin:16px 0 0;max-width:13ch;color:var(--ink);font-size:clamp(30px,3.8vw,46px);font-weight:600;letter-spacing:-.04em;line-height:1.07;}
+    .mk-aria-copy > p{max-width:48ch;margin:18px 0 0;color:var(--muted);font-size:15px;line-height:1.7;}
+    .mk-aria-note{display:inline-flex;align-items:center;gap:9px;margin-top:22px;padding:10px 14px;border:1px dashed color-mix(in srgb,var(--acc) 45%,var(--line));border-radius:11px;color:var(--ink2);font-size:12.5px;font-weight:600;}
+    .mk-aria-note svg{width:16px;height:16px;flex:none;color:var(--acc-text);}
+
+    .mk-chip-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:11px;}
+    .mk-chip{display:flex;align-items:center;gap:12px;padding:13px 14px;border:1px solid var(--line);border-radius:13px;background:var(--surface);}
+    .mk-chip-ic{width:36px;height:36px;flex:none;display:grid;place-items:center;background:none;}
+    .mk-chip-ic svg{width:19px;height:19px;}.mk-chip-ic img{width:34px;height:34px;display:block;}
+    .mk-chip-tx{min-width:0;display:grid;gap:1px;}
+    .mk-chip-tx b{color:var(--ink);font-size:13px;font-weight:700;}
+    .mk-chip-tx small{color:var(--muted);font-size:10px;}
+    @media (max-width:900px){.mk-aria-inner{grid-template-columns:1fr;}}
+    @media (max-width:440px){.mk-chip-grid{grid-template-columns:1fr;}}
+  </style>
+  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Inicio", "item": "https://useorah.com/"}, {"@type": "ListItem", "position": 2, "name": "Rubros", "item": "https://useorah.com/#rubros"}, {"@type": "ListItem", "position": 3, "name": "Clínicas y centros dentales", "item": "https://useorah.com/rubros/clinicas-dentales/"}]}</script>
+  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "¿Cómo agenda un paciente su hora con Orah?", "acceptedAnswer": {"@type": "Answer", "text": "Entra a la página de reservas de la clínica, elige el tratamiento y el profesional, y toma una hora según la disponibilidad real de la agenda. No necesita llamar."}}, {"@type": "Question", "name": "¿Los pacientes pueden reservar por WhatsApp?", "acceptedAnswer": {"@type": "Answer", "text": "Esa función llega próximamente con Aria, la atención conversacional de Orah. Por ahora la reserva se hace desde la página pública de la clínica."}}, {"@type": "Question", "name": "¿Orah reemplaza el criterio del profesional?", "acceptedAnswer": {"@type": "Answer", "text": "No. Orah se ocupa del agendamiento y de la información administrativa, como tratamientos, horarios y disponibilidad. Toda decisión clínica queda en manos de tu equipo."}}, {"@type": "Question", "name": "¿Sirve para una clínica con varios especialistas?", "acceptedAnswer": {"@type": "Answer", "text": "Sí. Cada especialista tiene su propia agenda y sus tratamientos, y el paciente ve solo las horas libres del profesional que elige."}}]}</script>
+  <link rel="alternate" hreflang="es" href="https://useorah.com/rubros/clinicas-dentales/"/>
+  <link rel="alternate" hreflang="en" href="https://useorah.com/en/rubros/clinicas-dentales/"/>
+  <link rel="alternate" hreflang="pt-br" href="https://useorah.com/pt-br/rubros/clinicas-dentales/"/>
+  <link rel="alternate" hreflang="x-default" href="https://useorah.com/rubros/clinicas-dentales/"/>
+</head>
+<body>
+
+<!-- ───────────── Header (mega-menú) — idéntico a la landing ───────────── -->
+<header class="mm" id="mm">
+  <div class="mm-inner">
+    <div class="mm-left">
+      <a href="/en/" class="mm-logo" aria-label="Orah"><img src="/assets/icons/logo.svg" alt="Orah"></a>
+      <nav class="mm-nav" aria-label="Main navigation" id="mm-nav">
+        <button type="button" class="mm-navbtn" data-menu="producto" aria-expanded="false">Product</button>
+        <button type="button" class="mm-navbtn" data-menu="rubros" aria-expanded="false">Industries</button>
+        <button type="button" class="mm-navbtn" data-menu="precios" aria-expanded="false">Pricing</button>
+        <button type="button" class="mm-navbtn" data-menu="recursos" aria-expanded="false">Resources</button>
+      </nav>
+      <button type="button" class="mm-icon mm-search-btn" aria-label="Search" title="Buscar" id="mm-search-open">
+        <svg viewBox="0 0 24 24" fill="none"><circle cx="11" cy="11" r="7" stroke="currentColor"/><path d="m20 20-3.6-3.6" stroke="currentColor" stroke-linecap="round"/></svg>
+      </button>
+    </div>
+    <div class="mm-actions">
+      <nav class="mm-langsw" id="mm-langsw" aria-label="Language" data-i="2">
+        <span class="mm-langsw-knob" aria-hidden="true"></span>
+        <a href="/rubros/clinicas-dentales/" lang="es" hreflang="es" title="Español">ES</a>
+        <a href="/pt-br/rubros/clinicas-dentales/" lang="pt-BR" hreflang="pt-br" title="Português (Brasil)">PT</a>
+        <a href="/en/rubros/clinicas-dentales/" lang="en" hreflang="en" aria-current="true" title="English">EN</a>
+      </nav>
+      <button type="button" class="mm-themesw" id="mm-theme" role="switch" aria-checked="false" aria-label="Dark mode" title="Modo oscuro">
+        <span class="mm-knob" aria-hidden="true">
+          <svg class="mm-sun" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4"/><path d="M12 2.5v2M12 19.5v2M2.5 12h2M19.5 12h2M5.3 5.3l1.4 1.4M17.3 17.3l1.4 1.4M18.7 5.3l-1.4 1.4M6.7 17.3l-1.4 1.4"/></svg>
+          <svg class="mm-moon" viewBox="0 0 24 24"><path d="M20 14.5A8 8 0 1 1 9.5 4a6.5 6.5 0 0 0 10.5 10.5z"/></svg>
+        </span>
+      </button>
+      <button type="button" class="mm-burger" aria-label="Menu" aria-expanded="false" id="mm-burger"><span></span><span></span><span></span></button>
+    </div>
+  </div>
+
+  <!-- Mega-panel -->
+  <div class="mm-mega" id="mm-mega">
+    <div class="mm-mega-inner" id="mm-mega-inner"></div>
+  </div>
+</header>
+<div class="mm-backdrop" id="mm-backdrop" hidden></div>
+
+<!-- Drawer móvil -->
+<div class="mm-drawer" id="mm-drawer"></div>
+
+<!-- Buscador -->
+<div class="mm-search" id="mm-search" hidden>
+  <div class="mm-search-box">
+    <div class="mm-search-top">
+      <svg viewBox="0 0 24 24" fill="none"><circle cx="11" cy="11" r="7" stroke="currentColor"/><path d="m20 20-3.6-3.6" stroke="currentColor" stroke-linecap="round"/></svg>
+      <input id="mm-search-input" placeholder="Buscar en Orah…" aria-label="Search Orah">
+      <button type="button" class="mm-esc" id="mm-search-close">Esc</button>
+    </div>
+    <div class="mm-results" id="mm-results"></div>
+  </div>
+</div>
+
+<div class="prd-page">
+
+  <main>
+    <section class="prd-page-hero" aria-labelledby="prd-title">
+      <div class="prd-page-hero-inner">
+        <div class="prd-page-copy">
+          <ol class="rb-crumbs" aria-label="Ruta de navegación">
+            <li><a href="/en/">Inicio</a></li>
+            <li><a href="/en/#rubros">Industries</a></li>
+            <li><span aria-current="page">Dental clinics and offices</span></li>
+          </ol>
+          <span class="prd-eyebrow">DENTAL CLINICS AND OFFICES</span>
+          <h1 id="prd-title">Online scheduling for dental clinics and offices.</h1>
+          <p>Simplify appointment management and let your patients book consultations and treatments without calls or waiting. Orah manages your clinic’s real availability to optimize the schedule and deliver more efficient care.</p>
+          <div class="prd-page-actions">
+            <a class="prd-primary-link" href="#demo">Explore the demo <span aria-hidden="true">↗</span></a>
+            <a class="prd-secondary-link" href="#problemas">What it solves for your clinic ↓</a>
+          </div>
+          <p class="prd-page-disclosure">Interface demo with sample data. Conversational support with <b class="aria-name">Aria</b>, appointment reminders and payments are coming soon. Orah handles administrative clinic information, not clinical guidance.</p>
+        </div>
+
+      <div class="prd-preview" id="demo">
+        <div class="prd-tabs" role="group" aria-label="Explore product views" id="prd-tabs">
+          <button type="button" aria-pressed="true" data-view="agenda">Schedule</button>
+          <button type="button" aria-pressed="false" data-view="reservas">Online bookings</button>
+          <button type="button" aria-pressed="false" data-view="gestion">Management</button>
+          <button type="button" aria-pressed="false" data-view="reportes">Reports</button>
+          <button type="button" aria-pressed="false" data-view="recordatorios">Reminders</button>
+          <button type="button" aria-pressed="false" data-view="pagos">Payments</button>
+        </div>
+        <div class="prd-window" role="img" aria-label="Demo view" id="prd-window">
+          <div class="prd-windowbar" aria-hidden="true"><i></i><i></i><i></i><span>orah.app</span></div>
+          <div class="prd-screen prd-screen-agenda" id="prd-screen">
+            <div class="prd-screen-head"><span>Sonrisa Clinic</span><b id="prd-screen-title">Schedule</b></div>
+            <div id="prd-screen-body">
+              <div class="prd-ag" aria-hidden="true">
+                <aside class="prd-ag-side">
+                  <div class="prd-ag-month">November<small>2026</small></div>
+                  <div class="prd-ag-grp"><div class="prd-h5">Services<span>This week</span></div>
+                    <div class="prd-ag-row"><i class="sq c-con"></i>General consultation<b>6</b></div>
+                    <div class="prd-ag-row"><i class="sq c-lim"></i>Dental cleaning<b>5</b></div>
+                    <div class="prd-ag-row"><i class="sq c-bla"></i>Whitening<b>4</b></div>
+                  </div>
+                  <div class="prd-ag-grp"><div class="prd-h5">Professionals</div>
+                    <div class="prd-ag-row"><i class="av">AR</i>Dr. Ana Rivas<b>10</b></div>
+                    <div class="prd-ag-row"><i class="av alt">LF</i>Dr. Luis Fuentes<b>5</b></div>
+                  </div>
+                </aside>
+                <div class="prd-ag-cal">
+                  <div class="prd-ag-wkh"><span></span><span>Mon 23</span><span>Tue 24</span><span>Wed 25</span><span class="on">Thu 26</span><span>Fri 27</span></div>
+                  <div class="prd-ag-grid">
+                    <span class="todaycol" style="grid-column:5;grid-row:1/4"></span>
+                    <span class="hr" style="grid-row:1">09</span><span class="hr" style="grid-row:2">11</span><span class="hr" style="grid-row:3">13</span>
+                    <span class="ev c-lim" style="grid-column:2;grid-row:1">09:00</span>
+                    <span class="ev c-con" style="grid-column:2;grid-row:2">11:00</span>
+                    <span class="ev c-con" style="grid-column:3;grid-row:1">08:30</span>
+                    <span class="ev c-lim" style="grid-column:3;grid-row:2">10:00</span>
+                    <span class="ev c-bla" style="grid-column:4;grid-row:2">09:30</span>
+                    <span class="ev c-bla" style="grid-column:5;grid-row:1">08:00</span>
+                    <span class="ev c-con" style="grid-column:5;grid-row:3">12:00</span>
+                    <span class="ev c-lim" style="grid-column:6;grid-row:1">10:00</span>
+                    <span class="ev c-bla" style="grid-column:6;grid-row:2">11:00</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="prd-preview-copy" aria-live="polite">
+          <strong id="prd-copy-title">Your week, at a glance</strong>
+          <span id="prd-copy-detail">Bookings organized by day and professional.</span>
+        </div>
+        <p class="prd-demo-note">Illustrative view · demo with sample data</p>
+      </div>
+      </div>
+    </section>
+
+    <section class="prd-roadmap" id="problemas" aria-labelledby="problemas-t">
+      <div class="prd-content-width prd-roadmap-inner">
+        <div>
+          <span class="prd-eyebrow">WHAT IT SOLVES FOR YOUR CLINIC</span>
+          <h2 id="problemas-t">What eats up your clinic’s time today.</h2>
+          <p>From the phone that never stops to the slots that stay empty: these are the scheduling problems Orah helps put in order.</p>
+        </div>
+        <div class="prd-roadmap-items">
+          <div><strong>Constant interruptions</strong><p>Calls and messages break patient care and the front-desk team’s work.</p></div>
+          <div><strong>Patients lost to delay</strong><p>Someone who doesn’t get a quick reply usually books at another clinic.</p></div>
+          <div><strong>Appointments split across channels</strong><p>Phone, WhatsApp and social end up in parallel schedules. <b class="aria-name">Aria</b> brings them into one (coming soon).</p></div>
+          <div><strong>Admin hours spent coordinating</strong><p>Confirming and rescheduling by hand eats time that could go to patients.</p></div>
+          <div><strong>Requests outside business hours</strong><p>What arrives at night or on the weekend waits until the next business day.</p></div>
+        </div>
+      </div>
+    </section>
+    <section class="prd-capabilities" id="especialidades" aria-labelledby="especialidades-t">
+      <div class="prd-content-width">
+        <div class="prd-section-heading">
+          <span class="prd-eyebrow">FOR EVERY KIND OF CLINIC</span>
+          <h2 id="especialidades-t">A schedule for every specialty in your clinic.</h2>
+          <p>From online dental scheduling to medical consultation bookings: Orah adapts to your center’s treatments and professionals.</p>
+        </div>
+        <div class="prd-detail-grid">
+          <article class="prd-detail-card"><span class="prd-detail-number">01</span><h3>General dentistry</h3><p>Check-ups, cleanings and routine treatments with online dental scheduling that respects each dentist’s availability.</p></article>
+          <article class="prd-detail-card"><span class="prd-detail-number">02</span><h3>Orthodontics</h3><p>Online orthodontic appointments for fittings and periodic check-ups, at times the patient picks without calling.</p></article>
+          <article class="prd-detail-card"><span class="prd-detail-number">03</span><h3>Endodontics and specialties</h3><p>A dental scheduling system that books long treatments with the right duration and the indicated specialist.</p></article>
+          <article class="prd-detail-card"><span class="prd-detail-number">04</span><h3>Dental aesthetics</h3><p>Whitening and aesthetic treatments on an online schedule for dental offices, with duration and professional in view.</p></article>
+          <article class="prd-detail-card"><span class="prd-detail-number">05</span><h3>Medical consultations</h3><p>Medical consultation bookings on each doctor’s or specialist’s own schedule, so the patient books in minutes.</p></article>
+          <article class="prd-detail-card"><span class="prd-detail-number">06</span><h3>Centers with several specialists</h3><p>A medical appointment system that coordinates different professionals and rooms in a single schedule, with no overlaps.</p></article>
+        </div>
+      </div>
+    </section>
+    <section class="prd-roadmap" id="como-funciona" aria-labelledby="como-funciona-t">
+      <div class="prd-content-width prd-roadmap-inner">
+        <div>
+          <span class="prd-eyebrow">HOW A PATIENT BOOKS</span>
+          <h2 id="como-funciona-t">From the clinic’s page to the appointment on the schedule.</h2>
+          <p>This is how a patient books with Orah today, no calls and based on your team’s real availability.</p>
+          <div class="prd-actions"><a class="prd-primary-link" href="#demo">Explore the demo <span aria-hidden="true">↗</span></a><a class="prd-secondary-link" href="https://wa.me/56984657801?text=Hola%2C%20quiero%20conocer%20Orah%20para%20mi%20cl%C3%ADnica." target="_blank" rel="noopener noreferrer">Talk to the team <span aria-hidden="true">↗</span></a></div>
+        </div>
+        <div class="prd-roadmap-items">
+          <div><strong>1. Open the booking page</strong><p>They arrive from the clinic’s website, its social profiles or a link sent in a message.</p></div>
+          <div><strong>2. Choose the treatment</strong><p>They review the available consultations and treatments, each with its duration.</p></div>
+          <div><strong>3. Pick the professional</strong><p>They select their dentist or specialist, or take the first free slot with anyone.</p></div>
+          <div><strong>4. Take an open slot</strong><p>Only the times actually free on the clinic’s schedule show up.</p></div>
+          <div><strong>5. Leave their details</strong><p>Name, phone and email so the clinic can reach them.</p></div>
+          <div><strong>6. The appointment lands on the schedule</strong><p>The booking appears on the professional’s schedule without the front desk writing it down.</p></div>
+        </div>
+      </div>
+    </section>
+    <section class="mk-aria" id="aria" aria-labelledby="aria-t">
+      <div class="mk-aria-inner">
+        <div class="mk-aria-copy">
+          <div class="soon-row"><span class="prd-eyebrow">AI PATIENT SUPPORT</span><span class="soon-pill">Coming soon</span></div>
+          <h2 id="aria-t">Appointment automation for clinics, on each patient’s channel.</h2>
+          <p>With <b class="aria-name">Aria</b>, Orah’s AI receptionist, patients check services and availability and book their consultations through WhatsApp, Instagram, Messenger, Telegram, web chat or a form, without switching platforms.</p>
+          <span class="mk-aria-note">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 5h10M17 5h4M3 12h5M12 12h9M3 19h1.5M8.5 19H21"/><rect x="13" y="3" width="4" height="4" rx="1.4"/><rect x="8" y="10" width="4" height="4" rx="1.4"/><rect x="4.5" y="17" width="4" height="4" rx="1.4"/></svg>
+            <span>The clinic chooses which channels to enable based on how its patients reach out.</span>
+          </span>
+        </div>
+        <div class="mk-chip-grid">
+          <div class="mk-chip"><span class="mk-chip-ic"><img src="/assets/brands/whatsapp.svg" alt="" width="19" height="19"/></span><span class="mk-chip-tx"><b>WhatsApp</b><small>Patient inquiries</small></span></div>
+          <div class="mk-chip"><span class="mk-chip-ic"><img src="/assets/brands/instagram.svg" alt="" width="19" height="19"/></span><span class="mk-chip-tx"><b>Instagram</b><small>Messages from the profile</small></span></div>
+          <div class="mk-chip"><span class="mk-chip-ic"><img src="/assets/brands/telegram.svg" alt="" width="19" height="19"/></span><span class="mk-chip-tx"><b>Telegram</b><small>Chat with the clinic</small></span></div>
+          <div class="mk-chip"><span class="mk-chip-ic"><img src="/assets/brands/messenger.svg" alt="" width="19" height="19"/></span><span class="mk-chip-tx"><b>Facebook Messenger</b><small>From the Facebook page</small></span></div>
+          <div class="mk-chip"><span class="mk-chip-ic"><img src="/assets/brands/chat-web.svg" alt="" width="19" height="19"/></span><span class="mk-chip-tx"><b>Web chat</b><small>On the clinic’s site</small></span></div>
+          <div class="mk-chip"><span class="mk-chip-ic"><img src="/assets/brands/formulario-web.svg" alt="" width="34" height="34"/></span><span class="mk-chip-tx"><b>Web form</b><small>Appointment request</small></span></div>
+        </div>
+      </div>
+    </section>
+    <section class="prd-capabilities" id="funciones" aria-labelledby="funciones-t">
+      <div class="prd-content-width">
+        <div class="prd-section-heading">
+          <span class="prd-eyebrow">WHAT ORAH DOES FOR YOUR CLINIC</span>
+          <h2 id="funciones-t">A scheduling system built for clinics.</h2>
+          <p>Clinic bookings, online dental scheduling, each patient’s profile and the practice’s indicators in one place.</p>
+        </div>
+        <div class="prd-detail-grid">
+          <article class="prd-detail-card"><span class="prd-detail-number">01</span><h3>Booking consultations and treatments</h3><p>The patient picks a service, professional and time from the clinic’s booking page, anytime.</p><span class="prd-detail-status">Navigable in the demo</span></article>
+          <article class="prd-detail-card"><span class="prd-detail-number">02</span><h3>Schedule by professional and room</h3><p>Each dentist or specialist with their day’s schedule; the front desk sees instantly which slots are free.</p><span class="prd-detail-status">Available in the demo</span></article>
+          <article class="prd-detail-card"><span class="prd-detail-number">03</span><h3>Treatment catalog</h3><p>Publish your treatments with their duration and who performs them. It’s administrative information: Orah gives no clinical guidance.</p><span class="prd-detail-status">Available in the demo</span></article>
+          <article class="prd-detail-card"><span class="prd-detail-number">04</span><h3>Patient scheduling with history</h3><p>Past visits, next appointment, contact details and notes for each patient, one click away.</p><span class="prd-detail-status">Available in the demo</span></article>
+          <article class="prd-detail-card"><span class="prd-detail-number">05</span><h3>Clinic schedule occupancy</h3><p>Consultations per day, most-requested treatments and estimated revenue to plan the week.</p><span class="prd-detail-status">Available in the demo</span></article>
+          <article class="prd-detail-card"><span class="prd-detail-number">06</span><h3>Appointment reminders against no-shows</h3><p>WhatsApp messages so each patient confirms or reschedules their check-up on time.</p><span class="prd-detail-status rb-dev">Coming soon</span></article>
+        </div>
+      </div>
+    </section>
+    <section class="prd-roadmap" id="preguntas" aria-labelledby="preguntas-t">
+      <div class="prd-content-width prd-roadmap-inner">
+        <div>
+          <span class="prd-eyebrow">CLINIC QUESTIONS</span>
+          <h2 id="preguntas-t">Common questions about online dental scheduling.</h2>
+          <p>What clinics and dental offices ask us most before digitizing their appointments.</p>
+          <div class="prd-actions"><a class="prd-primary-link" href="#demo">Explore the demo <span aria-hidden="true">↗</span></a><a class="prd-secondary-link" href="https://wa.me/56984657801?text=Hola%2C%20tengo%20una%20consulta%20sobre%20Orah%20para%20mi%20cl%C3%ADnica." target="_blank" rel="noopener noreferrer">Talk to the team <span aria-hidden="true">↗</span></a></div>
+        </div>
+        <div class="prd-roadmap-items">
+          <div><strong>How does a patient book an appointment with Orah?</strong><p>They go to the clinic’s booking page, choose the treatment and the professional, and take a time based on the schedule’s real availability. No call needed.</p></div>
+          <div><strong>Can patients book through WhatsApp?</strong><p>That feature is coming soon with <b class="aria-name">Aria</b>, Orah’s conversational support. For now, booking happens on the clinic’s public page.</p></div>
+          <div><strong>Does Orah replace the professional’s judgment?</strong><p>No. Orah handles scheduling and administrative information, such as treatments, hours and availability. Every clinical decision stays with your team.</p></div>
+          <div><strong>Does it work for a clinic with several specialists?</strong><p>Yes. Each specialist has their own schedule and treatments, and the patient sees only the free slots of the professional they choose.</p></div>
+        </div>
+      </div>
+    </section>
+    <section class="prd-bottom-cta" aria-labelledby="cta-t">
+      <div class="prd-content-width">
+        <span class="prd-eyebrow">DISCOVER ORAH IN YOUR CLINIC</span>
+        <h2 id="cta-t">Walk through the schedule of a sample dental clinic.</h2>
+        <p>See how consultations, dentists and treatments are organized at Sonrisa Clinic before bringing Orah to your practice.</p>
+        <a class="prd-primary-link" href="#demo">Open demo <span aria-hidden="true">↗</span></a>
+        <a class="prd-secondary-link" href="/en/rubros/belleza-estetica/" style="margin-top:16px;">See the Beauty and aesthetics industry →</a>
+      </div>
+    </section>
+  </main>
+
+  <!-- ───────────── Footer ───────────── -->
+<footer class="ftr" id="contacto">
+  <div class="ftr-inner">
+    <div class="ftr-grid">
+      <div class="ftr-brand">
+        <a href="/en/" class="ftr-logo" aria-label="Orah"><img src="/assets/icons/logo.svg" alt="Orah"></a>
+        <p class="ftr-product">A <a class="ftr-dynx" href="https://dynxlabs.com" target="_blank" rel="noopener noreferrer">DYNX Labs</a> Product</p>
+        <p class="ftr-tag">Book more. Work less. The booking platform by <a class="ftr-dynx" href="https://dynxlabs.com" target="_blank" rel="noopener noreferrer">DYNX Labs</a> so your business fills itself.</p>
+        <div class="ftr-social">
+          <a href="https://www.linkedin.com/company/dynxlabs" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433a2.062 2.062 0 0 1-2.063-2.065 2.064 2.064 0 1 1 2.063 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></svg></a>
+          <a href="https://www.instagram.com/dynx.labs" target="_blank" rel="noopener noreferrer" aria-label="Instagram"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z"/></svg></a>
+          <a href="https://x.com/dynxlabs" target="_blank" rel="noopener noreferrer" aria-label="X"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M18.901 1.153h3.68l-8.04 9.19L24 22.846h-7.406l-5.8-7.584-6.638 7.584H.474l8.6-9.83L0 1.154h7.594l5.243 6.932ZM17.61 20.644h2.039L6.486 3.24H4.298Z"/></svg></a>
+          <a href="https://wa.me/56984657801" target="_blank" rel="noopener noreferrer" aria-label="WhatsApp"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z"/></svg></a>
+        </div>
+      </div>
+      <div class="ftr-col"><h3 class="ftr-ct">Product</h3><ul class="ftr-links"><li><a href="/en/#producto">Schedule</a></li><li><a href="/en/#producto">Booking page</a></li><li><a href="/en/#producto">WhatsApp reminders</a></li><li><a href="/en/#producto">Payments and deposits</a></li><li><a href="/en/#producto">Team and multi-location</a></li><li><a href="/en/#producto">Reports</a></li></ul></div>
+      <div class="ftr-col"><h3 class="ftr-ct">Industries</h3><ul class="ftr-links"><li><a href="/en/rubros/clinicas-dentales/">Dental clinics and offices</a></li><li><a href="/en/rubros/belleza-estetica/">Beauty and aesthetics</a></li></ul></div>
+      <div class="ftr-col"><h3 class="ftr-ct">Resources</h3><ul class="ftr-links"><li><a href="/en/#recursos">Guides</a></li><li><a href="/en/#recursos">Help center</a></li><li><a href="/en/#recursos">Success stories</a></li></ul></div>
+      <div class="ftr-col"><h3 class="ftr-ct">Legal</h3><ul class="ftr-links"><li><a href="/en/#privacidad">Privacy</a></li><li><a href="/en/#terminos">Terms</a></li><li><a href="/en/#cookies">Cookies</a></li></ul></div>
+    </div>
+    <div class="ftr-bottom">
+      <p class="ftr-copy">© 2026 Orah · <a class="ftr-dynx" href="https://dynxlabs.com" target="_blank" rel="noopener noreferrer">DYNX Labs</a>. All rights reserved.</p>
+      <div class="ftr-end">
+        <a class="ftr-panel" href="https://app.useorah.com" rel="noopener">Go to the dashboard ↗</a>
+        <a class="ftr-startcta" href="/en/#producto">See demo ↗</a>
+      </div>
+    </div>
+  </div>
+</footer>
+</div>
+
+<script src="/assets/js/site.en.js?v=20261201" defer></script>
+</body>
+</html>

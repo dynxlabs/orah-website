@@ -19,9 +19,28 @@
 - **Recomendación:** aplicar A + B.
 - Estado: **pendiente** · Prioridad: normal.
 
+### WEB-06 · Lista de espera de Aria (acceso anticipado)
+**Decisión de Arois (2026-11-30):** hacerla **cuando la web esté lista** (no ahora).
+
+- Objetivo: captar negocios interesados en Aria; los números sirven como evidencia de demanda para CORFO e inversionistas.
+- Opción liviana (sin guardar datos en la web): botón "Quiero acceso anticipado a Aria" junto a la etiqueta "Próximamente" de la sección Aria, que abra un correo a `chile@useorah.com` o un WhatsApp.
+- Opción con formulario propio: requiere antes la **política de privacidad de Orah publicada** en el sitio y **CAPTCHA**.
+- Estado: **pendiente (diferido)** · Prioridad: normal.
+
 ---
 
 ## Hecho
+
+### WEB-07 · Publicación trilingüe (ES/EN/PT-BR), sin noindex y sitemap
+**Implementado (2026-12-01).**
+
+- **Español real** desde los mockups aprobados: `site.css` (bloque global de legibilidad, Aria, "Próximamente", polish y hover), `site.js` (Aria resaltada en menú/buscador/demo; menú Rubros = 2 páginas reales; notas "próximamente"; demo de belleza por `html[data-demo="belleza"]`), landing con el hub de rubros, `/producto/` con 6 pestañas, y las páginas `/rubros/clinicas-dentales/` y `/rubros/belleza-estetica/`.
+- **Inglés `/en/`** y **portugués `/pt-br/`**: cada idioma con sus propias páginas (4 c/u) y su `site.<lang>.js`. Traducción por nodo de texto completo; demo localizada (USD/EE.UU. en inglés, BRL/Brasil en portugués). Generadas con un verificador automático que bloquea cualquier español sin traducir: inglés quedó en 0 fugas reales.
+- **hreflang** en las 12 páginas (es/en/pt-br + `x-default`=ES) y **selector de idioma** por página; **`sitemap.xml`** con el formato de dynxlabs.com (una URL por idioma con sus alternativas); `robots.txt` con la línea de Sitemap.
+- **`noindex` quitado** de las 12 páginas: el sitio queda indexable.
+- Verificado a ojo y por DOM: idioma, canónica, hreflang=4, noindex off, selector y demo correctos en los 3 idiomas; 0 errores de consola.
+- **Nota:** las traducciones EN/PT son propias (sin revisión nativa aún); conviene una revisión antes de promocionarlas fuerte. Las páginas `/en/` y `/pt-br/` conservan los slugs `producto`/`rubros/...` para mantener estructura idéntica.
+
 
 ### WEB-02 · Página pública `/producto/` con Aria multicanal
 **Aprobado e implementado (2026-11-27).**

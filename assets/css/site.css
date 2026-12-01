@@ -560,3 +560,53 @@ svg {
 .mm-themesw[aria-checked="true"] .mm-sun{opacity:0;}
 .mm-themesw[aria-checked="true"] .mm-moon{opacity:1;}
 @media (prefers-reduced-motion:reduce){.mm-knob,.mm-themesw{transition:none;}}
+
+/* ======================= Publicación 2026-12-01 (sitio) ======================= */
+/* ===== Legibilidad (impeccable typeset): mínimos por rol para todo el sitio — al publicar va a site.css ===== */
+.prd-eyebrow, .lp-eyebrow{font-size:12px;letter-spacing:.14em;}
+.prd-detail-number{font-size:12px;}
+.prd-detail-status{font-size:12px;}
+.prd-detail-card p{font-size:14px;}
+.prd-roadmap-items strong{font-size:16px;}
+.prd-roadmap-items p{font-size:14px;line-height:1.6;}
+.prd-roadmap-items span{font-size:11px;}
+.prd-feature-heading > span{font-size:11px;}
+.prd-feature p{font-size:13px;}
+.prd-page-copy > p:not(.prd-page-disclosure){color:var(--ink2);}
+.prd-page-disclosure{font-size:12px;line-height:1.6;color:var(--ink2);}
+.prd-demo-note{font-size:12px;color:var(--ink2);}
+.prd-preview-copy span{font-size:13px;}
+@media (max-width:600px){.prd-tabs button{font-size:12px;}}
+.mk-chip-tx b{font-size:14px;}
+.mk-chip-tx small{font-size:12px;}
+.ftr-ct{font-size:12px;}
+@media (min-width:901px){.prd-page-hero .prd-tabs{gap:5px;}.prd-page-hero .prd-tabs button{padding:8px 10px;}}
+/* Etiqueta "Próximamente" junto al antetítulo de lo que aún no está listo */
+.soon-row{display:flex;align-items:center;flex-wrap:wrap;gap:10px;}
+.soon-pill{border-radius:999px;padding:4px 9px;background:color-mix(in srgb,var(--warn) 12%,var(--surface));color:var(--warn);font-size:11px;font-weight:700;letter-spacing:.04em;}
+/* ===== Polish (impeccable polish) ===== */
+/* Cortes de línea: títulos equilibrados y párrafos sin palabras sueltas al final */
+h1, h2, h3, .prd-roadmap-items strong{text-wrap:balance;}
+p, li{text-wrap:pretty;}
+.prd-page-disclosure{max-width:54ch;}
+/* Botón principal en modo oscuro: sombra neutra, sin brillo turquesa */
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]) .prd-primary-link{box-shadow:0 10px 22px -12px rgba(0,0,0,.7);}}
+:root[data-theme="dark"] .prd-primary-link{box-shadow:0 10px 22px -12px rgba(0,0,0,.7);}
+/* Enlaces de navegación (footer y mega-menú): turquesa visible al pasar el cursor (y con teclado) */
+:root{--link-hover:#0f7d89;}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--link-hover:#4FB3BF;}}
+:root[data-theme="dark"]{--link-hover:#4FB3BF;}
+.ftr-links a:hover, .ftr-panel:hover, .ftr-dynx:hover, .ftr-social a:hover,
+.ftr-links a:focus-visible, .ftr-panel:focus-visible, .ftr-dynx:focus-visible, .ftr-social a:focus-visible{color:var(--link-hover);}
+.ftr-startcta:focus-visible{color:var(--ink);}
+.ftr-panel, .ftr-startcta{transition:color .15s ease;}
+.mm-navbtn:hover, .mm-navbtn.active, .mm-navbtn:focus-visible,
+.mm-p-link:hover, .mm-s-link:hover, .mm-p-link:focus-visible, .mm-s-link:focus-visible,
+.mm-res:hover .mm-res-t, .mm-res:focus-visible .mm-res-t, .mm-dlinks a:hover, .mm-dlinks a:focus-visible{color:var(--link-hover);}
+.mm-res-t, .mm-dlinks a{transition:color .15s ease;}
+
+/* Aria: siempre en negrita y con su color (turquesa de "rah" del logo; en claro, versión profunda) */
+:root{--aria:#146a75;}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--aria:#4FB3BF;}}
+:root[data-theme="dark"]{--aria:#4FB3BF;}
+.aria-name{font-weight:700;color:var(--aria);}

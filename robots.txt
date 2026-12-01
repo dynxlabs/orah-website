@@ -26,4 +26,4 @@ Allow: /
 User-agent: Claude-SearchBot
 Allow: /
 
-# Sitemap: se añadirá al publicar la landing (https://useorah.com/sitemap.xml)
+Sitemap: https://useorah.com/sitemap.xml
