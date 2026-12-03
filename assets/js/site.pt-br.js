@@ -109,10 +109,10 @@
       primary: [{ t: "Clínicas e consultórios odontológicos", href: "/pt-br/rubros/clinicas-dentales/" }, { t: "Beleza e estética", href: "/pt-br/rubros/belleza-estetica/" }],
       sk: "Seu segmento não está aqui?", secondary: [{ t: "Vamos conversar", href: "/pt-br/#contacto", arrow: true }] },
     { id: "precios", label: "Preços", pk: "Planos",
-      primary: [{ t: "Ver planos", href: "/pt-br/#producto" }, { t: "Comparar planos", href: "/pt-br/#producto" }],
-      sk: "Dúvidas", secondary: [{ t: "Perguntas frequentes", href: "/pt-br/#producto", arrow: true }] },
+      primary: [{ t: "Ver planos", href: "/pt-br/#precios" }, { t: "Comparar planos", href: "/pt-br/#precios" }],
+      sk: "Dúvidas", secondary: [{ t: "Perguntas frequentes", href: "/pt-br/#precios", arrow: true }] },
     { id: "recursos", label: "Recursos", pk: "Aprenda",
-      primary: [{ t: "Guias", href: "/pt-br/#recursos" }, { t: "Central de ajuda", href: "/pt-br/#recursos" }, { t: "Casos de sucesso", href: "/pt-br/#recursos" }],
+      primary: [{ t: "Guias", href: "/pt-br/#contacto" }, { t: "Central de ajuda", href: "/pt-br/#contacto" }, { t: "Casos de sucesso", href: "/pt-br/#contacto" }],
       sk: "Suporte", secondary: [{ t: "Contato", href: "/pt-br/#contacto", arrow: true }] },
   ];
   const ARROW = '<svg viewBox="0 0 24 24" fill="none" class="mm-ic"><path d="M5 12h14M13 6l6 6-6 6" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"/></svg>';

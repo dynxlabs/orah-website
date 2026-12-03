@@ -109,10 +109,10 @@
       primary: [{ t: "Clínicas y centros dentales", href: "/rubros/clinicas-dentales/" }, { t: "Belleza y estética", href: "/rubros/belleza-estetica/" }],
       sk: "¿No está tu rubro?", secondary: [{ t: "Hablemos", href: "/#contacto", arrow: true }] },
     { id: "precios", label: "Precios", pk: "Planes",
-      primary: [{ t: "Ver planes", href: "/#producto" }, { t: "Comparar planes", href: "/#producto" }],
-      sk: "Dudas", secondary: [{ t: "Preguntas frecuentes", href: "/#producto", arrow: true }] },
+      primary: [{ t: "Ver planes", href: "/#precios" }, { t: "Comparar planes", href: "/#precios" }],
+      sk: "Dudas", secondary: [{ t: "Preguntas frecuentes", href: "/#precios", arrow: true }] },
     { id: "recursos", label: "Recursos", pk: "Aprende",
-      primary: [{ t: "Guías", href: "/#recursos" }, { t: "Centro de ayuda", href: "/#recursos" }, { t: "Casos de éxito", href: "/#recursos" }],
+      primary: [{ t: "Guías", href: "/#contacto" }, { t: "Centro de ayuda", href: "/#contacto" }, { t: "Casos de éxito", href: "/#contacto" }],
       sk: "Soporte", secondary: [{ t: "Contacto", href: "/#contacto", arrow: true }] },
   ];
   const ARROW = '<svg viewBox="0 0 24 24" fill="none" class="mm-ic"><path d="M5 12h14M13 6l6 6-6 6" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"/></svg>';

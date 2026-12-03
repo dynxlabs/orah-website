@@ -109,10 +109,10 @@
       primary: [{ t: "Dental clinics and offices", href: "/en/rubros/clinicas-dentales/" }, { t: "Beauty and aesthetics", href: "/en/rubros/belleza-estetica/" }],
       sk: "Industry not listed?", secondary: [{ t: "Let's talk", href: "/en/#contacto", arrow: true }] },
     { id: "precios", label: "Pricing", pk: "Plans",
-      primary: [{ t: "See plans", href: "/en/#producto" }, { t: "Compare plans", href: "/en/#producto" }],
-      sk: "Questions", secondary: [{ t: "FAQ", href: "/en/#producto", arrow: true }] },
+      primary: [{ t: "See plans", href: "/en/#precios" }, { t: "Compare plans", href: "/en/#precios" }],
+      sk: "Questions", secondary: [{ t: "FAQ", href: "/en/#precios", arrow: true }] },
     { id: "recursos", label: "Resources", pk: "Learn",
-      primary: [{ t: "Guides", href: "/en/#recursos" }, { t: "Help center", href: "/en/#recursos" }, { t: "Success stories", href: "/en/#recursos" }],
+      primary: [{ t: "Guides", href: "/en/#contacto" }, { t: "Help center", href: "/en/#contacto" }, { t: "Success stories", href: "/en/#contacto" }],
       sk: "Support", secondary: [{ t: "Contact", href: "/en/#contacto", arrow: true }] },
   ];
   const ARROW = '<svg viewBox="0 0 24 24" fill="none" class="mm-ic"><path d="M5 12h14M13 6l6 6-6 6" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"/></svg>';
