@@ -17,7 +17,6 @@
     :root{--font-sans:'Figtree';}
     button,input,select,textarea{font-family:inherit;}
     [hidden]{display:none !important;}
-    /* Enlaces del footer y mega-menú: turquesa visible al pasar el cursor */
     :root{--link-hover:#0f7d89;}
     @media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--link-hover:#4FB3BF;}}
     :root[data-theme="dark"]{--link-hover:#4FB3BF;}
@@ -31,20 +30,19 @@
     .nf{min-height:calc(100vh - 64px);display:flex;align-items:center;justify-content:center;
         padding:120px clamp(24px,5vw,72px);background:var(--page);}
     .nf-row{display:flex;align-items:center;gap:28px;}
-    .nf-code{font-size:clamp(40px,6vw,64px);font-weight:500;letter-spacing:-.03em;line-height:1;color:var(--ink);}
-    .nf-div{width:1px;align-self:stretch;min-height:56px;background:var(--line);}
+    .nf-code{font-size:clamp(40px,6vw,64px);font-weight:600;letter-spacing:-.03em;line-height:1;color:var(--acc-text);}
+    .nf-div{width:1px;align-self:stretch;min-height:56px;background:color-mix(in srgb,var(--ink2) 55%,transparent);}
     .nf-col{display:flex;flex-direction:column;position:relative;min-width:0;}
     .nf-kicker{font-size:14px;font-weight:400;letter-spacing:.02em;color:var(--muted);margin:0 0 8px;}
     .nf-msg{font-size:clamp(20px,2vw,28px);font-weight:400;letter-spacing:-.01em;color:var(--ink);margin:0;}
     @media(max-width:480px){.nf-row{gap:20px}.nf-div{min-height:48px}}
   </style>
-  <link rel="alternate" hreflang="es" href="https://useorah.com/"/>
-  <link rel="alternate" hreflang="en" href="https://useorah.com/en/"/>
-  <link rel="alternate" hreflang="pt-br" href="https://useorah.com/pt-br/"/>
-  <link rel="alternate" hreflang="x-default" href="https://useorah.com/"/>
+  <link rel="alternate" hreflang="es" href="https://useorah.com/404"/>
+  <link rel="alternate" hreflang="en" href="https://useorah.com/en/404"/>
+  <link rel="alternate" hreflang="pt-br" href="https://useorah.com/pt-br/404"/>
+  <link rel="alternate" hreflang="x-default" href="https://useorah.com/404"/>
 </head>
 <body>
-<!-- ───────────── Header (mega-menú) ───────────── -->
 <header class="mm" id="mm">
   <div class="mm-inner">
     <div class="mm-left">
@@ -98,6 +96,7 @@
   </div>
 </div>
 
+<!-- ───────────── Hero ───────────── -->
 
 <!-- ───────────── 404 ───────────── -->
 <main class="nf" id="main-content">
