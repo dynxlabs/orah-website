@@ -96,26 +96,62 @@
     @media (max-width:560px){.mk-chip-grid{grid-template-columns:1fr;}.sol-section{padding-inline:22px;}}
   
     /* ===== Precios ===== */
-    .pri-section{padding:clamp(76px,10vw,136px) clamp(24px,5vw,72px);background:var(--surface);border-top:1px solid var(--line);}
-    .pri-inner{width:100%;max-width:1200px;margin-inline:auto;}
-    .pri-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:20px;margin-top:48px;}
-    .pri-card{border:1px solid var(--line);border-radius:16px;padding:32px 28px;background:var(--page);display:flex;flex-direction:column;position:relative;}
-    .pri-card.pri-pop{border-color:var(--acc);background:var(--page);}
-    .pri-badge{position:absolute;top:-12px;left:50%;transform:translateX(-50%);background:var(--acc);color:#fff;font-size:12px;font-weight:700;padding:4px 14px;border-radius:999px;letter-spacing:.03em;white-space:nowrap;}
-    .pri-card h3{font-size:22px;font-weight:700;color:var(--ink);margin:0;}
-    .pri-card-desc{font-size:14px;color:var(--muted);margin:6px 0 0;line-height:1.5;}
-    .pri-price{margin:24px 0;display:flex;align-items:baseline;gap:4px;}
-    .pri-amt{font-size:clamp(32px,4vw,42px);font-weight:800;color:var(--ink);letter-spacing:-.03em;}
-    .pri-per{font-size:16px;color:var(--muted);font-weight:500;}
-    .pri-feat{list-style:none;padding:0;margin:0 0 28px;flex:1;display:flex;flex-direction:column;gap:10px;}
-    .pri-feat li{font-size:14px;color:var(--ink2);padding-left:22px;position:relative;line-height:1.5;}
-    .pri-feat li::before{content:'✓';position:absolute;left:0;color:var(--acc-text);font-weight:700;font-size:13px;}
-    .pri-cta{display:block;text-align:center;padding:12px 24px;border-radius:10px;font-weight:600;font-size:15px;text-decoration:none;border:1px solid var(--line);color:var(--ink);background:var(--surface);transition:border-color .2s ease,transform .16s ease;}
+    .pri-section{padding:clamp(76px,10vw,136px) clamp(24px,5vw,72px);border-top:1px solid var(--line);}
+    .pri-inner{width:100%;max-width:1280px;margin-inline:auto;}
+    .pri-intro{text-align:center;margin-bottom:48px;}
+    .pri-eyebrow{display:inline-block;font-size:13px;font-weight:700;letter-spacing:.12em;color:var(--acc-text);margin-bottom:12px;}
+    .pri-intro h2{font-size:clamp(28px,4vw,42px);font-weight:800;letter-spacing:-.03em;line-height:1.15;color:var(--ink);margin-bottom:12px;}
+    .pri-intro p{font-size:16px;color:var(--muted);max-width:520px;margin-inline:auto;line-height:1.5;}
+    .pri-toggle-wrap{display:flex;align-items:center;justify-content:center;gap:14px;margin-bottom:44px;}
+    .pri-toggle-label{font-size:14px;font-weight:600;color:var(--muted);cursor:pointer;transition:color .2s;}
+    .pri-toggle-label.active{color:var(--ink);}
+    .pri-toggle{position:relative;width:52px;height:28px;background:var(--line);border-radius:999px;cursor:pointer;border:none;transition:background .25s;}
+    .pri-toggle.on{background:var(--acc);}
+    .pri-toggle::after{content:'';position:absolute;top:3px;left:3px;width:22px;height:22px;border-radius:50%;background:#fff;transition:transform .25s cubic-bezier(.23,1,.32,1);box-shadow:0 1px 3px rgba(0,0,0,.18);}
+    .pri-toggle.on::after{transform:translateX(24px);}
+    .pri-save{font-size:12px;font-weight:700;color:var(--acc-text);background:color-mix(in srgb,var(--acc-text) 10%,transparent);padding:3px 10px;border-radius:999px;letter-spacing:.02em;}
+    .pri-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;}
+    @media(max-width:1080px){.pri-grid{grid-template-columns:repeat(2,1fr);}}
+    @media(max-width:600px){.pri-grid{grid-template-columns:1fr;max-width:400px;margin-inline:auto;}}
+    .pri-card{border:1px solid var(--line);border-radius:16px;padding:28px 24px 24px;background:var(--surface);display:flex;flex-direction:column;position:relative;transition:border-color .2s;}
+    .pri-card:hover{border-color:color-mix(in srgb,var(--acc-text) 40%,var(--line));}
+    .pri-card.pri-pop{border-color:var(--acc-text);border-width:2px;padding:27px 23px 23px;}
+    .pri-badge{position:absolute;top:-13px;left:50%;transform:translateX(-50%);background:var(--acc);color:#fff;font-size:11px;font-weight:700;padding:4px 16px;border-radius:999px;letter-spacing:.06em;white-space:nowrap;text-transform:uppercase;}
+    .pri-card h3{font-size:22px;font-weight:800;color:var(--ink);letter-spacing:-.01em;}
+    .pri-card-desc{font-size:13px;color:var(--muted);margin:4px 0 0;line-height:1.45;min-height:36px;}
+    .pri-price{margin:20px 0 4px;display:flex;align-items:baseline;gap:4px;flex-wrap:wrap;}
+    .pri-amt{font-size:clamp(28px,3.5vw,38px);font-weight:800;color:var(--ink);letter-spacing:-.03em;}
+    .pri-curr{font-size:14px;font-weight:700;color:var(--muted);margin-left:2px;}
+    .pri-per{font-size:14px;color:var(--muted);font-weight:500;}
+    .pri-iva{font-size:12px;color:var(--muted);font-weight:400;}
+    .pri-billing{display:inline-block;font-size:11px;font-weight:700;color:var(--acc-text);background:color-mix(in srgb,var(--acc-text) 10%,transparent);padding:3px 10px;border-radius:999px;margin:6px 0 16px;letter-spacing:.02em;}
+    .pri-channels{display:flex;align-items:center;gap:8px;margin-bottom:16px;padding-bottom:16px;border-bottom:1px solid var(--line);}
+    .pri-ch-icons{display:flex;gap:5px;}
+    .pri-ch-icon{width:22px;height:22px;border-radius:50%;display:flex;align-items:center;justify-content:center;}
+    .pri-ch-icon svg{width:14px;height:14px;}
+    .pri-ch-label{font-size:12px;font-weight:600;color:var(--ink2);line-height:1.3;}
+    .ch-wa{background:#25D366;}.ch-ig{background:linear-gradient(135deg,#f09433,#e6683c,#dc2743,#cc2366,#bc1888);}.ch-tg{background:#229ED9;}.ch-ms{background:#0084FF;}
+    .pri-aria{background:color-mix(in srgb,var(--acc-text) 8%,transparent);border:1px solid color-mix(in srgb,var(--acc-text) 20%,transparent);border-radius:10px;padding:10px 12px;margin-bottom:14px;}
+    .pri-aria-title{font-size:13px;font-weight:700;color:var(--aria);display:flex;align-items:center;gap:5px;}
+    .pri-aria-title .spark{font-size:14px;}
+    .pri-aria-sub{font-size:11px;color:var(--muted);margin-top:2px;line-height:1.4;}
+    .pri-feat{list-style:none;padding:0;margin:0 0 20px;flex:1;display:flex;flex-direction:column;gap:9px;}
+    .pri-feat li{font-size:13px;color:var(--ink2);padding-left:20px;position:relative;line-height:1.45;}
+    .pri-feat li::before{content:'\2713';position:absolute;left:0;color:var(--acc-text);font-weight:700;font-size:12px;}
+    .pri-feat li strong{color:var(--ink);font-weight:700;}
+    .pri-cta{display:block;text-align:center;padding:11px 20px;border-radius:10px;font-weight:600;font-size:14px;text-decoration:none;border:1px solid var(--line);color:var(--ink);background:var(--surface);transition:border-color .2s,transform .16s,background .2s;}
     .pri-cta:hover{border-color:var(--acc-text);transform:translateY(-1px);}
     .pri-pop .pri-cta{background:var(--acc);border-color:var(--acc);color:#fff;}
     .pri-pop .pri-cta:hover{opacity:.9;transform:translateY(-1px);}
-    .pri-note{margin-top:28px;font-size:13px;color:var(--muted);text-align:center;display:flex;align-items:center;justify-content:center;gap:10px;flex-wrap:wrap;}
-    @media(max-width:900px){.pri-grid{grid-template-columns:1fr;max-width:420px;margin-inline:auto;}}
+    .pri-sub-cta{font-size:11px;color:var(--muted);text-align:center;margin-top:8px;line-height:1.4;}
+    .pri-enterprise{display:flex;align-items:center;justify-content:space-between;gap:24px;margin-top:20px;padding:28px 32px;border:1px solid var(--line);border-radius:16px;background:var(--surface);}
+    .pri-ent-left{flex:1;}
+    .pri-ent-left h3{font-size:24px;font-weight:800;color:var(--ink);letter-spacing:-.01em;margin-bottom:6px;}
+    .pri-ent-left p{font-size:14px;color:var(--muted);line-height:1.5;max-width:680px;}
+    .pri-ent-cta{flex-shrink:0;padding:12px 28px;border-radius:10px;font-weight:600;font-size:14px;text-decoration:none;border:1px solid var(--ink);color:var(--ink);background:transparent;transition:all .2s;white-space:nowrap;}
+    .pri-ent-cta:hover{background:var(--ink);color:var(--page);}
+    .pri-note{margin-top:24px;font-size:12px;color:var(--muted);text-align:center;line-height:1.5;}
+    @media(max-width:700px){.pri-enterprise{flex-direction:column;text-align:center;padding:24px 20px;}.pri-ent-left p{max-width:100%;}}
   </style>
   <link rel="alternate" hreflang="es" href="https://useorah.com/"/>
   <link rel="alternate" hreflang="en" href="https://useorah.com/en/"/>
@@ -321,57 +357,197 @@
 <!-- ───────────── Pricing ───────────── -->
 <section class="pri-section" id="precios" aria-labelledby="pri-heading">
   <div class="pri-inner">
-    <div class="prd-intro">
-      <span class="prd-eyebrow">PRICING</span>
+
+    <div class="pri-intro">
+      <span class="pri-eyebrow">PRICING</span>
       <h2 id="pri-heading">A plan for every stage of your business.</h2>
-      <p>No surprises. Pick the plan that fits your operation and scale when you're ready.</p>
+      <p>No surprises. Pick the plan that fits your operation and scale when you’re ready.</p>
     </div>
+
+    <div class="pri-toggle-wrap">
+      <span class="pri-toggle-label" data-period="monthly">Monthly</span>
+      <button class="pri-toggle on" id="priToggle" aria-label="Switch between monthly and annual"></button>
+      <span class="pri-toggle-label active" data-period="annual">Annual</span>
+      <span class="pri-save">-20%</span>
+    </div>
+
     <div class="pri-grid">
+
       <div class="pri-card">
-        <div><h3>Starter</h3><p class="pri-card-desc">Start receiving online bookings.</p></div>
-        <div class="pri-price"><span class="pri-amt">$19</span><span class="pri-per">/mo</span></div>
+        <div>
+          <h3>Core</h3>
+          <p class="pri-card-desc">For professionals starting out who want to centralize their bookings.</p>
+        </div>
+        <div class="pri-price">
+          <span class="pri-amt" data-annual="15" data-monthly="19">$15</span>
+          <span class="pri-curr">USD</span>
+        </div>
+        <span class="pri-iva">/mo</span>
+        <span class="pri-billing" data-annual="Billed annually" data-monthly="Billed monthly">Billed annually</span>
+
+        <div class="pri-channels">
+          <div class="pri-ch-icons">
+            <span class="pri-ch-icon ch-wa"><svg viewBox="0 0 24 24" fill="#fff"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347z"/><path d="M12 2C6.477 2 2 6.477 2 12c0 1.89.525 3.66 1.438 5.168L2 22l4.832-1.438A9.955 9.955 0 0012 22c5.523 0 10-4.477 10-10S17.523 2 12 2zm0 18a8 8 0 01-4.243-1.214l-.252-.149-2.868.852.852-2.868-.149-.252A8 8 0 1112 20z"/></svg></span>
+            <span class="pri-ch-icon ch-ig"><svg viewBox="0 0 24 24" fill="#fff"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zM12 0C8.741 0 8.333.014 7.053.072 2.695.272.273 2.69.073 7.052.014 8.333 0 8.741 0 12c0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98C8.333 23.986 8.741 24 12 24c3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98C15.668.014 15.259 0 12 0zm0 5.838a6.162 6.162 0 100 12.324 6.162 6.162 0 000-12.324zM12 16a4 4 0 110-8 4 4 0 010 8zm6.406-11.845a1.44 1.44 0 100 2.881 1.44 1.44 0 000-2.881z"/></svg></span>
+            <span class="pri-ch-icon ch-tg"><svg viewBox="0 0 24 24" fill="#fff"><path d="M11.944 0A12 12 0 0 0 0 12a12 12 0 0 0 12 12 12 12 0 0 0 12-12A12 12 0 0 0 12 0a12 12 0 0 0-.056 0zm4.962 7.224c.1-.002.321.023.465.14a.506.506 0 0 1 .171.325c.016.093.036.306.02.472-.18 1.898-.962 6.502-1.36 8.627-.168.9-.499 1.201-.82 1.23-.696.065-1.225-.46-1.9-.902-1.056-.693-1.653-1.124-2.678-1.8-1.185-.78-.417-1.21.258-1.91.177-.184 3.247-2.977 3.307-3.23.007-.032.014-.15-.056-.212s-.174-.041-.249-.024c-.106.024-1.793 1.14-5.061 3.345-.479.33-.913.49-1.302.48-.428-.008-1.252-.241-1.865-.44-.752-.245-1.349-.374-1.297-.789.027-.216.325-.437.893-.663 3.498-1.524 5.83-2.529 6.998-3.014 3.332-1.386 4.025-1.627 4.476-1.635z"/></svg></span>
+            <span class="pri-ch-icon ch-ms"><svg viewBox="0 0 24 24" fill="#fff"><path d="M12 2C6.477 2 2 6.145 2 11.243c0 2.908 1.436 5.503 3.682 7.2V22l3.405-1.868c.907.252 1.871.388 2.913.388 5.523 0 10-4.145 10-9.244S17.523 2 12 2zm1.043 12.456l-2.545-2.717L5.5 14.458l5.418-5.75 2.608 2.717 4.935-2.717-5.418 5.748z"/></svg></span>
+          </div>
+          <span class="pri-ch-label">1 channel of your choice</span>
+        </div>
+
         <ul class="pri-feat">
-          <li>1 professional</li>
-          <li>1 location</li>
-          <li>Business calendar</li>
-          <li>Online booking page</li>
+          <li><strong>1 Professional</strong> · 1 Location</li>
+          <li>Individual unified inbox</li>
+          <li>Branded booking page</li>
           <li>Email reminders</li>
           <li>Email support</li>
         </ul>
         <a href="#contacto" class="pri-cta">Get started</a>
+        <p class="pri-sub-cta">Instant activation · Guided setup</p>
       </div>
-      <div class="pri-card pri-pop">
-        <span class="pri-badge">Popular</span>
-        <div><h3>Professional</h3><p class="pri-card-desc">For teams that need more control.</p></div>
-        <div class="pri-price"><span class="pri-amt">$39</span><span class="pri-per">/mo</span></div>
+
+      <div class="pri-card">
+        <div>
+          <h3>Sync</h3>
+          <p class="pri-card-desc">For small teams operating across all their channels.</p>
+        </div>
+        <div class="pri-price">
+          <span class="pri-amt" data-annual="31" data-monthly="39">$31</span>
+          <span class="pri-curr">USD</span>
+        </div>
+        <span class="pri-iva">/mo</span>
+        <span class="pri-billing" data-annual="Billed annually" data-monthly="Billed monthly">Billed annually</span>
+
+        <div class="pri-channels">
+          <div class="pri-ch-icons">
+            <span class="pri-ch-icon ch-wa"><svg viewBox="0 0 24 24" fill="#fff"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347z"/><path d="M12 2C6.477 2 2 6.477 2 12c0 1.89.525 3.66 1.438 5.168L2 22l4.832-1.438A9.955 9.955 0 0012 22c5.523 0 10-4.477 10-10S17.523 2 12 2zm0 18a8 8 0 01-4.243-1.214l-.252-.149-2.868.852.852-2.868-.149-.252A8 8 0 1112 20z"/></svg></span>
+            <span class="pri-ch-icon ch-ig"><svg viewBox="0 0 24 24" fill="#fff"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zM12 0C8.741 0 8.333.014 7.053.072 2.695.272.273 2.69.073 7.052.014 8.333 0 8.741 0 12c0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98C8.333 23.986 8.741 24 12 24c3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98C15.668.014 15.259 0 12 0zm0 5.838a6.162 6.162 0 100 12.324 6.162 6.162 0 000-12.324zM12 16a4 4 0 110-8 4 4 0 010 8zm6.406-11.845a1.44 1.44 0 100 2.881 1.44 1.44 0 000-2.881z"/></svg></span>
+            <span class="pri-ch-icon ch-tg"><svg viewBox="0 0 24 24" fill="#fff"><path d="M11.944 0A12 12 0 0 0 0 12a12 12 0 0 0 12 12 12 12 0 0 0 12-12A12 12 0 0 0 12 0a12 12 0 0 0-.056 0zm4.962 7.224c.1-.002.321.023.465.14a.506.506 0 0 1 .171.325c.016.093.036.306.02.472-.18 1.898-.962 6.502-1.36 8.627-.168.9-.499 1.201-.82 1.23-.696.065-1.225-.46-1.9-.902-1.056-.693-1.653-1.124-2.678-1.8-1.185-.78-.417-1.21.258-1.91.177-.184 3.247-2.977 3.307-3.23.007-.032.014-.15-.056-.212s-.174-.041-.249-.024c-.106.024-1.793 1.14-5.061 3.345-.479.33-.913.49-1.302.48-.428-.008-1.252-.241-1.865-.44-.752-.245-1.349-.374-1.297-.789.027-.216.325-.437.893-.663 3.498-1.524 5.83-2.529 6.998-3.014 3.332-1.386 4.025-1.627 4.476-1.635z"/></svg></span>
+            <span class="pri-ch-icon ch-ms"><svg viewBox="0 0 24 24" fill="#fff"><path d="M12 2C6.477 2 2 6.145 2 11.243c0 2.908 1.436 5.503 3.682 7.2V22l3.405-1.868c.907.252 1.871.388 2.913.388 5.523 0 10-4.145 10-9.244S17.523 2 12 2zm1.043 12.456l-2.545-2.717L5.5 14.458l5.418-5.75 2.608 2.717 4.935-2.717-5.418 5.748z"/></svg></span>
+          </div>
+          <span class="pri-ch-label">All 4 channels included</span>
+        </div>
+
+        <div class="pri-aria">
+          <span class="pri-aria-title"><span class="spark">✦</span> <b class="aria-name">Aria</b> Lite: Quick replies + WA</span>
+        </div>
         <ul class="pri-feat">
-          <li>Up to 5 professionals</li>
-          <li>1 location</li>
-          <li>Everything in Starter</li>
+          <li><strong>Everything in Core</strong>, plus:</li>
+          <li>Up to 3 professionals · 1 Location</li>
+          <li>Shared team inbox</li>
           <li>WhatsApp reminders</li>
+        </ul>
+        <a href="#contacto" class="pri-cta">Get started</a>
+        <p class="pri-sub-cta">Instant activation · Guided setup</p>
+      </div>
+
+      <div class="pri-card pri-pop">
+        <span class="pri-badge">Most recommended</span>
+        <div>
+          <h3>Nexus</h3>
+          <p class="pri-card-desc">For teams that delegate their 24/7 scheduling to AI.</p>
+        </div>
+        <div class="pri-price">
+          <span class="pri-amt" data-annual="55" data-monthly="69">$55</span>
+          <span class="pri-curr">USD</span>
+        </div>
+        <span class="pri-iva">/mo</span>
+        <span class="pri-billing" data-annual="Billed annually" data-monthly="Billed monthly">Billed annually</span>
+
+        <div class="pri-channels">
+          <div class="pri-ch-icons">
+            <span class="pri-ch-icon ch-wa"><svg viewBox="0 0 24 24" fill="#fff"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347z"/><path d="M12 2C6.477 2 2 6.477 2 12c0 1.89.525 3.66 1.438 5.168L2 22l4.832-1.438A9.955 9.955 0 0012 22c5.523 0 10-4.477 10-10S17.523 2 12 2zm0 18a8 8 0 01-4.243-1.214l-.252-.149-2.868.852.852-2.868-.149-.252A8 8 0 1112 20z"/></svg></span>
+            <span class="pri-ch-icon ch-ig"><svg viewBox="0 0 24 24" fill="#fff"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zM12 0C8.741 0 8.333.014 7.053.072 2.695.272.273 2.69.073 7.052.014 8.333 0 8.741 0 12c0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98C8.333 23.986 8.741 24 12 24c3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98C15.668.014 15.259 0 12 0zm0 5.838a6.162 6.162 0 100 12.324 6.162 6.162 0 000-12.324zM12 16a4 4 0 110-8 4 4 0 010 8zm6.406-11.845a1.44 1.44 0 100 2.881 1.44 1.44 0 000-2.881z"/></svg></span>
+            <span class="pri-ch-icon ch-tg"><svg viewBox="0 0 24 24" fill="#fff"><path d="M11.944 0A12 12 0 0 0 0 12a12 12 0 0 0 12 12 12 12 0 0 0 12-12A12 12 0 0 0 12 0a12 12 0 0 0-.056 0zm4.962 7.224c.1-.002.321.023.465.14a.506.506 0 0 1 .171.325c.016.093.036.306.02.472-.18 1.898-.962 6.502-1.36 8.627-.168.9-.499 1.201-.82 1.23-.696.065-1.225-.46-1.9-.902-1.056-.693-1.653-1.124-2.678-1.8-1.185-.78-.417-1.21.258-1.91.177-.184 3.247-2.977 3.307-3.23.007-.032.014-.15-.056-.212s-.174-.041-.249-.024c-.106.024-1.793 1.14-5.061 3.345-.479.33-.913.49-1.302.48-.428-.008-1.252-.241-1.865-.44-.752-.245-1.349-.374-1.297-.789.027-.216.325-.437.893-.663 3.498-1.524 5.83-2.529 6.998-3.014 3.332-1.386 4.025-1.627 4.476-1.635z"/></svg></span>
+            <span class="pri-ch-icon ch-ms"><svg viewBox="0 0 24 24" fill="#fff"><path d="M12 2C6.477 2 2 6.145 2 11.243c0 2.908 1.436 5.503 3.682 7.2V22l3.405-1.868c.907.252 1.871.388 2.913.388 5.523 0 10-4.145 10-9.244S17.523 2 12 2zm1.043 12.456l-2.545-2.717L5.5 14.458l5.418-5.75 2.608 2.717 4.935-2.717-5.418 5.748z"/></svg></span>
+          </div>
+          <span class="pri-ch-label">Full omnichannel</span>
+        </div>
+
+        <div class="pri-aria">
+          <span class="pri-aria-title"><span class="spark">✦</span> <b class="aria-name">Aria</b> — Active AI 24/7</span>
+          <p class="pri-aria-sub">Up to 400 chats/month scheduling across all 4 channels</p>
+        </div>
+        <ul class="pri-feat">
+          <li><strong>Everything in Sync</strong>, plus:</li>
+          <li>Up to 8 professionals · 1 Location</li>
           <li>Online payments and deposits</li>
-          <li>Activity reports</li>
+          <li>Detailed reports</li>
           <li>Priority support</li>
         </ul>
         <a href="#contacto" class="pri-cta">Get started</a>
+        <p class="pri-sub-cta">Instant activation · Guided setup</p>
       </div>
+
       <div class="pri-card">
-        <div><h3>Business</h3><p class="pri-card-desc">For operations with multiple teams and locations.</p></div>
-        <div class="pri-price"><span class="pri-amt">$69</span><span class="pri-per">/mo</span></div>
+        <div>
+          <h3>Quantum</h3>
+          <p class="pri-card-desc">For clinics and high-volume operations.</p>
+        </div>
+        <div class="pri-price">
+          <span class="pri-amt" data-annual="95" data-monthly="119">$95</span>
+          <span class="pri-curr">USD</span>
+        </div>
+        <span class="pri-iva">/mo</span>
+        <span class="pri-billing" data-annual="Billed annually" data-monthly="Billed monthly">Billed annually</span>
+
+        <div class="pri-channels">
+          <div class="pri-ch-icons">
+            <span class="pri-ch-icon ch-wa"><svg viewBox="0 0 24 24" fill="#fff"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347z"/><path d="M12 2C6.477 2 2 6.477 2 12c0 1.89.525 3.66 1.438 5.168L2 22l4.832-1.438A9.955 9.955 0 0012 22c5.523 0 10-4.477 10-10S17.523 2 12 2zm0 18a8 8 0 01-4.243-1.214l-.252-.149-2.868.852.852-2.868-.149-.252A8 8 0 1112 20z"/></svg></span>
+            <span class="pri-ch-icon ch-ig"><svg viewBox="0 0 24 24" fill="#fff"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zM12 0C8.741 0 8.333.014 7.053.072 2.695.272.273 2.69.073 7.052.014 8.333 0 8.741 0 12c0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98C8.333 23.986 8.741 24 12 24c3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98C15.668.014 15.259 0 12 0zm0 5.838a6.162 6.162 0 100 12.324 6.162 6.162 0 000-12.324zM12 16a4 4 0 110-8 4 4 0 010 8zm6.406-11.845a1.44 1.44 0 100 2.881 1.44 1.44 0 000-2.881z"/></svg></span>
+            <span class="pri-ch-icon ch-tg"><svg viewBox="0 0 24 24" fill="#fff"><path d="M11.944 0A12 12 0 0 0 0 12a12 12 0 0 0 12 12 12 12 0 0 0 12-12A12 12 0 0 0 12 0a12 12 0 0 0-.056 0zm4.962 7.224c.1-.002.321.023.465.14a.506.506 0 0 1 .171.325c.016.093.036.306.02.472-.18 1.898-.962 6.502-1.36 8.627-.168.9-.499 1.201-.82 1.23-.696.065-1.225-.46-1.9-.902-1.056-.693-1.653-1.124-2.678-1.8-1.185-.78-.417-1.21.258-1.91.177-.184 3.247-2.977 3.307-3.23.007-.032.014-.15-.056-.212s-.174-.041-.249-.024c-.106.024-1.793 1.14-5.061 3.345-.479.33-.913.49-1.302.48-.428-.008-1.252-.241-1.865-.44-.752-.245-1.349-.374-1.297-.789.027-.216.325-.437.893-.663 3.498-1.524 5.83-2.529 6.998-3.014 3.332-1.386 4.025-1.627 4.476-1.635z"/></svg></span>
+            <span class="pri-ch-icon ch-ms"><svg viewBox="0 0 24 24" fill="#fff"><path d="M12 2C6.477 2 2 6.145 2 11.243c0 2.908 1.436 5.503 3.682 7.2V22l3.405-1.868c.907.252 1.871.388 2.913.388 5.523 0 10-4.145 10-9.244S17.523 2 12 2zm1.043 12.456l-2.545-2.717L5.5 14.458l5.418-5.75 2.608 2.717 4.935-2.717-5.418 5.748z"/></svg></span>
+          </div>
+          <span class="pri-ch-label">Multi-account omnichannel</span>
+        </div>
+
+        <div class="pri-aria">
+          <span class="pri-aria-title"><span class="spark">✦</span> <b class="aria-name">Aria</b> — Unlimited AI 24/7</span>
+          <p class="pri-aria-sub">Unlimited chats + custom training</p>
+        </div>
         <ul class="pri-feat">
-          <li>Unlimited professionals</li>
-          <li>Multi-location</li>
-          <li>Everything in Professional</li>
-          <li><b class="aria-name">Aria</b> — conversational AI</li>
-          <li>API integrations</li>
-          <li>Dedicated support</li>
+          <li><strong>Everything in Nexus</strong>, plus:</li>
+          <li>Unlimited professionals · Up to 3 locations</li>
+          <li>API and Webhook integrations</li>
+          <li>Dedicated support and Onboarding</li>
         </ul>
-        <a href="#contacto" class="pri-cta">Contact us</a>
+        <a href="#contacto" class="pri-cta">Get started</a>
+        <p class="pri-sub-cta">Instant access + Assisted setup</p>
       </div>
+
     </div>
-    <p class="pri-note">Prices in USD. All plans include updates. <span class="soon-pill">Tentative pricing</span></p>
+
+    <div class="pri-enterprise">
+      <div class="pri-ent-left">
+        <h3>Enterprise</h3>
+        <p>For chains, franchises, or centers with 3+ locations: unlimited locations, guaranteed SLA, custom ERP/CRM integrations, dedicated account manager, and full migration.</p>
+      </div>
+      <a href="#contacto" class="pri-ent-cta">Talk to a specialist</a>
+    </div>
+
+    <p class="pri-note">Prices in USD. All plans include updates and support.</p>
+
   </div>
 </section>
+
+<script>
+(function(){
+  var toggle=document.getElementById('priToggle'),
+      labels=document.querySelectorAll('.pri-toggle-label'),
+      amounts=document.querySelectorAll('.pri-amt'),
+      billings=document.querySelectorAll('.pri-billing');
+  if(!toggle)return;
+  toggle.addEventListener('click',function(){
+    var isAnnual=toggle.classList.toggle('on');
+    labels.forEach(function(l){l.classList.toggle('active',(l.dataset.period==='annual')===isAnnual);});
+    amounts.forEach(function(el){
+      var val=isAnnual?el.dataset.annual:el.dataset.monthly;
+      el.textContent='$'+val;
+    });
+    billings.forEach(function(el){el.textContent=isAnnual?el.dataset.annual:el.dataset.monthly;});
+  });
+})();
+</script>
 
 <!-- ───────────── Footer ───────────── -->
 <footer class="ftr" id="contacto">
