@@ -1,6 +1,7 @@
 <!doctype html>
 <html lang="pt-BR">
 <head>
+  <script>try{var t=localStorage.getItem('orah-theme');if(t==='light'||t==='dark')document.documentElement.setAttribute('data-theme',t);}catch(e){}</script>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
     <title>Orah — Reservas que se preenchem sozinhas</title>
@@ -95,63 +96,188 @@
     @media (max-width:900px){.mk-chip-grid{grid-template-columns:repeat(2,1fr);}}
     @media (max-width:560px){.mk-chip-grid{grid-template-columns:1fr;}.sol-section{padding-inline:22px;}}
   
-    /* ===== Precios ===== */
-    .pri-section{padding:clamp(76px,10vw,136px) clamp(24px,5vw,72px);border-top:1px solid var(--line);}
-    .pri-inner{width:100%;max-width:1280px;margin-inline:auto;}
-    .pri-intro{text-align:center;margin-bottom:48px;}
-    .pri-eyebrow{display:inline-block;font-size:13px;font-weight:700;letter-spacing:.12em;color:var(--acc-text);margin-bottom:12px;}
-    .pri-intro h2{font-size:clamp(28px,4vw,42px);font-weight:800;letter-spacing:-.03em;line-height:1.15;color:var(--ink);margin-bottom:12px;}
-    .pri-intro p{font-size:16px;color:var(--muted);max-width:520px;margin-inline:auto;line-height:1.5;}
-    .pri-toggle-wrap{display:flex;align-items:center;justify-content:center;gap:14px;margin-bottom:44px;}
-    .pri-toggle-label{font-size:14px;font-weight:600;color:var(--muted);cursor:pointer;transition:color .2s;}
-    .pri-toggle-label.active{color:var(--ink);}
-    .pri-toggle{position:relative;width:52px;height:28px;background:var(--line);border-radius:999px;cursor:pointer;border:none;transition:background .25s;}
-    .pri-toggle.on{background:var(--acc);}
-    .pri-toggle::after{content:'';position:absolute;top:3px;left:3px;width:22px;height:22px;border-radius:50%;background:#fff;transition:transform .25s cubic-bezier(.23,1,.32,1);box-shadow:0 1px 3px rgba(0,0,0,.18);}
-    .pri-toggle.on::after{transform:translateX(24px);}
-    .pri-save{font-size:12px;font-weight:700;color:var(--acc-text);background:color-mix(in srgb,var(--acc-text) 10%,transparent);padding:3px 10px;border-radius:999px;letter-spacing:.02em;}
-    .pri-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;}
-    @media(max-width:1080px){.pri-grid{grid-template-columns:repeat(2,1fr);}}
-    @media(max-width:600px){.pri-grid{grid-template-columns:1fr;max-width:400px;margin-inline:auto;}}
-    .pri-card{border:1px solid var(--line);border-radius:16px;padding:28px 24px 24px;background:var(--surface);display:flex;flex-direction:column;position:relative;transition:border-color .2s;}
-    .pri-card:hover{border-color:color-mix(in srgb,var(--acc-text) 40%,var(--line));}
-    .pri-card.pri-pop{border-color:var(--acc-text);border-width:2px;padding:27px 23px 23px;}
-    .pri-badge{position:absolute;top:-13px;left:50%;transform:translateX(-50%);background:var(--acc);color:#fff;font-size:11px;font-weight:700;padding:4px 16px;border-radius:999px;letter-spacing:.06em;white-space:nowrap;text-transform:uppercase;}
-    .pri-card h3{font-size:22px;font-weight:800;color:var(--ink);letter-spacing:-.01em;}
-    .pri-card-desc{font-size:13px;color:var(--muted);margin:4px 0 0;line-height:1.45;min-height:36px;}
-    .pri-price{margin:20px 0 4px;display:flex;align-items:baseline;gap:4px;flex-wrap:wrap;}
-    .pri-amt{font-size:clamp(28px,3.5vw,38px);font-weight:800;color:var(--ink);letter-spacing:-.03em;}
-    .pri-curr{font-size:14px;font-weight:700;color:var(--muted);margin-left:2px;}
-    .pri-per{font-size:14px;color:var(--muted);font-weight:500;}
-    .pri-iva{font-size:12px;color:var(--muted);font-weight:400;}
-    .pri-billing{display:inline-block;font-size:11px;font-weight:700;color:var(--acc-text);background:color-mix(in srgb,var(--acc-text) 10%,transparent);padding:3px 10px;border-radius:999px;margin:6px 0 16px;letter-spacing:.02em;}
-    .pri-channels{display:flex;align-items:center;gap:8px;margin-bottom:16px;padding-bottom:16px;border-bottom:1px solid var(--line);}
-    .pri-ch-icons{display:flex;gap:5px;}
-    .pri-ch-icon{width:22px;height:22px;border-radius:50%;display:flex;align-items:center;justify-content:center;}
-    .pri-ch-icon svg{width:14px;height:14px;}
-    .pri-ch-label{font-size:12px;font-weight:600;color:var(--ink2);line-height:1.3;}
-    .ch-wa{background:#25D366;}.ch-ig{background:linear-gradient(135deg,#f09433,#e6683c,#dc2743,#cc2366,#bc1888);}.ch-tg{background:#229ED9;}.ch-ms{background:#0084FF;}
-    .pri-aria{background:color-mix(in srgb,var(--acc-text) 8%,transparent);border:1px solid color-mix(in srgb,var(--acc-text) 20%,transparent);border-radius:10px;padding:10px 12px;margin-bottom:14px;}
-    .pri-aria-title{font-size:13px;font-weight:700;color:var(--aria);display:flex;align-items:center;gap:5px;}
-    .pri-aria-title .spark{font-size:14px;}
-    .pri-aria-sub{font-size:11px;color:var(--muted);margin-top:2px;line-height:1.4;}
-    .pri-feat{list-style:none;padding:0;margin:0 0 20px;flex:1;display:flex;flex-direction:column;gap:9px;}
-    .pri-feat li{font-size:13px;color:var(--ink2);padding-left:20px;position:relative;line-height:1.45;}
-    .pri-feat li::before{content:'\2713';position:absolute;left:0;color:var(--acc-text);font-weight:700;font-size:12px;}
-    .pri-feat li strong{color:var(--ink);font-weight:700;}
-    .pri-cta{display:block;text-align:center;padding:11px 20px;border-radius:10px;font-weight:600;font-size:14px;text-decoration:none;border:1px solid var(--line);color:var(--ink);background:var(--surface);transition:border-color .2s,transform .16s,background .2s;}
-    .pri-cta:hover{border-color:var(--acc-text);transform:translateY(-1px);}
-    .pri-pop .pri-cta{background:var(--acc);border-color:var(--acc);color:#fff;}
-    .pri-pop .pri-cta:hover{opacity:.9;transform:translateY(-1px);}
-    .pri-sub-cta{font-size:11px;color:var(--muted);text-align:center;margin-top:8px;line-height:1.4;}
-    .pri-enterprise{display:flex;align-items:center;justify-content:space-between;gap:24px;margin-top:20px;padding:28px 32px;border:1px solid var(--line);border-radius:16px;background:var(--surface);}
-    .pri-ent-left{flex:1;}
-    .pri-ent-left h3{font-size:24px;font-weight:800;color:var(--ink);letter-spacing:-.01em;margin-bottom:6px;}
-    .pri-ent-left p{font-size:14px;color:var(--muted);line-height:1.5;max-width:680px;}
-    .pri-ent-cta{flex-shrink:0;padding:12px 28px;border-radius:10px;font-weight:600;font-size:14px;text-decoration:none;border:1px solid var(--ink);color:var(--ink);background:transparent;transition:all .2s;white-space:nowrap;}
-    .pri-ent-cta:hover{background:var(--ink);color:var(--page);}
-    .pri-note{margin-top:24px;font-size:12px;color:var(--muted);text-align:center;line-height:1.5;}
-    @media(max-width:700px){.pri-enterprise{flex-direction:column;text-align:center;padding:24px 20px;}.pri-ent-left p{max-width:100%;}}
+  /* ===== Sección Precios — Tokens locales con fallback ===== */
+  .pri-section {
+    --_page: var(--page, #f4f7f8);
+    --_surface: var(--surface, #ffffff);
+    --_ink: var(--ink, #0b1e24);
+    --_ink2: var(--ink2, #2b4149);
+    --_muted: var(--muted, #64748b);
+    --_line: var(--line, #e2e8ec);
+    --_acc: var(--acc, #0e5a64);
+    --_acc-text: var(--acc-text, #0d5e69);
+    --_ease: var(--ease-out, cubic-bezier(0.22, 1, 0.36, 1));
+    --_pop-bg: #0e5a64;
+    --_pop-border: #0a464e;
+    /* Toggles — mismo lenguaje que el selector de idioma/tema del header */
+    --_seg-rail: var(--_line);
+    --_seg-active-txt: #16202a;
+    --_seg-idle: var(--_ink2);
+    --_seg-hover: var(--_ink);
+    --_success-bg: #15803d;
+    --_success-text: #ffffff;
+
+    padding: clamp(72px, 9vw, 128px) clamp(20px, 5vw, 64px);
+    background: var(--_page);
+    border-top: 1px solid var(--_line);
+  }
+
+  @media (prefers-color-scheme: dark) {
+    :root:not([data-theme="light"]) .pri-section {
+      --_page: var(--page, #091317);
+      --_surface: var(--surface, #0f1d23);
+      --_ink: var(--ink, #eef4f6);
+      --_ink2: var(--ink2, #c4d4da);
+      --_muted: var(--muted, #8fa4ac);
+      --_line: var(--line, rgba(238,244,246,.12));
+      --_acc: var(--acc, #2fa3b0);
+      --_acc-text: var(--acc-text, #5bc2cd);
+      --_pop-bg: #0f5b65;
+      --_pop-border: #1e7c88;
+      --_seg-rail: var(--_acc);
+      --_seg-active-txt: var(--_acc);
+      --_seg-idle: rgba(255,255,255,.78);
+      --_seg-hover: #fff;
+      --_success-bg: #34d399;
+      --_success-text: #04291a;
+    }
+  }
+  :root[data-theme="dark"] .pri-section {
+    --_page: var(--page, #091317);
+    --_surface: var(--surface, #0f1d23);
+    --_ink: var(--ink, #eef4f6);
+    --_ink2: var(--ink2, #c4d4da);
+    --_muted: var(--muted, #8fa4ac);
+    --_line: var(--line, rgba(238,244,246,.12));
+    --_acc: var(--acc, #2fa3b0);
+    --_acc-text: var(--acc-text, #5bc2cd);
+    --_pop-bg: #0f5b65;
+    --_pop-border: #1e7c88;
+    --_seg-rail: var(--_acc);
+    --_seg-active-txt: var(--_acc);
+    --_seg-idle: rgba(255,255,255,.78);
+    --_seg-hover: #fff;
+    --_success-bg: #34d399;
+    --_success-text: #04291a;
+  }
+
+  .pri-inner { width: 100%; max-width: 1160px; margin-inline: auto; }
+
+  /* Intro */
+  .pri-intro { text-align: center; max-width: 620px; margin: 0 auto 28px; }
+  .pri-eyebrow { display: inline-flex; align-items: center; gap: 10px; color: var(--_acc-text); font-size: 11px; font-weight: 700; letter-spacing: .16em; text-transform: uppercase; }
+  .pri-eyebrow::before, .pri-eyebrow::after { content: ""; width: 20px; height: 1px; background: currentColor; opacity: .7; }
+  .pri-intro h2 { margin: 14px 0 0; color: var(--_ink); font-size: clamp(30px, 4vw, 46px); line-height: 1.08; letter-spacing: -.035em; font-weight: 700; text-wrap: balance; }
+  .pri-intro p { margin: 14px auto 0; color: var(--_muted); font-size: 16px; line-height: 1.6; text-wrap: pretty; }
+
+  /* =========================================
+     TOGGLES — réplica del .mm-langsw del header
+     Riel --line (claro) / --acc (oscuro) · perilla blanca deslizante
+     ========================================= */
+  .pri-controls { display: flex; flex-direction: column; align-items: center; gap: 14px; margin-bottom: 18px; }
+
+  .segmented-control { position: relative; display: inline-grid; grid-auto-flow: column; align-items: center; padding: 3px; border-radius: 999px; background: var(--_seg-rail); user-select: none; transition: background .2s ease; }
+  .slider-pill { position: absolute; top: 3px; bottom: 3px; left: 0; border-radius: 999px; background: #fff; box-shadow: 0 1px 2px rgba(0,0,0,.25); pointer-events: none; z-index: 0; }
+  .segmented-control.animated .slider-pill { transition: transform .22s var(--_ease), width .22s var(--_ease); }
+
+  .seg-btn { position: relative; z-index: 1; appearance: none; border: none; background: transparent; font-family: inherit; cursor: pointer; border-radius: 999px; color: var(--_seg-idle); transition: color .15s ease; -webkit-tap-highlight-color: transparent; }
+  .seg-btn:focus-visible { outline: 2px solid var(--_acc-text); outline-offset: 2px; }
+  @media (hover: hover) { .seg-btn:not(.active):hover { color: var(--_seg-hover); } }
+  .seg-btn.active { color: var(--_seg-active-txt); font-weight: 600; }
+
+  .plan-control { grid-auto-columns: 1fr; width: 100%; max-width: 290px; }
+  .plan-control .seg-btn { padding: 6px 18px; font-size: 12.5px; font-weight: 600; }
+
+  .billing-control .seg-btn { padding: 6px 14px; font-size: 12.5px; font-weight: 600; display: inline-flex; align-items: center; gap: 7px; }
+  .pill-badge { background: var(--_success-bg); color: var(--_success-text); font-size: 11px; font-weight: 700; padding: 2px 7px; border-radius: 999px; }
+
+  /* Paneles */
+  .pri-group[hidden] { display: none; }
+  .pri-group { animation: priFade .24s var(--_ease); }
+  @keyframes priFade { from { opacity: 0; transform: translateY(6px); } to { opacity: 1; transform: translateY(0); } }
+  .pri-group-sub { text-align: center; color: var(--_muted); font-size: 14px; margin: 0 auto 36px; }
+
+  /* Grids */
+  .pri-grid { display: grid; gap: 22px; align-items: stretch; margin-inline: auto; }
+  .pri-grid-3 { grid-template-columns: repeat(3, minmax(0, 1fr)); max-width: 1040px; }
+  .pri-grid-2 { grid-template-columns: repeat(2, minmax(0, 1fr)); max-width: 700px; }
+  @media (max-width: 920px) { .pri-grid-3, .pri-grid-2 { grid-template-columns: 1fr; max-width: 420px; } }
+
+  /* Tarjeta */
+  .pri-card { border: 1px solid var(--_line); border-radius: 22px; padding: 32px 26px 28px; background: var(--_surface); display: flex; flex-direction: column; align-items: center; text-align: center; position: relative; box-shadow: 0 18px 40px -28px rgba(8,27,35,.24); transition: transform .2s var(--_ease), box-shadow .22s ease, border-color .2s ease; }
+  @media (hover: hover) { .pri-card:hover { transform: translateY(-4px); box-shadow: 0 26px 52px -26px rgba(8,27,35,.34); border-color: color-mix(in srgb, var(--_acc) 35%, var(--_line)); } }
+
+  .pri-badge-top { position: absolute; top: -13px; left: 50%; transform: translateX(-50%); display: inline-flex; align-items: center; gap: 5px; padding: 5px 13px; border-radius: 999px; background: var(--_acc); color: #fff; font-size: 11px; font-weight: 700; letter-spacing: .04em; text-transform: uppercase; white-space: nowrap; box-shadow: 0 6px 16px -6px color-mix(in srgb, var(--_acc) 60%, transparent); }
+  .pri-badge-top svg { width: 12px; height: 12px; fill: none; stroke: currentColor; stroke-width: 2.5; }
+
+  /* Nombre de plan — protagonista, con filete de acento */
+  .pri-role { display: inline-flex; align-items: center; gap: 7px; color: var(--_acc-text); font-size: 10.5px; font-weight: 700; letter-spacing: .18em; text-transform: uppercase; }
+  .pri-role::before { content: ""; width: 16px; height: 1px; background: currentColor; opacity: .7; }
+  .pri-name { margin: 11px 0 0; font-size: 27px; font-weight: 800; color: var(--_ink); letter-spacing: -.02em; line-height: 1.05; }
+  .pri-tag { margin: 9px 0 0; font-size: 13px; color: var(--_muted); line-height: 1.48; min-height: 39px; max-width: 26ch; }
+
+  /* Precio */
+  .pri-price-box { margin: 20px 0 0; min-height: 82px; display: flex; flex-direction: column; justify-content: center; align-items: center; }
+  .pri-price { display: flex; align-items: baseline; gap: 6px; justify-content: center; font-variant-numeric: tabular-nums; }
+  .pri-amt { font-size: 42px; font-weight: 800; color: var(--_acc-text); letter-spacing: -.035em; line-height: 1; }
+  .pri-amt.sm { font-size: 30px; letter-spacing: -.02em; }
+  .pri-cur { font-size: 13px; font-weight: 700; color: var(--_muted); }
+  .pri-per { margin-top: 6px; font-size: 12.5px; color: var(--_muted); }
+  .pri-alt { margin-top: 4px; font-size: 12px; color: var(--_acc-text); font-weight: 600; min-height: 17px; }
+
+  /* Botón píldora */
+  .pri-btn { display: inline-flex; align-items: center; justify-content: center; gap: 8px; width: 100%; margin: 18px 0 0; padding: 12px 18px; border-radius: 999px; font-size: 13.5px; font-weight: 700; text-decoration: none; border: 1px solid var(--_line); color: var(--_ink); background: transparent; transition: transform .16s var(--_ease), background .18s ease, border-color .18s ease, color .18s ease; }
+  .pri-btn:hover { border-color: var(--_acc-text); color: var(--_acc-text); background: color-mix(in srgb, var(--_acc) 5%, transparent); transform: translateY(-1px); }
+  .pri-btn:focus-visible { outline: 2px solid var(--_acc-text); outline-offset: 2px; }
+  .pri-subcta { margin: 9px 0 0; font-size: 11.5px; color: var(--_muted); min-height: 16px; }
+
+  /* Bloque Aria / Canales */
+  .pri-aria { width: 100%; margin: 18px 0 0; padding: 12px 14px; border-radius: 14px; border: 1px solid color-mix(in srgb, var(--aria) 18%, transparent); background: color-mix(in srgb, var(--aria) 7%, transparent); text-align: left; }
+  .pri-ch-ics { display: flex; align-items: center; gap: 6px; }
+  .pri-ch-chip { display: grid; place-items: center; }
+  .pri-ch-chip img { width: 20px; height: 20px; display: block; }
+  .pri-aria-title { display: block; margin-top: 8px; font-size: 12.5px; font-weight: 700; color: var(--_ink); }
+  .pri-aria-sub { display: block; margin-top: 2px; font-size: 11.5px; color: var(--_muted); line-height: 1.4; }
+
+  /* Features */
+  .pri-feat { list-style: none; width: 100%; padding: 18px 0 0; margin: 18px 0 0; border-top: 1px solid var(--_line); display: flex; flex-direction: column; gap: 10px; text-align: left; }
+  .pri-feat li { display: flex; align-items: flex-start; gap: 9px; font-size: 13px; color: var(--_ink2); line-height: 1.42; }
+  .pri-feat li strong { color: var(--_ink); font-weight: 700; }
+  .pri-feat li.pri-feat-lead { font-size: 12px; color: var(--_muted); gap: 0; margin-bottom: 2px; }
+  .pri-feat li.pri-feat-lead strong { color: var(--_ink); }
+  .pri-chk { flex: 0 0 auto; width: 17px; height: 17px; margin-top: 1px; border-radius: 50%; display: grid; place-items: center; background: color-mix(in srgb, var(--_acc) 14%, transparent); color: var(--_acc-text); }
+  .pri-chk svg { width: 10px; height: 10px; fill: none; stroke: currentColor; stroke-width: 2.6; stroke-linecap: round; stroke-linejoin: round; }
+
+  /* Tarjeta destacada (Nexus) */
+  .pri-card.pri-pop { background: var(--_pop-bg); border-color: var(--_pop-border); box-shadow: inset 0 1px 0 rgba(255,255,255,.18), 0 26px 56px -24px color-mix(in srgb, var(--_pop-bg) 65%, transparent); }
+  @media (hover: hover) { .pri-card.pri-pop:hover { border-color: rgba(255,255,255,.36); } }
+  .pri-card.pri-pop .pri-badge-top { background: #ffffff; color: var(--_pop-bg); }
+  .pri-card.pri-pop .pri-name, .pri-card.pri-pop .pri-amt { color: #ffffff; }
+  .pri-card.pri-pop .pri-role { color: rgba(255,255,255,.85); }
+  .pri-card.pri-pop .pri-cur { color: rgba(255,255,255,.82); }
+  .pri-card.pri-pop .pri-tag, .pri-card.pri-pop .pri-cur, .pri-card.pri-pop .pri-per { color: rgba(255,255,255,.82); }
+  .pri-card.pri-pop .pri-alt { color: #ffffff; opacity: .95; }
+  .pri-card.pri-pop .pri-btn { background: #ffffff; border-color: #ffffff; color: var(--_pop-bg); }
+  .pri-card.pri-pop .pri-btn:hover { background: rgba(255,255,255,.92); color: var(--_pop-bg); }
+  .pri-card.pri-pop .pri-btn:focus-visible { outline-color: #ffffff; }
+  .pri-card.pri-pop .pri-subcta { color: rgba(255,255,255,.78); }
+  .pri-card.pri-pop .pri-aria { background: rgba(255,255,255,.12); border-color: rgba(255,255,255,.18); }
+  .pri-card.pri-pop .pri-aria-title, .pri-card.pri-pop .pri-aria .aria-name { color: #ffffff; }
+  .pri-card.pri-pop .pri-aria-sub { color: rgba(255,255,255,.82); }
+  .pri-card.pri-pop .pri-feat { border-top-color: rgba(255,255,255,.22); }
+  .pri-card.pri-pop .pri-feat li { color: rgba(255,255,255,.88); }
+  .pri-card.pri-pop .pri-feat li.pri-feat-lead { color: rgba(255,255,255,.76); }
+  .pri-card.pri-pop .pri-feat li strong { color: #ffffff; }
+  .pri-card.pri-pop .pri-chk { background: rgba(255,255,255,.2); color: #ffffff; }
+
+  .pri-note { margin: 38px 0 0; font-size: 12.5px; color: var(--_muted); text-align: center; line-height: 1.6; }
+
+  @media (prefers-reduced-motion: reduce) {
+    .pri-card, .pri-btn, .seg-btn, .theme-btn, .segmented-control, .segmented-control.animated .slider-pill { transition: none; }
+    .pri-card:hover, .pri-btn:hover { transform: none; }
+    .pri-group { animation: none; }
+  }
+  
   </style>
   <link rel="alternate" hreflang="es" href="https://useorah.com/"/>
   <link rel="alternate" hreflang="en" href="https://useorah.com/en/"/>
@@ -358,194 +484,260 @@
 <section class="pri-section" id="precios" aria-labelledby="pri-heading">
   <div class="pri-inner">
 
-    <div class="pri-intro">
-      <span class="pri-eyebrow">PREÇOS</span>
+    <header class="pri-intro">
+      <span class="pri-eyebrow">Preços</span>
       <h2 id="pri-heading">Um plano para cada etapa do seu negócio.</h2>
-      <p>Sem surpresas. Escolha o plano que se ajusta à sua operação e cresça quando quiser.</p>
+      <p>Sem surpresas. Escolha o plano que se ajusta à sua operação e cresça quando precisar.</p>
+    </header>
+
+    <div class="pri-controls">
+      <div class="segmented-control plan-control" role="tablist" aria-label="Tipo de plano">
+        <span class="slider-pill" aria-hidden="true"></span>
+        <button type="button" class="seg-btn active" role="tab" id="tab-esencial" aria-selected="true" aria-controls="panel-esencial" data-g="esencial" tabindex="0">Essencial</button>
+        <button type="button" class="seg-btn" role="tab" id="tab-corporativo" aria-selected="false" aria-controls="panel-corporativo" data-g="corporativo" tabindex="-1">Corporativo</button>
+      </div>
+
+      <div class="segmented-control billing-control" role="group" aria-label="Frequência de pagamento">
+        <span class="slider-pill" aria-hidden="true"></span>
+        <button type="button" class="seg-btn" data-billing="monthly" aria-pressed="false">Mensal</button>
+        <button type="button" class="seg-btn active" data-billing="annual" aria-pressed="true">Anual <span class="pill-badge">-20%</span></button>
+      </div>
     </div>
 
-    <div class="pri-toggle-wrap">
-      <span class="pri-toggle-label" data-period="monthly">Mensal</span>
-      <button class="pri-toggle on" id="priToggle" aria-label="Alternar entre mensal e anual"></button>
-      <span class="pri-toggle-label active" data-period="annual">Anual</span>
-      <span class="pri-save">-20%</span>
+    <div class="pri-group" id="panel-esencial" role="tabpanel" aria-labelledby="tab-esencial" data-group="esencial">
+      <p class="pri-group-sub">Para profissionais independentes e equipes em crescimento.</p>
+      <div class="pri-grid pri-grid-3">
+
+        <article class="pri-card">
+          <span class="pri-role">Centralize</span>
+          <h3 class="pri-name">Core</h3>
+          <p class="pri-tag">Para profissionais que estão começando e querem centralizar seu atendimento.</p>
+          <div class="pri-price-box" data-annual="R$47" data-monthly="R$59">
+            <div class="pri-price"><span class="pri-amt">R$47</span><span class="pri-cur">BRL</span></div>
+            <div class="pri-per">/mês · cobrado anualmente</div>
+            <div class="pri-alt">R$59/mês se pagar mês a mês</div>
+          </div>
+          <a href="#contacto" class="pri-btn">Contratar agora</a>
+          <p class="pri-subcta">Ativação imediata · Configuração guiada</p>
+          <div class="pri-aria">
+            <div class="pri-ch-ics">
+              <span class="pri-ch-chip"><img src="/assets/brands/whatsapp.svg" alt="WhatsApp" width="15" height="15"></span>
+            </div>
+            <span class="pri-aria-title">1 canal à escolha</span>
+            <span class="pri-aria-sub">WhatsApp, Instagram, Telegram ou Messenger</span>
+          </div>
+          <ul class="pri-feat">
+            <li><span class="pri-chk" aria-hidden="true"><svg viewBox="0 0 12 12"><path d="M2 6.5 4.8 9.2 10 3"/></svg></span><span><strong>1 profissional</strong> · 1 unidade</span></li>
+            <li><span class="pri-chk" aria-hidden="true"><svg viewBox="0 0 12 12"><path d="M2 6.5 4.8 9.2 10 3"/></svg></span><span>Caixa de entrada unificada individual</span></li>
+            <li><span class="pri-chk" aria-hidden="true"><svg viewBox="0 0 12 12"><path d="M2 6.5 4.8 9.2 10 3"/></svg></span><span>Página de reservas com sua marca</span></li>
+            <li><span class="pri-chk" aria-hidden="true"><svg viewBox="0 0 12 12"><path d="M2 6.5 4.8 9.2 10 3"/></svg></span><span>Lembretes por e-mail</span></li>
+            <li><span class="pri-chk" aria-hidden="true"><svg viewBox="0 0 12 12"><path d="M2 6.5 4.8 9.2 10 3"/></svg></span><span>Suporte por e-mail</span></li>
+          </ul>
+        </article>
+
+        <article class="pri-card">
+          <span class="pri-role">Coordene</span>
+          <h3 class="pri-name">Sync</h3>
+          <p class="pri-tag">Para equipes pequenas que operam em todos os canais.</p>
+          <div class="pri-price-box" data-annual="R$95" data-monthly="R$119">
+            <div class="pri-price"><span class="pri-amt">R$95</span><span class="pri-cur">BRL</span></div>
+            <div class="pri-per">/mês · cobrado anualmente</div>
+            <div class="pri-alt">R$119/mês se pagar mês a mês</div>
+          </div>
+          <a href="#contacto" class="pri-btn">Contratar agora</a>
+          <p class="pri-subcta">Ativação imediata · Configuração guiada</p>
+          <div class="pri-aria">
+            <div class="pri-ch-ics">
+              <span class="pri-ch-chip"><img src="/assets/brands/whatsapp.svg" alt="WhatsApp" width="15" height="15"></span>
+              <span class="pri-ch-chip"><img src="/assets/brands/instagram.svg" alt="Instagram" width="15" height="15"></span>
+              <span class="pri-ch-chip"><img src="/assets/brands/telegram.svg" alt="Telegram" width="15" height="15"></span>
+              <span class="pri-ch-chip"><img src="/assets/brands/messenger.svg" alt="Messenger" width="15" height="15"></span>
+            </div>
+            <span class="pri-aria-title"><span class="aria-name">Aria</span> Lite · os 4 canais</span>
+            <span class="pri-aria-sub">Respostas rápidas no WhatsApp</span>
+          </div>
+          <ul class="pri-feat">
+            <li class="pri-feat-lead"><span><strong>Tudo do Core</strong>, mais:</span></li>
+            <li><span class="pri-chk" aria-hidden="true"><svg viewBox="0 0 12 12"><path d="M2 6.5 4.8 9.2 10 3"/></svg></span><span>Até 3 profissionais · 1 unidade</span></li>
+            <li><span class="pri-chk" aria-hidden="true"><svg viewBox="0 0 12 12"><path d="M2 6.5 4.8 9.2 10 3"/></svg></span><span>Caixa de entrada compartilhada</span></li>
+            <li><span class="pri-chk" aria-hidden="true"><svg viewBox="0 0 12 12"><path d="M2 6.5 4.8 9.2 10 3"/></svg></span><span>Lembretes pelo WhatsApp</span></li>
+          </ul>
+        </article>
+
+        <article class="pri-card pri-pop">
+          <div class="pri-badge-top"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg> Mais recomendado</div>
+          <span class="pri-role">Automatize</span>
+          <h3 class="pri-name">Nexus</h3>
+          <p class="pri-tag">Para equipes que delegam seu agendamento 24/7 à IA.</p>
+          <div class="pri-price-box" data-annual="R$159" data-monthly="R$199">
+            <div class="pri-price"><span class="pri-amt">R$159</span><span class="pri-cur">BRL</span></div>
+            <div class="pri-per">/mês · cobrado anualmente</div>
+            <div class="pri-alt">R$199/mês se pagar mês a mês</div>
+          </div>
+          <a href="#contacto" class="pri-btn">Contratar agora</a>
+          <p class="pri-subcta">Ativação imediata · Configuração guiada</p>
+          <div class="pri-aria">
+            <div class="pri-ch-ics">
+              <span class="pri-ch-chip"><img src="/assets/brands/whatsapp.svg" alt="WhatsApp" width="15" height="15"></span>
+              <span class="pri-ch-chip"><img src="/assets/brands/instagram.svg" alt="Instagram" width="15" height="15"></span>
+              <span class="pri-ch-chip"><img src="/assets/brands/telegram.svg" alt="Telegram" width="15" height="15"></span>
+              <span class="pri-ch-chip"><img src="/assets/brands/messenger.svg" alt="Messenger" width="15" height="15"></span>
+            </div>
+            <span class="pri-aria-title"><span class="aria-name">Aria</span> — IA ativa 24/7</span>
+            <span class="pri-aria-sub">Até 400 chats/mês agendando nos 4 canais</span>
+          </div>
+          <ul class="pri-feat">
+            <li class="pri-feat-lead"><span><strong>Tudo do Sync</strong>, mais:</span></li>
+            <li><span class="pri-chk" aria-hidden="true"><svg viewBox="0 0 12 12"><path d="M2 6.5 4.8 9.2 10 3"/></svg></span><span>Até 8 profissionais · 1 unidade</span></li>
+            <li><span class="pri-chk" aria-hidden="true"><svg viewBox="0 0 12 12"><path d="M2 6.5 4.8 9.2 10 3"/></svg></span><span>Pagamentos e sinais online</span></li>
+            <li><span class="pri-chk" aria-hidden="true"><svg viewBox="0 0 12 12"><path d="M2 6.5 4.8 9.2 10 3"/></svg></span><span>Relatórios detalhados</span></li>
+            <li><span class="pri-chk" aria-hidden="true"><svg viewBox="0 0 12 12"><path d="M2 6.5 4.8 9.2 10 3"/></svg></span><span>Suporte prioritário</span></li>
+          </ul>
+        </article>
+
+      </div>
     </div>
 
-    <div class="pri-grid">
+    <div class="pri-group" id="panel-corporativo" role="tabpanel" aria-labelledby="tab-corporativo" data-group="corporativo" hidden>
+      <p class="pri-group-sub">Para clínicas, redes e operações empresariais.</p>
+      <div class="pri-grid pri-grid-2">
 
-      <div class="pri-card">
-        <div>
-          <h3>Core</h3>
-          <p class="pri-card-desc">Para profissionais que estão começando e querem centralizar seu atendimento.</p>
-        </div>
-        <div class="pri-price">
-          <span class="pri-amt" data-annual="47" data-monthly="59">R$47</span>
-          <span class="pri-curr">BRL</span>
-        </div>
-        <span class="pri-iva">/mês</span>
-        <span class="pri-billing" data-annual="Cobrado anualmente" data-monthly="Cobrado mensalmente">Cobrado anualmente</span>
-
-        <div class="pri-channels">
-          <div class="pri-ch-icons">
-            <span class="pri-ch-icon ch-wa"><svg viewBox="0 0 24 24" fill="#fff"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347z"/><path d="M12 2C6.477 2 2 6.477 2 12c0 1.89.525 3.66 1.438 5.168L2 22l4.832-1.438A9.955 9.955 0 0012 22c5.523 0 10-4.477 10-10S17.523 2 12 2zm0 18a8 8 0 01-4.243-1.214l-.252-.149-2.868.852.852-2.868-.149-.252A8 8 0 1112 20z"/></svg></span>
-            <span class="pri-ch-icon ch-ig"><svg viewBox="0 0 24 24" fill="#fff"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zM12 0C8.741 0 8.333.014 7.053.072 2.695.272.273 2.69.073 7.052.014 8.333 0 8.741 0 12c0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98C8.333 23.986 8.741 24 12 24c3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98C15.668.014 15.259 0 12 0zm0 5.838a6.162 6.162 0 100 12.324 6.162 6.162 0 000-12.324zM12 16a4 4 0 110-8 4 4 0 010 8zm6.406-11.845a1.44 1.44 0 100 2.881 1.44 1.44 0 000-2.881z"/></svg></span>
-            <span class="pri-ch-icon ch-tg"><svg viewBox="0 0 24 24" fill="#fff"><path d="M11.944 0A12 12 0 0 0 0 12a12 12 0 0 0 12 12 12 12 0 0 0 12-12A12 12 0 0 0 12 0a12 12 0 0 0-.056 0zm4.962 7.224c.1-.002.321.023.465.14a.506.506 0 0 1 .171.325c.016.093.036.306.02.472-.18 1.898-.962 6.502-1.36 8.627-.168.9-.499 1.201-.82 1.23-.696.065-1.225-.46-1.9-.902-1.056-.693-1.653-1.124-2.678-1.8-1.185-.78-.417-1.21.258-1.91.177-.184 3.247-2.977 3.307-3.23.007-.032.014-.15-.056-.212s-.174-.041-.249-.024c-.106.024-1.793 1.14-5.061 3.345-.479.33-.913.49-1.302.48-.428-.008-1.252-.241-1.865-.44-.752-.245-1.349-.374-1.297-.789.027-.216.325-.437.893-.663 3.498-1.524 5.83-2.529 6.998-3.014 3.332-1.386 4.025-1.627 4.476-1.635z"/></svg></span>
-            <span class="pri-ch-icon ch-ms"><svg viewBox="0 0 24 24" fill="#fff"><path d="M12 2C6.477 2 2 6.145 2 11.243c0 2.908 1.436 5.503 3.682 7.2V22l3.405-1.868c.907.252 1.871.388 2.913.388 5.523 0 10-4.145 10-9.244S17.523 2 12 2zm1.043 12.456l-2.545-2.717L5.5 14.458l5.418-5.75 2.608 2.717 4.935-2.717-5.418 5.748z"/></svg></span>
+        <article class="pri-card">
+          <span class="pri-role">Escale</span>
+          <h3 class="pri-name">Quantum</h3>
+          <p class="pri-tag">Potencializa clínicas e operações de alto volume.</p>
+          <div class="pri-price-box" data-annual="R$279" data-monthly="R$349">
+            <div class="pri-price"><span class="pri-amt">R$279</span><span class="pri-cur">BRL</span></div>
+            <div class="pri-per">/mês · cobrado anualmente</div>
+            <div class="pri-alt">R$349/mês se pagar mês a mês</div>
           </div>
-          <span class="pri-ch-label">1 canal à escolha</span>
-        </div>
-
-        <ul class="pri-feat">
-          <li><strong>1 Profissional</strong> · 1 Unidade</li>
-          <li>Caixa de entrada unificada individual</li>
-          <li>Página de reservas com sua marca</li>
-          <li>Lembretes por e-mail</li>
-          <li>Suporte por e-mail</li>
-        </ul>
-        <a href="#contacto" class="pri-cta">Começar agora</a>
-        <p class="pri-sub-cta">Ativação imediata · Configuração guiada</p>
-      </div>
-
-      <div class="pri-card">
-        <div>
-          <h3>Sync</h3>
-          <p class="pri-card-desc">Para equipes pequenas que operam em todos os canais.</p>
-        </div>
-        <div class="pri-price">
-          <span class="pri-amt" data-annual="95" data-monthly="119">R$95</span>
-          <span class="pri-curr">BRL</span>
-        </div>
-        <span class="pri-iva">/mês</span>
-        <span class="pri-billing" data-annual="Cobrado anualmente" data-monthly="Cobrado mensalmente">Cobrado anualmente</span>
-
-        <div class="pri-channels">
-          <div class="pri-ch-icons">
-            <span class="pri-ch-icon ch-wa"><svg viewBox="0 0 24 24" fill="#fff"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347z"/><path d="M12 2C6.477 2 2 6.477 2 12c0 1.89.525 3.66 1.438 5.168L2 22l4.832-1.438A9.955 9.955 0 0012 22c5.523 0 10-4.477 10-10S17.523 2 12 2zm0 18a8 8 0 01-4.243-1.214l-.252-.149-2.868.852.852-2.868-.149-.252A8 8 0 1112 20z"/></svg></span>
-            <span class="pri-ch-icon ch-ig"><svg viewBox="0 0 24 24" fill="#fff"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zM12 0C8.741 0 8.333.014 7.053.072 2.695.272.273 2.69.073 7.052.014 8.333 0 8.741 0 12c0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98C8.333 23.986 8.741 24 12 24c3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98C15.668.014 15.259 0 12 0zm0 5.838a6.162 6.162 0 100 12.324 6.162 6.162 0 000-12.324zM12 16a4 4 0 110-8 4 4 0 010 8zm6.406-11.845a1.44 1.44 0 100 2.881 1.44 1.44 0 000-2.881z"/></svg></span>
-            <span class="pri-ch-icon ch-tg"><svg viewBox="0 0 24 24" fill="#fff"><path d="M11.944 0A12 12 0 0 0 0 12a12 12 0 0 0 12 12 12 12 0 0 0 12-12A12 12 0 0 0 12 0a12 12 0 0 0-.056 0zm4.962 7.224c.1-.002.321.023.465.14a.506.506 0 0 1 .171.325c.016.093.036.306.02.472-.18 1.898-.962 6.502-1.36 8.627-.168.9-.499 1.201-.82 1.23-.696.065-1.225-.46-1.9-.902-1.056-.693-1.653-1.124-2.678-1.8-1.185-.78-.417-1.21.258-1.91.177-.184 3.247-2.977 3.307-3.23.007-.032.014-.15-.056-.212s-.174-.041-.249-.024c-.106.024-1.793 1.14-5.061 3.345-.479.33-.913.49-1.302.48-.428-.008-1.252-.241-1.865-.44-.752-.245-1.349-.374-1.297-.789.027-.216.325-.437.893-.663 3.498-1.524 5.83-2.529 6.998-3.014 3.332-1.386 4.025-1.627 4.476-1.635z"/></svg></span>
-            <span class="pri-ch-icon ch-ms"><svg viewBox="0 0 24 24" fill="#fff"><path d="M12 2C6.477 2 2 6.145 2 11.243c0 2.908 1.436 5.503 3.682 7.2V22l3.405-1.868c.907.252 1.871.388 2.913.388 5.523 0 10-4.145 10-9.244S17.523 2 12 2zm1.043 12.456l-2.545-2.717L5.5 14.458l5.418-5.75 2.608 2.717 4.935-2.717-5.418 5.748z"/></svg></span>
+          <a href="#contacto" class="pri-btn">Contratar agora</a>
+          <p class="pri-subcta">Acesso imediato + configuração assistida</p>
+          <div class="pri-aria">
+            <div class="pri-ch-ics">
+              <span class="pri-ch-chip"><img src="/assets/brands/whatsapp.svg" alt="WhatsApp" width="15" height="15"></span>
+              <span class="pri-ch-chip"><img src="/assets/brands/instagram.svg" alt="Instagram" width="15" height="15"></span>
+              <span class="pri-ch-chip"><img src="/assets/brands/telegram.svg" alt="Telegram" width="15" height="15"></span>
+              <span class="pri-ch-chip"><img src="/assets/brands/messenger.svg" alt="Messenger" width="15" height="15"></span>
+            </div>
+            <span class="pri-aria-title"><span class="aria-name">Aria</span> — IA ilimitada 24/7</span>
+            <span class="pri-aria-sub">Chats ilimitados + treinamento personalizado</span>
           </div>
-          <span class="pri-ch-label">Os 4 canais incluídos</span>
-        </div>
+          <ul class="pri-feat">
+            <li class="pri-feat-lead"><span><strong>Tudo do Nexus</strong>, mais:</span></li>
+            <li><span class="pri-chk" aria-hidden="true"><svg viewBox="0 0 12 12"><path d="M2 6.5 4.8 9.2 10 3"/></svg></span><span>Profissionais ilimitados · até 3 unidades</span></li>
+            <li><span class="pri-chk" aria-hidden="true"><svg viewBox="0 0 12 12"><path d="M2 6.5 4.8 9.2 10 3"/></svg></span><span>Integrações API e Webhooks</span></li>
+            <li><span class="pri-chk" aria-hidden="true"><svg viewBox="0 0 12 12"><path d="M2 6.5 4.8 9.2 10 3"/></svg></span><span>Suporte dedicado e onboarding</span></li>
+          </ul>
+        </article>
 
-        <div class="pri-aria">
-          <span class="pri-aria-title"><span class="spark">✦</span> <b class="aria-name">Aria</b> Lite: Respostas rápidas + WA</span>
-        </div>
-        <ul class="pri-feat">
-          <li><strong>Tudo do Core</strong>, mais:</li>
-          <li>Até 3 profissionais · 1 Unidade</li>
-          <li>Caixa de entrada compartilhada</li>
-          <li>Lembretes pelo WhatsApp</li>
-        </ul>
-        <a href="#contacto" class="pri-cta">Começar agora</a>
-        <p class="pri-sub-cta">Ativação imediata · Configuração guiada</p>
-      </div>
-
-      <div class="pri-card pri-pop">
-        <span class="pri-badge">Mais recomendado</span>
-        <div>
-          <h3>Nexus</h3>
-          <p class="pri-card-desc">Para equipes que delegam seu agendamento 24/7 à IA.</p>
-        </div>
-        <div class="pri-price">
-          <span class="pri-amt" data-annual="159" data-monthly="199">R$159</span>
-          <span class="pri-curr">BRL</span>
-        </div>
-        <span class="pri-iva">/mês</span>
-        <span class="pri-billing" data-annual="Cobrado anualmente" data-monthly="Cobrado mensalmente">Cobrado anualmente</span>
-
-        <div class="pri-channels">
-          <div class="pri-ch-icons">
-            <span class="pri-ch-icon ch-wa"><svg viewBox="0 0 24 24" fill="#fff"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347z"/><path d="M12 2C6.477 2 2 6.477 2 12c0 1.89.525 3.66 1.438 5.168L2 22l4.832-1.438A9.955 9.955 0 0012 22c5.523 0 10-4.477 10-10S17.523 2 12 2zm0 18a8 8 0 01-4.243-1.214l-.252-.149-2.868.852.852-2.868-.149-.252A8 8 0 1112 20z"/></svg></span>
-            <span class="pri-ch-icon ch-ig"><svg viewBox="0 0 24 24" fill="#fff"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zM12 0C8.741 0 8.333.014 7.053.072 2.695.272.273 2.69.073 7.052.014 8.333 0 8.741 0 12c0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98C8.333 23.986 8.741 24 12 24c3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98C15.668.014 15.259 0 12 0zm0 5.838a6.162 6.162 0 100 12.324 6.162 6.162 0 000-12.324zM12 16a4 4 0 110-8 4 4 0 010 8zm6.406-11.845a1.44 1.44 0 100 2.881 1.44 1.44 0 000-2.881z"/></svg></span>
-            <span class="pri-ch-icon ch-tg"><svg viewBox="0 0 24 24" fill="#fff"><path d="M11.944 0A12 12 0 0 0 0 12a12 12 0 0 0 12 12 12 12 0 0 0 12-12A12 12 0 0 0 12 0a12 12 0 0 0-.056 0zm4.962 7.224c.1-.002.321.023.465.14a.506.506 0 0 1 .171.325c.016.093.036.306.02.472-.18 1.898-.962 6.502-1.36 8.627-.168.9-.499 1.201-.82 1.23-.696.065-1.225-.46-1.9-.902-1.056-.693-1.653-1.124-2.678-1.8-1.185-.78-.417-1.21.258-1.91.177-.184 3.247-2.977 3.307-3.23.007-.032.014-.15-.056-.212s-.174-.041-.249-.024c-.106.024-1.793 1.14-5.061 3.345-.479.33-.913.49-1.302.48-.428-.008-1.252-.241-1.865-.44-.752-.245-1.349-.374-1.297-.789.027-.216.325-.437.893-.663 3.498-1.524 5.83-2.529 6.998-3.014 3.332-1.386 4.025-1.627 4.476-1.635z"/></svg></span>
-            <span class="pri-ch-icon ch-ms"><svg viewBox="0 0 24 24" fill="#fff"><path d="M12 2C6.477 2 2 6.145 2 11.243c0 2.908 1.436 5.503 3.682 7.2V22l3.405-1.868c.907.252 1.871.388 2.913.388 5.523 0 10-4.145 10-9.244S17.523 2 12 2zm1.043 12.456l-2.545-2.717L5.5 14.458l5.418-5.75 2.608 2.717 4.935-2.717-5.418 5.748z"/></svg></span>
+        <article class="pri-card">
+          <span class="pri-role">Integre</span>
+          <h3 class="pri-name">Enterprise</h3>
+          <p class="pri-tag">Potencializa clínicas, franquias e operações de grande escala.</p>
+          <div class="pri-price-box">
+            <div class="pri-price"><span class="pri-amt sm">Sob medida</span></div>
+            <div class="pri-per">conforme unidades e volume</div>
+            <div class="pri-alt" aria-hidden="true"></div>
           </div>
-          <span class="pri-ch-label">Omnicanal completo</span>
-        </div>
-
-        <div class="pri-aria">
-          <span class="pri-aria-title"><span class="spark">✦</span> <b class="aria-name">Aria</b> — IA Ativa 24/7</span>
-          <p class="pri-aria-sub">Até 400 chats/mês agendando nos 4 canais</p>
-        </div>
-        <ul class="pri-feat">
-          <li><strong>Tudo do Sync</strong>, mais:</li>
-          <li>Até 8 profissionais · 1 Unidade</li>
-          <li>Pagamentos e sinais online</li>
-          <li>Relatórios detalhados</li>
-          <li>Suporte prioritário</li>
-        </ul>
-        <a href="#contacto" class="pri-cta">Começar agora</a>
-        <p class="pri-sub-cta">Ativação imediata · Configuração guiada</p>
-      </div>
-
-      <div class="pri-card">
-        <div>
-          <h3>Quantum</h3>
-          <p class="pri-card-desc">Para clínicas e operações de alto volume.</p>
-        </div>
-        <div class="pri-price">
-          <span class="pri-amt" data-annual="279" data-monthly="349">R$279</span>
-          <span class="pri-curr">BRL</span>
-        </div>
-        <span class="pri-iva">/mês</span>
-        <span class="pri-billing" data-annual="Cobrado anualmente" data-monthly="Cobrado mensalmente">Cobrado anualmente</span>
-
-        <div class="pri-channels">
-          <div class="pri-ch-icons">
-            <span class="pri-ch-icon ch-wa"><svg viewBox="0 0 24 24" fill="#fff"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347z"/><path d="M12 2C6.477 2 2 6.477 2 12c0 1.89.525 3.66 1.438 5.168L2 22l4.832-1.438A9.955 9.955 0 0012 22c5.523 0 10-4.477 10-10S17.523 2 12 2zm0 18a8 8 0 01-4.243-1.214l-.252-.149-2.868.852.852-2.868-.149-.252A8 8 0 1112 20z"/></svg></span>
-            <span class="pri-ch-icon ch-ig"><svg viewBox="0 0 24 24" fill="#fff"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zM12 0C8.741 0 8.333.014 7.053.072 2.695.272.273 2.69.073 7.052.014 8.333 0 8.741 0 12c0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98C8.333 23.986 8.741 24 12 24c3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98C15.668.014 15.259 0 12 0zm0 5.838a6.162 6.162 0 100 12.324 6.162 6.162 0 000-12.324zM12 16a4 4 0 110-8 4 4 0 010 8zm6.406-11.845a1.44 1.44 0 100 2.881 1.44 1.44 0 000-2.881z"/></svg></span>
-            <span class="pri-ch-icon ch-tg"><svg viewBox="0 0 24 24" fill="#fff"><path d="M11.944 0A12 12 0 0 0 0 12a12 12 0 0 0 12 12 12 12 0 0 0 12-12A12 12 0 0 0 12 0a12 12 0 0 0-.056 0zm4.962 7.224c.1-.002.321.023.465.14a.506.506 0 0 1 .171.325c.016.093.036.306.02.472-.18 1.898-.962 6.502-1.36 8.627-.168.9-.499 1.201-.82 1.23-.696.065-1.225-.46-1.9-.902-1.056-.693-1.653-1.124-2.678-1.8-1.185-.78-.417-1.21.258-1.91.177-.184 3.247-2.977 3.307-3.23.007-.032.014-.15-.056-.212s-.174-.041-.249-.024c-.106.024-1.793 1.14-5.061 3.345-.479.33-.913.49-1.302.48-.428-.008-1.252-.241-1.865-.44-.752-.245-1.349-.374-1.297-.789.027-.216.325-.437.893-.663 3.498-1.524 5.83-2.529 6.998-3.014 3.332-1.386 4.025-1.627 4.476-1.635z"/></svg></span>
-            <span class="pri-ch-icon ch-ms"><svg viewBox="0 0 24 24" fill="#fff"><path d="M12 2C6.477 2 2 6.145 2 11.243c0 2.908 1.436 5.503 3.682 7.2V22l3.405-1.868c.907.252 1.871.388 2.913.388 5.523 0 10-4.145 10-9.244S17.523 2 12 2zm1.043 12.456l-2.545-2.717L5.5 14.458l5.418-5.75 2.608 2.717 4.935-2.717-5.418 5.748z"/></svg></span>
+          <a href="#contacto" class="pri-btn">Falar com um especialista</a>
+          <p class="pri-subcta">Proposta e migração sob medida</p>
+          <div class="pri-aria">
+            <div class="pri-ch-ics">
+              <span class="pri-ch-chip"><img src="/assets/brands/whatsapp.svg" alt="WhatsApp" width="15" height="15"></span>
+              <span class="pri-ch-chip"><img src="/assets/brands/instagram.svg" alt="Instagram" width="15" height="15"></span>
+              <span class="pri-ch-chip"><img src="/assets/brands/telegram.svg" alt="Telegram" width="15" height="15"></span>
+              <span class="pri-ch-chip"><img src="/assets/brands/messenger.svg" alt="Messenger" width="15" height="15"></span>
+            </div>
+            <span class="pri-aria-title"><span class="aria-name">Aria</span> — IA ilimitada 24/7</span>
+            <span class="pri-aria-sub">Com treinamento e fluxos sob medida</span>
           </div>
-          <span class="pri-ch-label">Multi-conta omnicanal</span>
-        </div>
+          <ul class="pri-feat">
+            <li class="pri-feat-lead"><span><strong>Tudo do Quantum</strong>, mais:</span></li>
+            <li><span class="pri-chk" aria-hidden="true"><svg viewBox="0 0 12 12"><path d="M2 6.5 4.8 9.2 10 3"/></svg></span><span>Unidades ilimitadas e gestão centralizada</span></li>
+            <li><span class="pri-chk" aria-hidden="true"><svg viewBox="0 0 12 12"><path d="M2 6.5 4.8 9.2 10 3"/></svg></span><span>SLA garantido e gerente de conta</span></li>
+            <li><span class="pri-chk" aria-hidden="true"><svg viewBox="0 0 12 12"><path d="M2 6.5 4.8 9.2 10 3"/></svg></span><span>Integrações ERP/CRM sob medida</span></li>
+            <li><span class="pri-chk" aria-hidden="true"><svg viewBox="0 0 12 12"><path d="M2 6.5 4.8 9.2 10 3"/></svg></span><span>Migração completa e segurança avançada</span></li>
+          </ul>
+        </article>
 
-        <div class="pri-aria">
-          <span class="pri-aria-title"><span class="spark">✦</span> <b class="aria-name">Aria</b> — IA Ilimitada 24/7</span>
-          <p class="pri-aria-sub">Chats ilimitados + treinamento personalizado</p>
-        </div>
-        <ul class="pri-feat">
-          <li><strong>Tudo do Nexus</strong>, mais:</li>
-          <li>Profissionais ilimitados · Até 3 unidades</li>
-          <li>Integrações API e Webhooks</li>
-          <li>Suporte dedicado e Onboarding</li>
-        </ul>
-        <a href="#contacto" class="pri-cta">Começar agora</a>
-        <p class="pri-sub-cta">Acesso imediato + Configuração assistida</p>
       </div>
-
     </div>
 
-    <div class="pri-enterprise">
-      <div class="pri-ent-left">
-        <h3>Enterprise</h3>
-        <p>Para redes, franquias ou centros com +3 unidades: unidades ilimitadas, SLA garantido, integrações ERP/CRM sob medida, gerente de conta dedicado e migração completa.</p>
-      </div>
-      <a href="#contacto" class="pri-ent-cta">Falar com um especialista</a>
-    </div>
-
-    <p class="pri-note">Preços em BRL. Todos os planos incluem atualizações e suporte.</p>
+    <p class="pri-note">Preços em BRL. Todos os planos incluem atualizações contínuas e suporte.</p>
 
   </div>
 </section>
 
 <script>
-(function(){
-  var toggle=document.getElementById('priToggle'),
-      labels=document.querySelectorAll('.pri-toggle-label'),
-      amounts=document.querySelectorAll('.pri-amt'),
-      billings=document.querySelectorAll('.pri-billing');
-  if(!toggle)return;
-  toggle.addEventListener('click',function(){
-    var isAnnual=toggle.classList.toggle('on');
-    labels.forEach(function(l){l.classList.toggle('active',(l.dataset.period==='annual')===isAnnual);});
-    amounts.forEach(function(el){
-      var val=isAnnual?el.dataset.annual:el.dataset.monthly;
-      el.textContent='R$'+val;
+(function () {
+  function moveSlider(control, btn) {
+    var slider = control.querySelector('.slider-pill');
+    if (!slider || !btn) return;
+    slider.style.width = btn.offsetWidth + 'px';
+    slider.style.transform = 'translateX(' + btn.offsetLeft + 'px)';
+  }
+  var planControl = document.querySelector('#precios .plan-control');
+  if (!planControl) return;
+  var tabs = Array.prototype.slice.call(planControl.querySelectorAll('.seg-btn'));
+  var groups = document.querySelectorAll('#precios .pri-group');
+  function activateTab(tab, moveFocus) {
+    tabs.forEach(function (t) {
+      var active = t === tab;
+      t.classList.toggle('active', active);
+      t.setAttribute('aria-selected', active ? 'true' : 'false');
+      t.setAttribute('tabindex', active ? '0' : '-1');
     });
-    billings.forEach(function(el){el.textContent=isAnnual?el.dataset.annual:el.dataset.monthly;});
+    groups.forEach(function (g) { g.hidden = g.dataset.group !== tab.dataset.g; });
+    moveSlider(planControl, tab);
+    if (moveFocus) tab.focus();
+  }
+  tabs.forEach(function (tab, idx) {
+    tab.addEventListener('click', function () { activateTab(tab, false); });
+    tab.addEventListener('keydown', function (e) {
+      var n = idx;
+      if (e.key === 'ArrowRight') n = (idx + 1) % tabs.length;
+      else if (e.key === 'ArrowLeft') n = (idx - 1 + tabs.length) % tabs.length;
+      else if (e.key === 'Home') n = 0;
+      else if (e.key === 'End') n = tabs.length - 1;
+      else return;
+      e.preventDefault();
+      activateTab(tabs[n], true);
+    });
   });
+  var billingControl = document.querySelector('#precios .billing-control');
+  var billingBtns = Array.prototype.slice.call(billingControl.querySelectorAll('.seg-btn'));
+  var priceBoxes = document.querySelectorAll('#precios .pri-price-box[data-annual]');
+  function setBilling(btn) {
+    var mode = btn.dataset.billing;
+    billingBtns.forEach(function (b) {
+      var active = b === btn;
+      b.classList.toggle('active', active);
+      b.setAttribute('aria-pressed', active ? 'true' : 'false');
+    });
+    moveSlider(billingControl, btn);
+    priceBoxes.forEach(function (box) {
+      var amt = box.querySelector('.pri-amt');
+      var per = box.querySelector('.pri-per');
+      var alt = box.querySelector('.pri-alt');
+      if (mode === 'annual') {
+        amt.textContent = box.dataset.annual;
+        per.textContent = '/mês · cobrado anualmente';
+        alt.textContent = box.dataset.monthly + '/mês se pagar mês a mês';
+      } else {
+        amt.textContent = box.dataset.monthly;
+        per.textContent = '/mês · cobrado mensalmente';
+        alt.textContent = 'Economize 20% no anual (' + box.dataset.annual + '/mês)';
+      }
+    });
+  }
+  billingBtns.forEach(function (btn) { btn.addEventListener('click', function () { setBilling(btn); }); });
+  var controls = document.querySelectorAll('#precios .segmented-control');
+  function syncAll() { controls.forEach(function (c) { moveSlider(c, c.querySelector('.seg-btn.active') || c.querySelector('.seg-btn')); }); }
+  syncAll();
+  var rp = (document.fonts && document.fonts.ready) ? document.fonts.ready : Promise.resolve();
+  rp.then(function () { syncAll(); requestAnimationFrame(function () { controls.forEach(function (c) { c.classList.add('animated'); }); }); });
+  window.addEventListener('resize', syncAll);
 })();
 </script>
 
