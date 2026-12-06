@@ -610,3 +610,44 @@ p, li{text-wrap:pretty;}
 @media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--aria:#4FB3BF;}}
 :root[data-theme="dark"]{--aria:#4FB3BF;}
 .aria-name{font-weight:700;color:var(--aria);}
+
+/* ═══════════════ Cookie banner (consentimiento, estilo DYNX) ═══════════════ */
+.cookie-banner { position: fixed; left: 0; right: 0; bottom: 0; z-index: 1200; display: flex; align-items: center; justify-content: space-between; gap: 20px; flex-wrap: wrap; padding: 16px clamp(20px, 5vw, 72px); background: color-mix(in srgb, var(--surface) 97%, transparent); border-top: 1px solid var(--line); backdrop-filter: blur(16px); -webkit-backdrop-filter: blur(16px); box-shadow: 0 -10px 30px -18px rgba(8, 27, 35, .35); transform: translateY(115%); transition: transform .4s var(--ease-out); }
+.cookie-banner.visible { transform: translateY(0); }
+.cookie-text { flex: 1; min-width: 220px; font-size: 13px; line-height: 1.55; color: var(--ink2); margin: 0; }
+.cookie-text a { color: var(--acc-text); text-decoration: underline; }
+.cookie-actions { display: flex; gap: 10px; flex-shrink: 0; }
+.cookie-btn { padding: 9px 20px; border-radius: 999px; font-size: 13px; font-weight: 600; font-family: inherit; border: 1px solid transparent; cursor: pointer; transition: background .2s ease, border-color .2s ease, color .2s ease, transform .16s var(--ease-out); }
+.cookie-btn-accept { background: var(--acc); color: #fff; }
+.cookie-btn-accept:hover { background: color-mix(in srgb, var(--acc) 88%, black); transform: translateY(-1px); }
+.cookie-btn-decline { background: transparent; color: var(--ink2); border-color: var(--line); }
+.cookie-btn-decline:hover { border-color: var(--acc-text); color: var(--acc-text); }
+.cookie-btn:focus-visible { outline: 2px solid var(--acc-text); outline-offset: 2px; }
+/* Botón "Cookies" del footer: idéntico a los enlaces del footer */
+.ftr-links button.ftr-cookie { font-size: 14px; color: var(--muted); background: none; border: none; padding: 0; margin: 0; font-family: inherit; cursor: pointer; text-align: left; transition: color .2s ease; }
+.ftr-links button.ftr-cookie:hover, .ftr-links button.ftr-cookie:focus-visible { color: var(--link-hover); }
+@media (max-width: 560px) { .cookie-banner { flex-direction: column; align-items: stretch; gap: 12px; } .cookie-actions { justify-content: flex-end; } }
+
+/* ═══════════════ Páginas legales (modo lectura) ═══════════════ */
+.legal-wrap { max-width: 820px; margin-inline: auto; padding: clamp(104px, 12vw, 148px) clamp(20px, 5vw, 40px) clamp(64px, 8vw, 100px); }
+.legal-head { margin-bottom: 36px; padding-bottom: 28px; border-bottom: 1px solid var(--line); }
+.legal-eyebrow { display: inline-flex; align-items: center; gap: 9px; color: var(--acc-text); font-size: 11px; font-weight: 700; letter-spacing: .16em; text-transform: uppercase; }
+.legal-eyebrow::before { content: ""; width: 22px; height: 1px; background: currentColor; opacity: .7; }
+.legal-head h1 { margin: 16px 0 0; font-size: clamp(30px, 4.5vw, 44px); font-weight: 700; letter-spacing: -.035em; line-height: 1.1; color: var(--ink); }
+.legal-meta { margin: 14px 0 0; font-size: 13px; color: var(--muted); }
+.legal-doc { color: var(--ink2); font-size: 15.5px; line-height: 1.75; }
+.legal-doc > :first-child { margin-top: 0; }
+.legal-doc h2 { margin: 42px 0 0; font-size: 21px; font-weight: 700; letter-spacing: -.02em; line-height: 1.25; color: var(--ink); scroll-margin-top: 84px; }
+.legal-doc h3 { margin: 28px 0 0; font-size: 16px; font-weight: 700; color: var(--ink); }
+.legal-doc p { margin: 14px 0 0; }
+.legal-doc ul { margin: 14px 0 0; padding-left: 22px; }
+.legal-doc li { margin: 7px 0 0; }
+.legal-doc a { color: var(--acc-text); text-decoration: underline; text-underline-offset: 2px; }
+.legal-doc strong { color: var(--ink); font-weight: 700; }
+.legal-doc hr { margin: 40px 0 0; border: none; border-top: 1px solid var(--line); }
+.legal-doc blockquote { margin: 20px 0 0; padding: 14px 18px; border-left: 3px solid color-mix(in srgb, var(--acc) 40%, var(--line)); background: color-mix(in srgb, var(--acc) 5%, transparent); border-radius: 0 10px 10px 0; font-size: 14px; color: var(--ink2); }
+.legal-doc blockquote p { margin-top: 8px; } .legal-doc blockquote p:first-child { margin-top: 0; }
+.legal-table-wrap { overflow-x: auto; margin: 18px 0 0; -webkit-overflow-scrolling: touch; }
+.legal-doc table { width: 100%; border-collapse: collapse; font-size: 13.5px; min-width: 460px; }
+.legal-doc th, .legal-doc td { text-align: left; padding: 10px 12px; border: 1px solid var(--line); vertical-align: top; line-height: 1.5; }
+.legal-doc th { background: color-mix(in srgb, var(--acc) 6%, var(--surface)); color: var(--ink); font-weight: 700; }

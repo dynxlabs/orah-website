@@ -1,0 +1,256 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <script>try{var t=localStorage.getItem('orah-theme');if(t==='light'||t==='dark')document.documentElement.setAttribute('data-theme',t);}catch(e){}</script>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Privacy Policy — Orah</title>
+  <meta name="description" content="Orah Privacy Policy (useorah.com): what data we process, why, on what legal basis and your rights.">
+  <meta name="theme-color" content="#0e5e68">
+  <link rel="icon" type="image/svg+xml" href="/assets/icons/logo-square.svg">
+  <link rel="canonical" href="https://useorah.com/en/privacidad/">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://useorah.com/en/privacidad/">
+  <meta property="og:image" content="https://useorah.com/assets/og/og-B-EN.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Orah: business calendar with bookings">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta property="og:title" content="Privacy Policy — Orah">
+  <meta property="og:description" content="Orah Privacy Policy (useorah.com): what data we process, why, on what legal basis and your rights.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Figtree:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/assets/css/site.css?v=20261206">
+  <style>
+    :root{--font-sans:'Figtree';}
+    *{box-sizing:border-box;}
+    body{margin:0;font-family:var(--font-sans),system-ui,sans-serif;background:var(--page);color:var(--ink);}
+    button,input,select,textarea{font-family:inherit;}
+    /* El mega-menú es position:fixed (64px); las anclas internas caen debajo de él. */
+    html{scroll-padding-top:80px;}
+    [hidden]{display:none !important;}
+
+    /* ===== Aria · reserva multicanal ===== */
+    .mk-aria{padding:clamp(60px,8vw,104px) clamp(24px,5vw,72px);background:color-mix(in srgb,var(--acc) 5%,var(--page));border-top:1px solid var(--line);}
+    .mk-aria-inner{width:100%;max-width:1200px;margin-inline:auto;display:grid;grid-template-columns:1fr .95fr;align-items:center;gap:clamp(32px,5vw,76px);}
+    .mk-aria-copy h2{margin:16px 0 0;max-width:13ch;color:var(--ink);font-size:clamp(30px,3.8vw,46px);font-weight:600;letter-spacing:-.04em;line-height:1.07;}
+    .mk-aria-copy > p{max-width:48ch;margin:18px 0 0;color:var(--muted);font-size:15px;line-height:1.7;}
+    .mk-aria-note{display:inline-flex;align-items:center;gap:9px;margin-top:22px;padding:10px 14px;border:1px dashed color-mix(in srgb,var(--acc) 45%,var(--line));border-radius:11px;color:var(--ink2);font-size:12.5px;font-weight:600;}
+    .mk-aria-note svg{width:16px;height:16px;flex:none;color:var(--acc-text);}
+
+    .mk-chip-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:11px;}
+    .mk-chip{display:flex;align-items:center;gap:12px;padding:13px 14px;border:1px solid var(--line);border-radius:13px;background:var(--surface);}
+    .mk-chip-ic{width:36px;height:36px;flex:none;display:grid;place-items:center;background:none;}
+    .mk-chip-ic svg{width:19px;height:19px;}.mk-chip-ic img{width:34px;height:34px;display:block;}
+    .mk-chip-tx{min-width:0;display:grid;gap:1px;}
+    .mk-chip-tx b{color:var(--ink);font-size:13px;font-weight:700;}
+    .mk-chip-tx small{color:var(--muted);font-size:10px;}
+    @media (max-width:900px){.mk-aria-inner{grid-template-columns:1fr;}}
+    @media (max-width:440px){.mk-chip-grid{grid-template-columns:1fr;}}
+  </style>
+  <style>
+    /* ===== Legibilidad (impeccable typeset): mínimos por rol para todo el sitio — al publicar va a site.css ===== */
+    .prd-eyebrow, .lp-eyebrow{font-size:12px;letter-spacing:.14em;}
+    .prd-detail-number{font-size:12px;}
+    .prd-detail-status{font-size:12px;}
+    .prd-detail-card p{font-size:14px;}
+    .prd-roadmap-items strong{font-size:16px;}
+    .prd-roadmap-items p{font-size:14px;line-height:1.6;}
+    .prd-roadmap-items span{font-size:11px;}
+    .prd-feature-heading > span{font-size:11px;}
+    .prd-feature p{font-size:13px;}
+    .prd-page-copy > p:not(.prd-page-disclosure){color:var(--ink2);}
+    .prd-page-disclosure{font-size:12px;line-height:1.6;color:var(--ink2);}
+    .prd-demo-note{font-size:12px;color:var(--ink2);}
+    .prd-preview-copy span{font-size:13px;}
+    @media (max-width:600px){.prd-tabs button{font-size:12px;}}
+    .mk-chip-tx b{font-size:14px;}
+    .mk-chip-tx small{font-size:12px;}
+    .ftr-ct{font-size:12px;}
+    @media (min-width:901px){.prd-page-hero .prd-tabs{gap:5px;}.prd-page-hero .prd-tabs button{padding:8px 10px;}}
+    /* Etiqueta "Próximamente" junto al antetítulo de lo que aún no está listo */
+    .soon-row{display:flex;align-items:center;flex-wrap:wrap;gap:10px;}
+    .soon-pill{border-radius:999px;padding:4px 9px;background:color-mix(in srgb,var(--warn) 12%,var(--surface));color:var(--warn);font-size:11px;font-weight:700;letter-spacing:.04em;}
+    /* ===== Polish (impeccable polish) ===== */
+    /* Cortes de línea: títulos equilibrados y párrafos sin palabras sueltas al final */
+    h1, h2, h3, .prd-roadmap-items strong{text-wrap:balance;}
+    p, li{text-wrap:pretty;}
+    .prd-page-disclosure{max-width:54ch;}
+    /* Botón principal en modo oscuro: sombra neutra, sin brillo turquesa */
+    @media (prefers-color-scheme:dark){:root:not([data-theme="light"]) .prd-primary-link{box-shadow:0 10px 22px -12px rgba(0,0,0,.7);}}
+    :root[data-theme="dark"] .prd-primary-link{box-shadow:0 10px 22px -12px rgba(0,0,0,.7);}
+    /* Enlaces de navegación (footer y mega-menú): turquesa visible al pasar el cursor (y con teclado) */
+    :root{--link-hover:#0f7d89;}
+    @media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--link-hover:#4FB3BF;}}
+    :root[data-theme="dark"]{--link-hover:#4FB3BF;}
+    .ftr-links a:hover, .ftr-panel:hover, .ftr-dynx:hover, .ftr-social a:hover,
+    .ftr-links a:focus-visible, .ftr-panel:focus-visible, .ftr-dynx:focus-visible, .ftr-social a:focus-visible{color:var(--link-hover);}
+    .ftr-startcta:focus-visible{color:var(--ink);}
+    .ftr-panel, .ftr-startcta{transition:color .15s ease;}
+    .mm-navbtn:hover, .mm-navbtn.active, .mm-navbtn:focus-visible,
+    .mm-p-link:hover, .mm-s-link:hover, .mm-p-link:focus-visible, .mm-s-link:focus-visible,
+    .mm-res:hover .mm-res-t, .mm-res:focus-visible .mm-res-t, .mm-dlinks a:hover, .mm-dlinks a:focus-visible{color:var(--link-hover);}
+    .mm-res-t, .mm-dlinks a{transition:color .15s ease;}
+    /* Aria: siempre en negrita y con su color (turquesa de "rah" del logo; en claro, versión profunda por contraste) */
+    :root{--aria:#146a75;}
+    @media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--aria:#4FB3BF;}}
+    :root[data-theme="dark"]{--aria:#4FB3BF;}
+    .aria-name{font-weight:700;color:var(--aria);}
+  </style>
+  <link rel="alternate" hreflang="es" href="https://useorah.com/privacidad/"/>
+  <link rel="alternate" hreflang="en" href="https://useorah.com/en/privacidad/"/>
+  <link rel="alternate" hreflang="pt-br" href="https://useorah.com/pt-br/privacidad/"/>
+  <link rel="alternate" hreflang="x-default" href="https://useorah.com/privacidad/"/>
+</head>
+<body>
+
+<!-- ───────────── Header (mega-menú) — idéntico a la landing ───────────── -->
+<header class="mm" id="mm">
+  <div class="mm-inner">
+    <div class="mm-left">
+      <a href="/en/" class="mm-logo" aria-label="Orah"><img src="/assets/icons/logo.svg" alt="Orah"></a>
+      <nav class="mm-nav" aria-label="Main navigation" id="mm-nav">
+        <button type="button" class="mm-navbtn" data-menu="producto" aria-expanded="false">Product</button>
+        <button type="button" class="mm-navbtn" data-menu="rubros" aria-expanded="false">Industries</button>
+        <button type="button" class="mm-navbtn" data-menu="precios" aria-expanded="false">Pricing</button>
+        <button type="button" class="mm-navbtn" data-menu="recursos" aria-expanded="false">Resources</button>
+      </nav>
+      <button type="button" class="mm-icon mm-search-btn" aria-label="Search" title="Buscar" id="mm-search-open">
+        <svg viewBox="0 0 24 24" fill="none"><circle cx="11" cy="11" r="7" stroke="currentColor"/><path d="m20 20-3.6-3.6" stroke="currentColor" stroke-linecap="round"/></svg>
+      </button>
+    </div>
+    <div class="mm-actions">
+      <nav class="mm-langsw" id="mm-langsw" aria-label="Language" data-i="2">
+        <span class="mm-langsw-knob" aria-hidden="true"></span>
+        <a href="/privacidad/" lang="es" hreflang="es" title="Español">ES</a>
+        <a href="/pt-br/privacidad/" lang="pt-BR" hreflang="pt-br" title="Português (Brasil)">PT</a>
+        <a href="/en/privacidad/" lang="en" hreflang="en" aria-current="true" title="English">EN</a>
+      </nav>
+      <button type="button" class="mm-themesw" id="mm-theme" role="switch" aria-checked="false" aria-label="Dark mode" title="Modo oscuro">
+        <span class="mm-knob" aria-hidden="true">
+          <svg class="mm-sun" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4"/><path d="M12 2.5v2M12 19.5v2M2.5 12h2M19.5 12h2M5.3 5.3l1.4 1.4M17.3 17.3l1.4 1.4M18.7 5.3l-1.4 1.4M6.7 17.3l-1.4 1.4"/></svg>
+          <svg class="mm-moon" viewBox="0 0 24 24"><path d="M20 14.5A8 8 0 1 1 9.5 4a6.5 6.5 0 0 0 10.5 10.5z"/></svg>
+        </span>
+      </button>
+      <button type="button" class="mm-burger" aria-label="Menu" aria-expanded="false" id="mm-burger"><span></span><span></span><span></span></button>
+    </div>
+  </div>
+
+  <!-- Mega-panel -->
+  <div class="mm-mega" id="mm-mega">
+    <div class="mm-mega-inner" id="mm-mega-inner"></div>
+  </div>
+</header>
+<div class="mm-backdrop" id="mm-backdrop" hidden></div>
+
+<!-- Drawer móvil -->
+<div class="mm-drawer" id="mm-drawer"></div>
+
+<!-- Buscador -->
+<div class="mm-search" id="mm-search" hidden>
+  <div class="mm-search-box">
+    <div class="mm-search-top">
+      <svg viewBox="0 0 24 24" fill="none"><circle cx="11" cy="11" r="7" stroke="currentColor"/><path d="m20 20-3.6-3.6" stroke="currentColor" stroke-linecap="round"/></svg>
+      <input id="mm-search-input" placeholder="Buscar en Orah…" aria-label="Search Orah">
+      <button type="button" class="mm-esc" id="mm-search-close">Esc</button>
+    </div>
+    <div class="mm-results" id="mm-results"></div>
+  </div>
+</div>
+
+<main class="legal-wrap">
+  <header class="legal-head">
+    <span class="legal-eyebrow">Legal</span>
+    <h1>Privacy Policy — Orah</h1>
+    <p class="legal-meta">Last updated: December 6, 2026 · Controller: Dynamic Neuromorphic Labs SpA (DYNX Labs)</p>
+  </header>
+  <article class="legal-doc">
+<p><strong>Orah</strong> is a booking platform by <strong><a href="https://dynxlabs.com">DYNX Labs</a></strong>. On this page we explain, in plain terms, what data we process through the site <strong>useorah.com</strong>, for what purpose, on what legal basis and what rights you have, wherever you are. The specifics for your country or region are at the end, in <strong>Section 15 (Regional provisions)</strong>.</p>
+<hr>
+<h2>1. Who we are</h2>
+<p>Data controller: <strong>Dynamic Neuromorphic Labs SpA</strong>, operating as <strong>DYNX Labs</strong>, a company incorporated and domiciled in <strong>Chile</strong>, owner of the <strong>Orah</strong> product. For any privacy matter write to us at <strong>privacy@dynxlabs.com</strong>.</p>
+<p>We process your data as a <strong>controller</strong> when we decide what it is used for (for example, your enquiries on this site). When we process data <strong>on behalf of a business client</strong> that has contracted Orah to manage its bookings, we act as a <strong>processor</strong> and follow its instructions; in that case the privacy policy of that business also applies.</p>
+<h2>2. What this applies to</h2>
+<p>This policy covers the public site <strong>useorah.com</strong>, its contact forms and our commercial communications. It does <strong>not</strong> cover the data processing that takes place <strong>inside the Orah platform</strong> contracted by a business (the <code>app.orah…</code> / <code>admin.orah…</code> dashboards and its end customers' bookings): that processing is governed by the corresponding contract and data protection addendum, in which the business acts as <strong>controller</strong> and Orah/DYNX Labs as <strong>processor</strong>.</p>
+<h2>3. Legal framework</h2>
+<p>We process your data in accordance with the data protection legislation applicable to you based on your location. As a general basis we apply principles common to those laws —lawfulness, purpose limitation, proportionality, transparency, security and accountability— and we respect the rights each law recognises. The specific rules per region (Chile, European Union/EEA, United Kingdom, Switzerland, Brazil, United States/California, among others) are set out in <strong>Section 15</strong>.</p>
+<h2>4. What data we collect</h2>
+<p>We collect only what is necessary:</p>
+<ul><li><strong>Contact:</strong> name, email, phone or WhatsApp, company.</li><li><strong>About your enquiry:</strong> industry, country/region, interest in Orah and whatever you choose to tell us about your need.</li><li><strong>Technical browsing data:</strong> where applicable, data such as IP address, browser type and pages visited, depending on the site's tools.</li></ul>
+<p>We do not ask for sensitive data. Please do not include it in the forms, nor third-party data without their authorisation.</p>
+<h2>5. What we use it for and on what basis</h2>
+<ul><li><strong>Responding to your enquiry and commercial follow-up</strong> — basis: your consent when submitting the form and/or pre-contractual measures.</li><li><strong>Managing the relationship with clients and providers</strong> — basis: performance of a contract.</li><li><strong>Complying with legal obligations</strong> (e.g. tax) — basis: legal obligation.</li><li><strong>Sending you commercial communications</strong>, only if you authorise it — basis: consent (you can unsubscribe at any time).</li><li><strong>Improving and protecting our site and services</strong> (security, fraud prevention, analytics) — basis: legitimate interest, balanced against your rights.</li></ul>
+<h2>6. Cookies and consent</h2>
+<p>We use the cookies listed below. You can <strong>accept or reject</strong> analytics cookies through our <strong>cookie banner</strong> (Orah's own, with no external consent management providers), and change your choice at any time from the <strong>"Cookies"</strong> link in the footer.</p>
+<div class="legal-table-wrap"><table><thead><tr><th>Cookie</th><th>Type</th><th>Purpose</th><th>Requires your consent?</th><th>Duration</th></tr></thead><tbody><tr><td><code>orah-cookie-consent</code></td><td>Necessary</td><td>Store your cookie choice</td><td>No</td><td>6 months</td></tr><tr><td><code>_ga</code></td><td>Analytics (Google Analytics 4)</td><td>Distinguish visitors to measure visits, page views and traffic source</td><td><strong>Yes</strong> (prior)</td><td>13 months</td></tr><tr><td><code><em>ga</em>*</code></td><td>Analytics (Google Analytics 4, property-specific)</td><td>Keep the measurement session state</td><td><strong>Yes</strong> (prior)</td><td>13 months</td></tr></tbody></table></div>
+<p><strong>We do not use third-party marketing or advertising cookies</strong>, nor social media pixels. We do not send the analytics any data that directly identifies you (name, email or phone).</p>
+<h2>7. Who we share your data with</h2>
+<p>We work with a small number of providers that act as <strong>data processors</strong>: they access your data only to provide us their service and on our behalf, under the instructions and safeguards we agree with them. Today they are:</p>
+<div class="legal-table-wrap"><table><thead><tr><th>Provider</th><th>Purpose</th></tr></thead><tbody><tr><td><strong>GitHub, Inc.</strong></td><td>Website hosting (GitHub Pages)</td></tr><tr><td><strong>Cloudflare, Inc.</strong></td><td>Content delivery network (CDN), DNS and email forwarding</td></tr><tr><td><strong>Google LLC</strong></td><td>Analytics (Google Analytics 4, when enabled) and indexing (Search Console)</td></tr></tbody></table></div>
+<p><strong>We do not sell your data.</strong> We share information with third parties only where there is a legal basis (providing the service you requested, a legal obligation or your consent).</p>
+<h2>8. International transfers</h2>
+<p>We operate nationally and internationally. Our providers (GitHub, Cloudflare and Google) are located in the <strong>United States</strong>, so some of your data may be processed there. When we transfer data outside your country or region, we apply the safeguards required by applicable law to protect your information (for example, <strong>standard contractual clauses</strong> or other recognised mechanisms).</p>
+<h2>9. Artificial intelligence</h2>
+<p>Orah incorporates AI features (for example, <b class="aria-name">Aria</b>, the conversational assistance). On the public site useorah.com, any use of AI supports tasks such as classifying or answering enquiries; AI outputs <strong>support</strong> human decisions and do not replace them in matters with legal effects or a significant impact on people. We do not use your personal data to train general-purpose models.</p>
+<h2>10. How long we keep your data</h2>
+<p>We keep your data only as long as necessary for the purpose that originated it and to comply with legal obligations; afterwards we delete or anonymise it. For reference: commercial enquiries are kept for as long as their handling and follow-up last; accounting information, for the applicable legal periods.</p>
+<h2>11. Your rights</h2>
+<p>Regardless of your country, you can exercise your rights of <strong>access, rectification, erasure (cancellation) and objection</strong> —and any others your legislation recognises— by writing to <strong>privacy@dynxlabs.com</strong>. We will respond within the legal deadlines and, as a commitment, within a maximum of <strong>10 business days</strong>. We may ask you for information to verify your identity. Depending on your region, you may have additional rights and an authority to complain to: see <strong>Section 15</strong>.</p>
+<h2>12. Security</h2>
+<p>We apply reasonable technical and organisational measures to protect your data (access control, encryption in transit, security logs). No system is infallible, but we work to reduce the risks.</p>
+<h2>13. Minors</h2>
+<p>Our services are not directed at minors and we do not request their data through our commercial channels.</p>
+<h2>14. Third-party links</h2>
+<p>Our site may link to external pages. We do not control their privacy practices; we recommend reviewing their policies before giving them data.</p>
+<hr>
+<h2>15. Regional provisions</h2>
+<p>This section supplements the above with the rules specific to each region. In the event of a conflict between the general body and this section, the <strong>regional provision</strong> that applies to you <strong>prevails</strong>. The rights in <strong>Section 11</strong> apply in all regions; below we indicate the additional rights and the authority you can complain to in your country.</p>
+<h3>15.1 Latin America</h3>
+<p>We process your data in accordance with your country's data protection law. You can exercise your rights by writing to <strong>privacy@dynxlabs.com</strong> and, if you consider it necessary, complain to the authority that applies to you:</p>
+<div class="legal-table-wrap"><table><thead><tr><th>Country</th><th>Applicable law</th><th>Supervisory authority</th></tr></thead><tbody><tr><td><strong>Chile</strong></td><td>Law No. 19,628 (in force today)</td><td>Personal Data Protection Agency *(see note)*</td></tr><tr><td><strong>Colombia</strong></td><td>Law 1581 of 2012</td><td>Superintendence of Industry and Commerce (SIC) — Delegate Office for Personal Data Protection</td></tr><tr><td><strong>Mexico</strong></td><td>LFPDPPP — <strong>ARCO</strong> rights</td><td>INAI, or the authority that replaces it under the institutional framework in force</td></tr><tr><td><strong>Peru</strong></td><td>Law No. 29733 — <strong>ARCO</strong> rights</td><td>National Authority for Personal Data Protection (ANPD), Ministry of Justice</td></tr><tr><td><strong>Argentina</strong></td><td>Law No. 25,326</td><td>Agency for Access to Public Information (AAIP)</td></tr><tr><td><strong>Brazil</strong></td><td>General Data Protection Law (LGPD, Law No. 13,709/2018)</td><td>National Data Protection Authority (ANPD)</td></tr><tr><td><strong>Venezuela</strong></td><td>Constitutional guarantee of *habeas data* (art. 28 of the Constitution)</td><td>Courts and sector authorities, as the case may be</td></tr></tbody></table></div>
+<blockquote><p><strong>Note (Chile):</strong> the amendments introduced by <strong>Law No. 21,719</strong> —which creates the Personal Data Protection Agency— will enter into force on the date set by law (expected <strong>October 15, 2027</strong>, subject to its official publication in the Diario Oficial). From its entry into force you will be able to complain to that Agency.</p></blockquote>
+<h3>15.2 European Union, European Economic Area (EEA), United Kingdom and Switzerland</h3>
+<p>If you are in these regions, we process your data in accordance with the <strong>General Data Protection Regulation (GDPR)</strong> and equivalent local laws (UK GDPR, Swiss FADP). In particular:</p>
+<ul><li><strong>Legal bases:</strong> consent, performance of a contract, legal obligation or legitimate interest, as the case may be (Section 5).</li><li><strong>Extended rights:</strong> in addition to those in Section 11, you have the right to <strong>restriction of processing</strong>, to <strong>portability</strong> and to <strong>withdraw your consent</strong> at any time, without this affecting the lawfulness of prior processing.</li><li><strong>International transfers:</strong> when we transfer data outside the EEA/UK/Switzerland, we use recognised mechanisms (e.g. <strong>standard contractual clauses</strong>).</li><li><strong>Supervisory authority:</strong> you can lodge a complaint with your country's authority.</li><li><strong>EU / UK representative:</strong> if article 27 GDPR requires us to appoint a representative in the EU/UK, we will designate one and publish their contact details here.</li></ul>
+<h3>15.3 United States (including California)</h3>
+<p>If you reside in the United States, you may have rights under your state's law. In <strong>California</strong> (CCPA/CPRA) you have the right to <strong>know</strong> what information we collect, to <strong>access</strong> and <strong>delete</strong> your information, to <strong>correct</strong> it and to <strong>not be discriminated against</strong> for exercising your rights. <strong>We do not sell or share</strong> your personal information in the sense of those laws. To exercise these rights, write to us at <strong>privacy@dynxlabs.com</strong>.</p>
+<hr>
+<h2>16. Changes and contact</h2>
+<p>We will publish any change on this same page, with its update date. For privacy enquiries: <strong>privacy@dynxlabs.com</strong> · Orah is a product of <strong><a href="https://dynxlabs.com">DYNX Labs</a></strong>.</p>
+  </article>
+</main>
+
+<footer class="ftr" id="contacto">
+  <div class="ftr-inner">
+    <div class="ftr-grid">
+      <div class="ftr-brand">
+        <a href="/en/" class="ftr-logo" aria-label="Orah"><img src="/assets/icons/logo.svg" alt="Orah"></a>
+        <p class="ftr-product">A <a class="ftr-dynx" href="https://dynxlabs.com" target="_blank" rel="noopener noreferrer">DYNX Labs</a> Product</p>
+        <p class="ftr-tag">Book more. Work less. The booking platform by <a class="ftr-dynx" href="https://dynxlabs.com" target="_blank" rel="noopener noreferrer">DYNX Labs</a> so your business fills itself.</p>
+        <div class="ftr-social">
+          <a href="https://www.linkedin.com/company/dynxlabs" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433a2.062 2.062 0 0 1-2.063-2.065 2.064 2.064 0 1 1 2.063 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></svg></a>
+          <a href="https://www.instagram.com/dynx.labs" target="_blank" rel="noopener noreferrer" aria-label="Instagram"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z"/></svg></a>
+          <a href="https://x.com/dynxlabs" target="_blank" rel="noopener noreferrer" aria-label="X"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M18.901 1.153h3.68l-8.04 9.19L24 22.846h-7.406l-5.8-7.584-6.638 7.584H.474l8.6-9.83L0 1.154h7.594l5.243 6.932ZM17.61 20.644h2.039L6.486 3.24H4.298Z"/></svg></a>
+          <a href="https://wa.me/56984657801" target="_blank" rel="noopener noreferrer" aria-label="WhatsApp"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z"/></svg></a>
+        </div>
+      </div>
+      <div class="ftr-col"><h3 class="ftr-ct">Product</h3><ul class="ftr-links"><li><a href="/en/producto/">Schedule</a></li><li><a href="/en/producto/#capacidades">Booking page</a></li><li><a href="/en/producto/#roadmap">WhatsApp reminders</a></li><li><a href="/en/producto/#roadmap">Payments and deposits</a></li><li><a href="/en/producto/#capacidades">Team and multi-location</a></li><li><a href="/en/producto/#capacidades">Reports</a></li></ul></div>
+      <div class="ftr-col"><h3 class="ftr-ct">Industries</h3><ul class="ftr-links"><li><a href="/en/rubros/clinicas-dentales/">Dental clinics and offices</a></li><li><a href="/en/rubros/belleza-estetica/">Beauty and aesthetics</a></li></ul></div>
+      <div class="ftr-col"><h3 class="ftr-ct">Resources</h3><ul class="ftr-links"><li><a href="/en/#contacto">Guides</a></li><li><a href="/en/#contacto">Help center</a></li><li><a href="/en/#contacto">Success stories</a></li></ul></div>
+      <div class="ftr-col"><h3 class="ftr-ct">Legal</h3><ul class="ftr-links"><li><a href="/en/privacidad/">Privacy</a></li><li><a href="/en/terminos/">Terms</a></li><li><button type="button" class="ftr-cookie" data-cookie-settings>Cookies</button></li></ul></div>
+    </div>
+    <div class="ftr-bottom">
+      <p class="ftr-copy">© 2026 Orah · <a class="ftr-dynx" href="https://dynxlabs.com" target="_blank" rel="noopener noreferrer">DYNX Labs</a>. All rights reserved.</p>
+      <div class="ftr-end">
+        <a class="ftr-panel" href="https://app.useorah.com" rel="noopener">Go to the dashboard ↗</a>
+        <a class="ftr-startcta" href="/en/#producto">See demo ↗</a>
+      </div>
+    </div>
+  </div>
+</footer>
+</div>
+
+<script src="/assets/js/site.en.js?v=20261206" defer></script>
+</body>
+</html>

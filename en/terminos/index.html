@@ -1,0 +1,291 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <script>try{var t=localStorage.getItem('orah-theme');if(t==='light'||t==='dark')document.documentElement.setAttribute('data-theme',t);}catch(e){}</script>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Terms of Use — Orah</title>
+  <meta name="description" content="Terms and Conditions of use of useorah.com and the Orah booking platform.">
+  <meta name="theme-color" content="#0e5e68">
+  <link rel="icon" type="image/svg+xml" href="/assets/icons/logo-square.svg">
+  <link rel="canonical" href="https://useorah.com/en/terminos/">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://useorah.com/en/terminos/">
+  <meta property="og:image" content="https://useorah.com/assets/og/og-B-EN.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Orah: business calendar with bookings">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta property="og:title" content="Terms of Use — Orah">
+  <meta property="og:description" content="Terms and Conditions of use of useorah.com and the Orah booking platform.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Figtree:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/assets/css/site.css?v=20261206">
+  <style>
+    :root{--font-sans:'Figtree';}
+    *{box-sizing:border-box;}
+    body{margin:0;font-family:var(--font-sans),system-ui,sans-serif;background:var(--page);color:var(--ink);}
+    button,input,select,textarea{font-family:inherit;}
+    /* El mega-menú es position:fixed (64px); las anclas internas caen debajo de él. */
+    html{scroll-padding-top:80px;}
+    [hidden]{display:none !important;}
+
+    /* ===== Aria · reserva multicanal ===== */
+    .mk-aria{padding:clamp(60px,8vw,104px) clamp(24px,5vw,72px);background:color-mix(in srgb,var(--acc) 5%,var(--page));border-top:1px solid var(--line);}
+    .mk-aria-inner{width:100%;max-width:1200px;margin-inline:auto;display:grid;grid-template-columns:1fr .95fr;align-items:center;gap:clamp(32px,5vw,76px);}
+    .mk-aria-copy h2{margin:16px 0 0;max-width:13ch;color:var(--ink);font-size:clamp(30px,3.8vw,46px);font-weight:600;letter-spacing:-.04em;line-height:1.07;}
+    .mk-aria-copy > p{max-width:48ch;margin:18px 0 0;color:var(--muted);font-size:15px;line-height:1.7;}
+    .mk-aria-note{display:inline-flex;align-items:center;gap:9px;margin-top:22px;padding:10px 14px;border:1px dashed color-mix(in srgb,var(--acc) 45%,var(--line));border-radius:11px;color:var(--ink2);font-size:12.5px;font-weight:600;}
+    .mk-aria-note svg{width:16px;height:16px;flex:none;color:var(--acc-text);}
+
+    .mk-chip-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:11px;}
+    .mk-chip{display:flex;align-items:center;gap:12px;padding:13px 14px;border:1px solid var(--line);border-radius:13px;background:var(--surface);}
+    .mk-chip-ic{width:36px;height:36px;flex:none;display:grid;place-items:center;background:none;}
+    .mk-chip-ic svg{width:19px;height:19px;}.mk-chip-ic img{width:34px;height:34px;display:block;}
+    .mk-chip-tx{min-width:0;display:grid;gap:1px;}
+    .mk-chip-tx b{color:var(--ink);font-size:13px;font-weight:700;}
+    .mk-chip-tx small{color:var(--muted);font-size:10px;}
+    @media (max-width:900px){.mk-aria-inner{grid-template-columns:1fr;}}
+    @media (max-width:440px){.mk-chip-grid{grid-template-columns:1fr;}}
+  </style>
+  <style>
+    /* ===== Legibilidad (impeccable typeset): mínimos por rol para todo el sitio — al publicar va a site.css ===== */
+    .prd-eyebrow, .lp-eyebrow{font-size:12px;letter-spacing:.14em;}
+    .prd-detail-number{font-size:12px;}
+    .prd-detail-status{font-size:12px;}
+    .prd-detail-card p{font-size:14px;}
+    .prd-roadmap-items strong{font-size:16px;}
+    .prd-roadmap-items p{font-size:14px;line-height:1.6;}
+    .prd-roadmap-items span{font-size:11px;}
+    .prd-feature-heading > span{font-size:11px;}
+    .prd-feature p{font-size:13px;}
+    .prd-page-copy > p:not(.prd-page-disclosure){color:var(--ink2);}
+    .prd-page-disclosure{font-size:12px;line-height:1.6;color:var(--ink2);}
+    .prd-demo-note{font-size:12px;color:var(--ink2);}
+    .prd-preview-copy span{font-size:13px;}
+    @media (max-width:600px){.prd-tabs button{font-size:12px;}}
+    .mk-chip-tx b{font-size:14px;}
+    .mk-chip-tx small{font-size:12px;}
+    .ftr-ct{font-size:12px;}
+    @media (min-width:901px){.prd-page-hero .prd-tabs{gap:5px;}.prd-page-hero .prd-tabs button{padding:8px 10px;}}
+    /* Etiqueta "Próximamente" junto al antetítulo de lo que aún no está listo */
+    .soon-row{display:flex;align-items:center;flex-wrap:wrap;gap:10px;}
+    .soon-pill{border-radius:999px;padding:4px 9px;background:color-mix(in srgb,var(--warn) 12%,var(--surface));color:var(--warn);font-size:11px;font-weight:700;letter-spacing:.04em;}
+    /* ===== Polish (impeccable polish) ===== */
+    /* Cortes de línea: títulos equilibrados y párrafos sin palabras sueltas al final */
+    h1, h2, h3, .prd-roadmap-items strong{text-wrap:balance;}
+    p, li{text-wrap:pretty;}
+    .prd-page-disclosure{max-width:54ch;}
+    /* Botón principal en modo oscuro: sombra neutra, sin brillo turquesa */
+    @media (prefers-color-scheme:dark){:root:not([data-theme="light"]) .prd-primary-link{box-shadow:0 10px 22px -12px rgba(0,0,0,.7);}}
+    :root[data-theme="dark"] .prd-primary-link{box-shadow:0 10px 22px -12px rgba(0,0,0,.7);}
+    /* Enlaces de navegación (footer y mega-menú): turquesa visible al pasar el cursor (y con teclado) */
+    :root{--link-hover:#0f7d89;}
+    @media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--link-hover:#4FB3BF;}}
+    :root[data-theme="dark"]{--link-hover:#4FB3BF;}
+    .ftr-links a:hover, .ftr-panel:hover, .ftr-dynx:hover, .ftr-social a:hover,
+    .ftr-links a:focus-visible, .ftr-panel:focus-visible, .ftr-dynx:focus-visible, .ftr-social a:focus-visible{color:var(--link-hover);}
+    .ftr-startcta:focus-visible{color:var(--ink);}
+    .ftr-panel, .ftr-startcta{transition:color .15s ease;}
+    .mm-navbtn:hover, .mm-navbtn.active, .mm-navbtn:focus-visible,
+    .mm-p-link:hover, .mm-s-link:hover, .mm-p-link:focus-visible, .mm-s-link:focus-visible,
+    .mm-res:hover .mm-res-t, .mm-res:focus-visible .mm-res-t, .mm-dlinks a:hover, .mm-dlinks a:focus-visible{color:var(--link-hover);}
+    .mm-res-t, .mm-dlinks a{transition:color .15s ease;}
+    /* Aria: siempre en negrita y con su color (turquesa de "rah" del logo; en claro, versión profunda por contraste) */
+    :root{--aria:#146a75;}
+    @media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--aria:#4FB3BF;}}
+    :root[data-theme="dark"]{--aria:#4FB3BF;}
+    .aria-name{font-weight:700;color:var(--aria);}
+  </style>
+  <link rel="alternate" hreflang="es" href="https://useorah.com/terminos/"/>
+  <link rel="alternate" hreflang="en" href="https://useorah.com/en/terminos/"/>
+  <link rel="alternate" hreflang="pt-br" href="https://useorah.com/pt-br/terminos/"/>
+  <link rel="alternate" hreflang="x-default" href="https://useorah.com/terminos/"/>
+</head>
+<body>
+
+<!-- ───────────── Header (mega-menú) — idéntico a la landing ───────────── -->
+<header class="mm" id="mm">
+  <div class="mm-inner">
+    <div class="mm-left">
+      <a href="/en/" class="mm-logo" aria-label="Orah"><img src="/assets/icons/logo.svg" alt="Orah"></a>
+      <nav class="mm-nav" aria-label="Main navigation" id="mm-nav">
+        <button type="button" class="mm-navbtn" data-menu="producto" aria-expanded="false">Product</button>
+        <button type="button" class="mm-navbtn" data-menu="rubros" aria-expanded="false">Industries</button>
+        <button type="button" class="mm-navbtn" data-menu="precios" aria-expanded="false">Pricing</button>
+        <button type="button" class="mm-navbtn" data-menu="recursos" aria-expanded="false">Resources</button>
+      </nav>
+      <button type="button" class="mm-icon mm-search-btn" aria-label="Search" title="Buscar" id="mm-search-open">
+        <svg viewBox="0 0 24 24" fill="none"><circle cx="11" cy="11" r="7" stroke="currentColor"/><path d="m20 20-3.6-3.6" stroke="currentColor" stroke-linecap="round"/></svg>
+      </button>
+    </div>
+    <div class="mm-actions">
+      <nav class="mm-langsw" id="mm-langsw" aria-label="Language" data-i="2">
+        <span class="mm-langsw-knob" aria-hidden="true"></span>
+        <a href="/terminos/" lang="es" hreflang="es" title="Español">ES</a>
+        <a href="/pt-br/terminos/" lang="pt-BR" hreflang="pt-br" title="Português (Brasil)">PT</a>
+        <a href="/en/terminos/" lang="en" hreflang="en" aria-current="true" title="English">EN</a>
+      </nav>
+      <button type="button" class="mm-themesw" id="mm-theme" role="switch" aria-checked="false" aria-label="Dark mode" title="Modo oscuro">
+        <span class="mm-knob" aria-hidden="true">
+          <svg class="mm-sun" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4"/><path d="M12 2.5v2M12 19.5v2M2.5 12h2M19.5 12h2M5.3 5.3l1.4 1.4M17.3 17.3l1.4 1.4M18.7 5.3l-1.4 1.4M6.7 17.3l-1.4 1.4"/></svg>
+          <svg class="mm-moon" viewBox="0 0 24 24"><path d="M20 14.5A8 8 0 1 1 9.5 4a6.5 6.5 0 0 0 10.5 10.5z"/></svg>
+        </span>
+      </button>
+      <button type="button" class="mm-burger" aria-label="Menu" aria-expanded="false" id="mm-burger"><span></span><span></span><span></span></button>
+    </div>
+  </div>
+
+  <!-- Mega-panel -->
+  <div class="mm-mega" id="mm-mega">
+    <div class="mm-mega-inner" id="mm-mega-inner"></div>
+  </div>
+</header>
+<div class="mm-backdrop" id="mm-backdrop" hidden></div>
+
+<!-- Drawer móvil -->
+<div class="mm-drawer" id="mm-drawer"></div>
+
+<!-- Buscador -->
+<div class="mm-search" id="mm-search" hidden>
+  <div class="mm-search-box">
+    <div class="mm-search-top">
+      <svg viewBox="0 0 24 24" fill="none"><circle cx="11" cy="11" r="7" stroke="currentColor"/><path d="m20 20-3.6-3.6" stroke="currentColor" stroke-linecap="round"/></svg>
+      <input id="mm-search-input" placeholder="Buscar en Orah…" aria-label="Search Orah">
+      <button type="button" class="mm-esc" id="mm-search-close">Esc</button>
+    </div>
+    <div class="mm-results" id="mm-results"></div>
+  </div>
+</div>
+
+<main class="legal-wrap">
+  <header class="legal-head">
+    <span class="legal-eyebrow">Legal</span>
+    <h1>TERMS AND CONDITIONS OF USE — Orah</h1>
+    <p class="legal-meta">Last updated: December 6, 2026 · Owner: Dynamic Neuromorphic Labs SpA, operating commercially as DYNX Labs · Product: Orah — booking platform · Website: https://useorah.com</p>
+  </header>
+  <article class="legal-doc">
+<hr>
+<h2>1. Identification and purpose</h2>
+<p>These Terms and Conditions (the <strong>"Terms"</strong>) govern access to and use of the website <strong>useorah.com</strong> (the <strong>"Site"</strong>), its content and digital channels, and the general conditions under which Dynamic Neuromorphic Labs SpA, a company incorporated under the laws of the Republic of Chile (<strong>"DYNX Labs"</strong>, <strong>"DYNX"</strong> or the <strong>"Company"</strong>), presents and provides <strong>Orah</strong>.</p>
+<p><strong>Orah</strong> is a multichannel, multi-business booking platform that, among other functions, allows:</p>
+<ul><li>A public booking page with the business's brand.</li><li>Scheduling and availability management per professional and location.</li><li>Reminders and confirmations by email and messaging.</li><li>Conversational AI assistance (<b class="aria-name">Aria</b>) through the enabled channels.</li><li>Online payments and deposits, reports and team management.</li><li>Integrations and other functions that DYNX Labs incorporates into Orah.</li></ul>
+<p>These Terms set out the general rules applicable to use of the Site and constitute a general framework for Orah. They do not replace the commercial proposals, service orders, contracts, service-level agreements, data protection addenda or particular conditions that may be agreed with each client.</p>
+<h2>2. Acceptance and scope</h2>
+<p>Accessing and browsing the Site implies knowledge and acceptance of the provisions governing its use.</p>
+<p>Contracting Orah, accepting a proposal or activating a plan or subscription will require, where applicable, a specific expression of consent through signature, electronic acceptance, express confirmation or another legally valid mechanism.</p>
+<p><strong>Merely browsing the Site, receiving a commercial communication or submitting a contact form does not, in itself, constitute the conclusion of a service contract or the acceptance of a commercial offer.</strong></p>
+<p>When a person acts on behalf of a company or organisation, they declare that they have sufficient authority to carry out the actions and accept the conditions on behalf of that entity. The Company may request reasonable evidence to verify that authority.</p>
+<p>If the user does not agree with these Terms, they must refrain from using the Site features subject to them.</p>
+<h2>3. Permitted use of the Site</h2>
+<p>The user undertakes to use the Site lawfully, responsibly and in accordance with these Terms.</p>
+<p>The following is prohibited:</p>
+<p>a. Using the Site for illegal, fraudulent or unauthorised purposes. b. Attempting to access without authorisation the systems, servers, accounts, databases or infrastructure of DYNX Labs or third parties. c. Introducing malicious code, viruses, exploitation mechanisms, abusive automation or any element intended to harm the security, availability or integrity of the Site. d. Interfering with the normal operation of the Site or attempting to circumvent its technical security measures. e. Copying, reproducing, extracting, modifying, distributing or commercially exploiting protected content or materials without authorisation from their owner. f. Impersonating identities, providing false information or misusing the forms and communication channels. g. Using the Site to infringe third-party rights or breach applicable legal rules.</p>
+<p>DYNX Labs may adopt reasonable measures to protect the Site, its users, systems and assets against misuse.</p>
+<h2>4. Information, content and communications</h2>
+<p>DYNX Labs endeavours to ensure that the information published on the Site is clear and up to date. However, the content is of a general informational and commercial nature, unless expressly stated otherwise.</p>
+<p>Descriptions of features, capabilities, integrations, prices, plans, timelines or results do not necessarily constitute a binding contractual offer. Features marked <strong>"Coming soon"</strong> are not yet available and do not form part of what can be contracted until they are enabled.</p>
+<p>The definitive features of Orah for a client will be those set out in the proposal, contract, service order or commercial documentation specifically accepted by the parties.</p>
+<p>Submitting enquiries, information requests or forms does not guarantee the availability, acceptance or contracting of the service.</p>
+<p>DYNX Labs may correct errors, update information and modify Site content when necessary, without prejudice to the rights and obligations arising from current contracts.</p>
+<h2>5. Proposals and contracting</h2>
+<p>Contracting Orah may be subject to an analysis or configuration stage to identify needs, channels, dependencies and scope.</p>
+<p>Each proposal or plan may establish, as applicable: description and scope; included features; exclusions and limits; each party's responsibilities; price, currency, taxes and payment conditions; activation, support and specific warranty conditions; and term.</p>
+<p>Contracting will be perfected in accordance with the acceptance mechanism indicated in the relevant proposal or contract. DYNX Labs will not be obliged to enable Orah until the contracting conditions and the expressly established start requirements are met.</p>
+<h2>6. Prices, payments and financial obligations</h2>
+<p>Prices, rates, plans, subscriptions, additional services, taxes and other financial items will be reported on the Site, in the proposal or in the applicable commercial document. Prices published on the Site are indicative and may vary according to country, plan and the conditions in force.</p>
+<p>The client must pay the amounts within the periods, currencies and means established in the relevant contract. Failure to meet payment obligations may lead, after prior notice where applicable, to the suspension of features or access, as well as the other measures provided in the contract and permitted by applicable law.</p>
+<p>Taxes, withholdings, bank charges and other applicable items will be determined in accordance with the relevant regulations and the reported commercial conditions.</p>
+<h2>7. Subscriptions and recurring services</h2>
+<p>Orah may be offered under monthly, annual or other billing-period subscription arrangements.</p>
+<p>Where a subscription exists, its particular conditions must clearly report, as applicable: price and periodicity; plan features and limits; included and excluded services; start date and duration; renewal conditions; cancellation procedure and effects; plan change conditions; and additional charges.</p>
+<p>Automatic renewal will only operate when it has been reported in advance and accepted through a valid mechanism, in accordance with applicable law. Changes to prices or conditions will be communicated with the notice and through the mechanisms required by applicable regulations or the relevant agreement. Cancellation does not extinguish financial obligations already accrued.</p>
+<h2>8. Intellectual and industrial property</h2>
+<p><strong>8.1. DYNX Labs ownership.</strong> Except by express written agreement to the contrary, DYNX Labs retains ownership of all intellectual and industrial property rights over Orah and its components: software, source and object code, modules, AI agents and systems (including <b class="aria-name">Aria</b>), architectures, algorithms and flows, interfaces, designs and documentation, frameworks and tools, methodologies and know-how, and the trademarks, names and distinctive signs of Orah and of DYNX Labs. Contracting the service, paying a fee or receiving a deliverable does not, in itself, imply an assignment of intellectual property in favour of the client.</p>
+<p><strong>8.2. Client's rights of use.</strong> The client will only acquire the rights of use that DYNX Labs expressly grants through the proposal, contract, licence or particular conditions. Unless otherwise agreed, licences will be limited, non-exclusive, non-transferable and subject to the contracted scope, purpose, term and conditions. No right of access to source code, modification, distribution, sublicensing, commercialisation, reverse engineering or independent exploitation will be understood to be granted, except by express written authorisation or where the law does not allow that right to be excluded.</p>
+<p><strong>8.3. Client materials.</strong> The client retains the rights over its data, trademarks, content and pre-existing materials that it provides. It grants DYNX a limited authorisation to use them only to the extent necessary to evaluate, configure, operate or provide Orah, as agreed.</p>
+<p><strong>8.4. Third-party components.</strong> Third-party components, programs, models, libraries and platforms will remain subject to their respective licences and conditions.</p>
+<p><strong>8.5. Restrictions.</strong> Except with prior written authorisation from its owner or legal authorisation, it is prohibited to copy, modify, decompile, reverse engineer, extract, distribute, sublicense, resell or commercially exploit protected DYNX Labs assets.</p>
+<h2>9. Confidentiality</h2>
+<p>The parties must protect the confidential information they access during a commercial or contractual relationship and use it exclusively for the authorised purposes. Technical, commercial, financial, strategic, operational, security, client and provider information, and any information that by its nature should reasonably be considered reserved, will be regarded as confidential.</p>
+<p>Information will not be confidential where the receiving party can demonstrate that: (a) it was in the public domain without breach; (b) it was legitimately in its possession before receiving it; (c) it was legitimately obtained from a third party with no duty of confidentiality; or (d) it must be disclosed by legal, judicial or administrative mandate, seeking to limit disclosure to what is required and to notify the other party where possible.</p>
+<p>Confidentiality obligations will remain in force during the relationship and after its termination, for the period established in the contract or, failing a stipulation, for as long as the information legitimately retains its confidential nature.</p>
+<h2>10. Protection of personal data</h2>
+<p>DYNX Labs will process personal data in accordance with its <strong>Orah Privacy Policy</strong>, available at <strong>https://useorah.com/en/privacidad/</strong>.</p>
+<p>When DYNX Labs processes personal data <strong>on behalf of a business client</strong> (for example, the booking data of end customers within the platform), the parties will determine their roles, instructions, responsibilities and obligations through the corresponding data protection agreements or addenda, with the business acting as <strong>controller</strong> and Orah/DYNX Labs as <strong>processor</strong>.</p>
+<p>The client will be responsible for having the authorisations, legal bases, notices and other permissions necessary with respect to the personal data it provides or instructs to be processed. Nothing in these Terms limits the rights that applicable law grants to personal data subjects.</p>
+<h2>11. Artificial intelligence and automated decisions</h2>
+<p>Orah may incorporate artificial intelligence technologies, including <b class="aria-name">Aria</b>, to analyse information, classify records, generate or assist responses, summarise, identify patterns, recommend actions or carry out previously configured tasks (for example, taking a booking through a conversational channel).</p>
+<p>The client acknowledges that AI systems may produce inaccurate, incomplete, outdated or inadequate results for a given context. Unless a different, legally permitted use is expressly agreed, AI-generated results must be capable of being reviewed by a person before being used for decisions with legal effects or significant consequences for people.</p>
+<p>DYNX Labs does not guarantee that AI results are infallible or suitable for any purpose. The client is responsible for supervising their use and for establishing the appropriate human controls. This provision does not exclude liabilities that legally correspond to DYNX Labs for its own acts or obligations.</p>
+<h2>12. Platforms, integrations and third-party services</h2>
+<p>Orah may depend on platforms, APIs, infrastructure and cloud providers, messaging tools (WhatsApp, Instagram, Telegram, Messenger and others), payment gateways, AI models and other third-party services. Their operation may be affected by technical changes, commercial policies, usage limits, restrictions, interruptions or decisions by their providers.</p>
+<p>DYNX Labs does not control the infrastructure or the decisions of such third parties and does not guarantee their permanent availability. To the extent permitted by law, DYNX will not be liable for interruptions, modifications or failures attributable solely to third parties beyond its reasonable control. Where applicable, the client must accept and comply with the terms of the external providers involved. This provision does not release DYNX Labs from its own obligations regarding what is under its control.</p>
+<h2>13. Availability, maintenance and support</h2>
+<p>DYNX Labs will endeavour to provide Orah with professional diligence and to adopt reasonable measures to maintain its operation and security. Except for an express commitment in a contract or service-level agreement, the Site or platform is not guaranteed to be available on an uninterrupted, error-free or interruption-free basis. Interruptions may occur due to maintenance, updates, technical incidents, infrastructure failures, security events, force majeure or external causes. Availability levels, response times and support hours will only be enforceable when expressly agreed.</p>
+<h2>14. Client obligations and responsibilities</h2>
+<p>The client undertakes, as applicable: (a) to provide complete, accurate and up-to-date information; (b) to hold the rights, licences and authorisations over the data, content and systems it contributes; (c) to maintain the security of its accounts, credentials and access; (d) to designate authorised contacts; (e) to provide information, approvals and resources in a timely manner; (f) to use Orah in accordance with the law, these Terms and the applicable contracts; (g) not to use Orah for illegal, fraudulent, abusive activities or activities that infringe third-party rights; (h) to keep backup copies of the information under its control, where applicable.</p>
+<p>The client will be responsible for the legality of its activities, instructions, content, data and business processes, without prejudice to the obligations corresponding to DYNX Labs for its own services.</p>
+<h2>15. Warranties and exclusions</h2>
+<p>DYNX Labs will provide Orah with the reasonable professional diligence appropriate to its nature, scope and contracting conditions. Except for an express warranty in a proposal or contract, DYNX Labs does not guarantee specific commercial results, a particular volume of bookings or clients, universal compatibility with third-party systems, the uninterrupted availability of external platforms, the absolute absence of errors or interruptions, or suitability for purposes other than those agreed. Mandatory legal warranties and expressly assumed obligations remain fully in force.</p>
+<h2>16. Cancellations, termination and refunds</h2>
+<p>The conditions for cancellation, termination and financial effects will be governed by the applicable proposal, contract, subscription or particular conditions. As a general rule, DYNX Labs does not offer voluntary refunds for services already contracted, subscription periods already started or services effectively provided. This rule does not limit the rights of withdrawal, refund, termination or others that are mandatory under applicable law or recognised in the contract. Termination does not affect the provisions that by their nature must continue in force (intellectual property, confidentiality, payment obligations, data protection, valid limitations of liability and dispute resolution).</p>
+<h2>17. Suspension of access or of the Services</h2>
+<p>DYNX Labs may temporarily suspend access to the Site or to Orah when reasonably necessary to: (a) protect the security, integrity or availability of its systems; (b) prevent fraudulent or illegal activities; (c) avoid harm to DYNX, its clients or third parties; (d) attend to legal requirements; (e) carry out maintenance or resolve incidents; (f) respond to breaches or non-payment, in accordance with what is agreed and the law. Where reasonably possible, DYNX will report the suspension and the measures to restore the service. Suspension does not extinguish validly accrued financial obligations.</p>
+<h2>18. Limitation of liability</h2>
+<p>To the maximum extent permitted by applicable law, DYNX Labs will not be liable for indirect, incidental, special, exemplary or consequential damages, nor for loss of profit, loss of opportunities, loss of revenue or business interruptions that are not legally attributable to the Company.</p>
+<p>Where the law permits and without prejudice to non-limitable liabilities, DYNX Labs's total liability arising from the service will be limited to the amount actually paid for the specific service that directly gave rise to the claim during the contract's reference period; failing a period, the amounts paid for that service during the six months prior to the event. Nothing will exclude liability for wilful misconduct, fraud, non-limitable gross negligence, personal injury, mandatory breaches or any other liability that the law prohibits limiting.</p>
+<h2>19. Indemnification</h2>
+<p>To the extent permitted by law, the client will be liable for third-party claims arising directly from: (a) data, content or materials provided without the necessary rights; (b) instructions or uses contrary to the law or to third-party rights; (c) unauthorised, fraudulent or illegal use of Orah; (d) breach of obligations corresponding to the client. This will not apply to the extent that the claim arises from acts or omissions attributable to DYNX Labs.</p>
+<h2>20. Security and electronic communications</h2>
+<p>DYNX Labs may use electronic means for communications, notifications, proposals, contractual documentation and service provision. The parties may use electronic signatures or other legally valid means. The user must keep their contact details up to date and protect their accounts and credentials. No transmission or storage system guarantees absolute security.</p>
+<h2>21. Force majeure</h2>
+<p>Neither party will be liable for delays or breaches caused by unforeseeable or unavoidable events beyond its reasonable control, to the extent recognised by law (natural disasters, conflicts, acts of authority, widespread infrastructure interruptions, mass telecommunications failures, external cybersecurity incidents and the like). The affected party will adopt reasonable measures to reduce the effects and resume compliance. Payment obligations already accrued are not extinguished.</p>
+<h2>22. Amendments to these Terms</h2>
+<p>DYNX Labs may update these Terms due to legal, technological, operational or commercial changes. The version in force will be available on the Site with its update date. Amendments regarding the general use of the Site will apply from their publication, unless another date is indicated or the law requires different communication or acceptance. Amendments will not retroactively alter current contracts; changes that affect an active contractual relationship will be governed by the relevant contract.</p>
+<h2>23. Links and external sites</h2>
+<p>The Site may contain links to third-party pages or resources, provided to facilitate access to external information or services. DYNX Labs does not necessarily control their content, policies or availability. Access to external sites is at the user's own risk and is governed by the conditions of their operators.</p>
+<h2>24. Applicable law and jurisdiction</h2>
+<p>These Terms will be governed, as a general framework, by the laws of the Republic of Chile. Disputes related to the use of the Site or the interpretation of these Terms will be submitted to the competent courts in accordance with the rules applicable in Chile, without prejudice to the mandatory consumer protection, jurisdiction and competence rules applicable in the user's or client's country of residence. In business-to-business relationships, the parties may establish legally valid specific conditions of jurisdiction, competence or arbitration. Nothing in this clause excludes non-waivable rights under applicable law.</p>
+<h2>25. General provisions</h2>
+<p><strong>Severability.</strong> If any provision is invalid or unenforceable, the remaining ones will retain their effectiveness to the extent permitted by law. <strong>No waiver.</strong> Failure to exercise or delay in exercising a right will not constitute a waiver. <strong>Assignment.</strong> The client may not assign its contractual position without prior written authorisation from DYNX Labs, unless the contract or the law permits otherwise. DYNX Labs may reorganise or transfer its activities and contracts in legitimate corporate operations, respecting applicable rights. <strong>Contractual agreement.</strong> These Terms, together with the Privacy Policy and the accepted commercial documents, form the applicable framework. In the event of contradiction regarding a contracted service, the accepted particular document will prevail, without prejudice to mandatory rules. <strong>Language.</strong> DYNX Labs may publish translations of these Terms. The version applicable to a contract will be the one identified or accepted in the contracting process, respecting legal rights.</p>
+<h2>26. Contact</h2>
+<p>For enquiries related to these Terms, the use of the Site or Orah, use the contact channels available at <strong>https://useorah.com</strong>.</p>
+<p><strong>Dynamic Neuromorphic Labs SpA</strong> — <strong>DYNX Labs</strong> · Chile</p>
+  </article>
+</main>
+
+<footer class="ftr" id="contacto">
+  <div class="ftr-inner">
+    <div class="ftr-grid">
+      <div class="ftr-brand">
+        <a href="/en/" class="ftr-logo" aria-label="Orah"><img src="/assets/icons/logo.svg" alt="Orah"></a>
+        <p class="ftr-product">A <a class="ftr-dynx" href="https://dynxlabs.com" target="_blank" rel="noopener noreferrer">DYNX Labs</a> Product</p>
+        <p class="ftr-tag">Book more. Work less. The booking platform by <a class="ftr-dynx" href="https://dynxlabs.com" target="_blank" rel="noopener noreferrer">DYNX Labs</a> so your business fills itself.</p>
+        <div class="ftr-social">
+          <a href="https://www.linkedin.com/company/dynxlabs" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433a2.062 2.062 0 0 1-2.063-2.065 2.064 2.064 0 1 1 2.063 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></svg></a>
+          <a href="https://www.instagram.com/dynx.labs" target="_blank" rel="noopener noreferrer" aria-label="Instagram"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z"/></svg></a>
+          <a href="https://x.com/dynxlabs" target="_blank" rel="noopener noreferrer" aria-label="X"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M18.901 1.153h3.68l-8.04 9.19L24 22.846h-7.406l-5.8-7.584-6.638 7.584H.474l8.6-9.83L0 1.154h7.594l5.243 6.932ZM17.61 20.644h2.039L6.486 3.24H4.298Z"/></svg></a>
+          <a href="https://wa.me/56984657801" target="_blank" rel="noopener noreferrer" aria-label="WhatsApp"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z"/></svg></a>
+        </div>
+      </div>
+      <div class="ftr-col"><h3 class="ftr-ct">Product</h3><ul class="ftr-links"><li><a href="/en/producto/">Schedule</a></li><li><a href="/en/producto/#capacidades">Booking page</a></li><li><a href="/en/producto/#roadmap">WhatsApp reminders</a></li><li><a href="/en/producto/#roadmap">Payments and deposits</a></li><li><a href="/en/producto/#capacidades">Team and multi-location</a></li><li><a href="/en/producto/#capacidades">Reports</a></li></ul></div>
+      <div class="ftr-col"><h3 class="ftr-ct">Industries</h3><ul class="ftr-links"><li><a href="/en/rubros/clinicas-dentales/">Dental clinics and offices</a></li><li><a href="/en/rubros/belleza-estetica/">Beauty and aesthetics</a></li></ul></div>
+      <div class="ftr-col"><h3 class="ftr-ct">Resources</h3><ul class="ftr-links"><li><a href="/en/#contacto">Guides</a></li><li><a href="/en/#contacto">Help center</a></li><li><a href="/en/#contacto">Success stories</a></li></ul></div>
+      <div class="ftr-col"><h3 class="ftr-ct">Legal</h3><ul class="ftr-links"><li><a href="/en/privacidad/">Privacy</a></li><li><a href="/en/terminos/">Terms</a></li><li><button type="button" class="ftr-cookie" data-cookie-settings>Cookies</button></li></ul></div>
+    </div>
+    <div class="ftr-bottom">
+      <p class="ftr-copy">© 2026 Orah · <a class="ftr-dynx" href="https://dynxlabs.com" target="_blank" rel="noopener noreferrer">DYNX Labs</a>. All rights reserved.</p>
+      <div class="ftr-end">
+        <a class="ftr-panel" href="https://app.useorah.com" rel="noopener">Go to the dashboard ↗</a>
+        <a class="ftr-startcta" href="/en/#producto">See demo ↗</a>
+      </div>
+    </div>
+  </div>
+</footer>
+</div>
+
+<script src="/assets/js/site.en.js?v=20261206" defer></script>
+</body>
+</html>

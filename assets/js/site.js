@@ -239,3 +239,26 @@
     }));
   })();
 })();
+
+/* ───────────── Cookie banner (consentimiento) ───────────── */
+(function () {
+  var KEY = 'orah-cookie-consent';
+  var TXT = 'Usamos cookies esenciales y, con tu permiso, de analítica para mejorar tu experiencia. Lee nuestra <a href="/privacidad/">Política de Privacidad</a>.';
+  var ACC = 'Aceptar', DEC = 'Rechazar', ARIA = 'Consentimiento de cookies';
+  var banner;
+  function consent(ok) { try { localStorage.setItem(KEY, ok ? 'accepted' : 'declined'); } catch (e) {} if (typeof window.orahSetAnalyticsConsent === 'function') window.orahSetAnalyticsConsent(ok); if (banner) banner.classList.remove('visible'); }
+  function reopen() { if (banner) banner.classList.add('visible'); }
+  function init() {
+    banner = document.createElement('div');
+    banner.id = 'cookie-banner'; banner.className = 'cookie-banner';
+    banner.setAttribute('role', 'region'); banner.setAttribute('aria-label', ARIA);
+    banner.innerHTML = '<p class="cookie-text">' + TXT + '</p><div class="cookie-actions"><button type="button" class="cookie-btn cookie-btn-decline" id="cookie-decline">' + DEC + '</button><button type="button" class="cookie-btn cookie-btn-accept" id="cookie-accept">' + ACC + '</button></div>';
+    document.body.appendChild(banner);
+    banner.querySelector('#cookie-accept').addEventListener('click', function () { consent(true); });
+    banner.querySelector('#cookie-decline').addEventListener('click', function () { consent(false); });
+    document.querySelectorAll('[data-cookie-settings]').forEach(function (b) { b.addEventListener('click', function (e) { e.preventDefault(); reopen(); }); });
+    var c = null; try { c = localStorage.getItem(KEY); } catch (e) {}
+    if (!c) setTimeout(function () { banner.classList.add('visible'); }, 1200);
+  }
+  if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', init); else init();
+})();
