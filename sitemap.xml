@@ -146,4 +146,76 @@
     <xhtml:link rel="alternate" hreflang="pt-br"      href="https://useorah.com/pt-br/terminos/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://useorah.com/terminos/"/>
   </url>
+  <url>
+    <loc>https://useorah.com/guias/</loc>
+    <lastmod>2026-12-06</lastmod>
+    <xhtml:link rel="alternate" hreflang="es"         href="https://useorah.com/guias/"/>
+    <xhtml:link rel="alternate" hreflang="en"         href="https://useorah.com/en/guias/"/>
+    <xhtml:link rel="alternate" hreflang="pt-br"      href="https://useorah.com/pt-br/guias/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://useorah.com/guias/"/>
+  </url>
+  <url>
+    <loc>https://useorah.com/en/guias/</loc>
+    <lastmod>2026-12-06</lastmod>
+    <xhtml:link rel="alternate" hreflang="es"         href="https://useorah.com/guias/"/>
+    <xhtml:link rel="alternate" hreflang="en"         href="https://useorah.com/en/guias/"/>
+    <xhtml:link rel="alternate" hreflang="pt-br"      href="https://useorah.com/pt-br/guias/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://useorah.com/guias/"/>
+  </url>
+  <url>
+    <loc>https://useorah.com/pt-br/guias/</loc>
+    <lastmod>2026-12-06</lastmod>
+    <xhtml:link rel="alternate" hreflang="es"         href="https://useorah.com/guias/"/>
+    <xhtml:link rel="alternate" hreflang="en"         href="https://useorah.com/en/guias/"/>
+    <xhtml:link rel="alternate" hreflang="pt-br"      href="https://useorah.com/pt-br/guias/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://useorah.com/guias/"/>
+  </url>
+  <url>
+    <loc>https://useorah.com/guias/configura-servicios-horarios/</loc>
+    <lastmod>2026-12-06</lastmod>
+    <xhtml:link rel="alternate" hreflang="es"         href="https://useorah.com/guias/configura-servicios-horarios/"/>
+    <xhtml:link rel="alternate" hreflang="en"         href="https://useorah.com/en/guias/configura-servicios-horarios/"/>
+    <xhtml:link rel="alternate" hreflang="pt-br"      href="https://useorah.com/pt-br/guias/configura-servicios-horarios/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://useorah.com/guias/configura-servicios-horarios/"/>
+  </url>
+  <url>
+    <loc>https://useorah.com/en/guias/configura-servicios-horarios/</loc>
+    <lastmod>2026-12-06</lastmod>
+    <xhtml:link rel="alternate" hreflang="es"         href="https://useorah.com/guias/configura-servicios-horarios/"/>
+    <xhtml:link rel="alternate" hreflang="en"         href="https://useorah.com/en/guias/configura-servicios-horarios/"/>
+    <xhtml:link rel="alternate" hreflang="pt-br"      href="https://useorah.com/pt-br/guias/configura-servicios-horarios/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://useorah.com/guias/configura-servicios-horarios/"/>
+  </url>
+  <url>
+    <loc>https://useorah.com/pt-br/guias/configura-servicios-horarios/</loc>
+    <lastmod>2026-12-06</lastmod>
+    <xhtml:link rel="alternate" hreflang="es"         href="https://useorah.com/guias/configura-servicios-horarios/"/>
+    <xhtml:link rel="alternate" hreflang="en"         href="https://useorah.com/en/guias/configura-servicios-horarios/"/>
+    <xhtml:link rel="alternate" hreflang="pt-br"      href="https://useorah.com/pt-br/guias/configura-servicios-horarios/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://useorah.com/guias/configura-servicios-horarios/"/>
+  </url>
+  <url>
+    <loc>https://useorah.com/guias/tu-pagina-de-reservas/</loc>
+    <lastmod>2026-12-06</lastmod>
+    <xhtml:link rel="alternate" hreflang="es"         href="https://useorah.com/guias/tu-pagina-de-reservas/"/>
+    <xhtml:link rel="alternate" hreflang="en"         href="https://useorah.com/en/guias/tu-pagina-de-reservas/"/>
+    <xhtml:link rel="alternate" hreflang="pt-br"      href="https://useorah.com/pt-br/guias/tu-pagina-de-reservas/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://useorah.com/guias/tu-pagina-de-reservas/"/>
+  </url>
+  <url>
+    <loc>https://useorah.com/en/guias/tu-pagina-de-reservas/</loc>
+    <lastmod>2026-12-06</lastmod>
+    <xhtml:link rel="alternate" hreflang="es"         href="https://useorah.com/guias/tu-pagina-de-reservas/"/>
+    <xhtml:link rel="alternate" hreflang="en"         href="https://useorah.com/en/guias/tu-pagina-de-reservas/"/>
+    <xhtml:link rel="alternate" hreflang="pt-br"      href="https://useorah.com/pt-br/guias/tu-pagina-de-reservas/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://useorah.com/guias/tu-pagina-de-reservas/"/>
+  </url>
+  <url>
+    <loc>https://useorah.com/pt-br/guias/tu-pagina-de-reservas/</loc>
+    <lastmod>2026-12-06</lastmod>
+    <xhtml:link rel="alternate" hreflang="es"         href="https://useorah.com/guias/tu-pagina-de-reservas/"/>
+    <xhtml:link rel="alternate" hreflang="en"         href="https://useorah.com/en/guias/tu-pagina-de-reservas/"/>
+    <xhtml:link rel="alternate" hreflang="pt-br"      href="https://useorah.com/pt-br/guias/tu-pagina-de-reservas/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://useorah.com/guias/tu-pagina-de-reservas/"/>
+  </url>
 </urlset>
