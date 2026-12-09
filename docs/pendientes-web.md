@@ -25,11 +25,66 @@
 - Objetivo: captar negocios interesados en Aria; los números sirven como evidencia de demanda para CORFO e inversionistas.
 - Opción liviana (sin guardar datos en la web): botón "Quiero acceso anticipado a Aria" junto a la etiqueta "Próximamente" de la sección Aria, que abra un correo a `chile@useorah.com` o un WhatsApp.
 - Opción con formulario propio: requiere antes la **política de privacidad de Orah publicada** en el sitio y **CAPTCHA**.
+- **Actualización (2026-12-06):** la política de privacidad ya está **publicada** (WEB-08), así que ese bloqueante queda resuelto; si se hace con formulario propio, falta aún el CAPTCHA/anti-spam (ver WEB-14).
 - Estado: **pendiente (diferido)** · Prioridad: normal.
+
+### WEB-11 · Casos de éxito
+**Decisión de Arois (2026-12-06):** diferido hasta tener clientes reales.
+
+- No inventar casos (publicidad engañosa): se publica solo con clientes reales que autoricen su testimonio, con métricas.
+- Mientras tanto, el enlace de footer "Casos de éxito / Success stories / Casos de sucesso" sigue en `/#contacto`; decidir si ocultarlo o marcarlo "Próximamente".
+- Estado: **pendiente (diferido)** · Prioridad: baja.
+
+### WEB-12 · Analítica GA4 (igual que dynxlabs.com)
+**Decisión de Arois (2026-12-06):** replicar el setup de dynxlabs.com; **en pausa** hasta tener el ID.
+
+- DYNX usa GA4 activo, *privacy-first* (la librería solo carga tras aceptar el banner), `anonymize_ip`, Consent Mode vía `dynxSetAnalyticsConsent` (`assets/js/analytics.js`, ID `G-6DSE9JCQTK`).
+- **Bloqueado:** falta el **Measurement ID propio de `useorah.com`** (crear un flujo de datos en Google Analytics; lo provee Arois).
+- Al tenerlo: crear `orah-website/assets/js/analytics.js` (patrón DYNX, clave `orah-cookie-consent`, hook `orahSetAnalyticsConsent`), enganchar `<script src="/assets/js/analytics.js">` en todas las páginas, y pasar la política de «GA4, cuando se habilite» a **presente** (GA4 activo). Si se descarta GA4, quitar las filas `_ga`/`_ga_*` de la tabla de cookies.
+- Estado: **pendiente (en pausa)** · Prioridad: normal.
+
+### WEB-13 · Ajuste de Guías cuando Orah esté completa
+**Decisión de Arois (2026-12-06):** las 2 guías publicadas se dejan como están y se ajustan más adelante.
+
+- Revisar/ampliar el contenido de las guías 1 y 2 cuando el producto esté operativo (hoy son v1 concisas, redactadas sobre la demostración).
+- Escribir las **Guías 3 (recordatorios por WhatsApp)** y **4 (Aria)** cuando esas funciones estén listas; hoy son tarjetas "Próximamente" no enlazadas en `/guias/`.
+- Estado: **pendiente (diferido)** · Prioridad: normal.
+
+### WEB-14 · Formulario de contacto en el sitio (opcional, como DYNX)
+**Observado (2026-12-06):** DYNX tiene formulario de contacto (Apps Script + Google Sheets) y por eso su §7 lista "recepción de formularios"; Orah **no** tiene formulario.
+
+- A decidir si Orah suma un formulario de contacto propio. Si se agrega: actualizar la §7 de la Política de Privacidad (proveedores) y declarar el anti-spam/CAPTCHA que use.
+- Relacionado con WEB-06 (lista de espera de Aria) y WEB-12 (analítica).
+- Estado: **pendiente (a decidir)** · Prioridad: baja.
 
 ---
 
 ## Hecho
+
+### WEB-08 · Páginas legales (Privacidad + Términos) ES/EN/PT + banner de cookies
+**Aprobado e implementado; definitivo (2026-12-06).** Commit `8e0501b`.
+
+- 6 páginas en modo lectura: `/privacidad/` y `/terminos/` (ES), `/en/...` y `/pt-br/...`. Contenido **individual por idioma**, adaptado de los documentos de **DYNX Labs**. Marcadas **definitivas** (se quitó todo rastro de "borrador"; fuentes MD renombradas a `Politica_Privacidad_Orah_{ES,EN,PT}.md` y `Terminos_Uso_Orah_{ES,EN,PT}.md`).
+- **Banner de cookies** (patrón DYNX) con reapertura desde el footer ("Cookies") y hook `orahSetAnalyticsConsent` (GA4 Consent Mode — ver WEB-12).
+- Footer "Privacidad/Términos" conectado en las 18 páginas; `sitemap.xml` +6 URLs legales.
+- §7 ajustada a lo real (sin formularios hoy; "GA4, cuando se habilite" + Search Console); §15.2 representante UE en redacción condicional.
+
+### WEB-09 · Sección Guías (hub + 2 guías) ES/EN/PT
+**Aprobado e implementado (2026-12-06).** Mockup `docs/mockup-guias.html` aprobado → commit `05408a5`.
+
+- Hub `/guias/` (+ `/en/guias/`, `/pt-br/guias/`) reutilizando el componente de tarjetas `prd-detail-grid`; guías 3 y 4 marcadas "Próximamente" (no enlazadas).
+- 2 guías en modo lectura (mismo estándar que las legales): "Configura tus servicios y horarios" y "Tu página de reservas en minutos", en los 3 idiomas. Contenido **v1 conciso** (ajuste futuro en WEB-13).
+- Footer "Guías" conectado por idioma en las 27 páginas; `sitemap.xml` +9 URLs (total 27). Fix de subrayado en tarjetas-enlace (estilo inline en el hub).
+- Verificado en local (claro/oscuro, desktop/móvil, EN). Las guías aclaran que la versión actual es demostración.
+
+### WEB-10 · Centro de ayuda (`/ayuda/`) ES/EN/PT
+**Aprobado e implementado (2026-12-09).** Mockup híbrido (referencias dadas por Arois: help.openai.com + support.claude.com) aprobado → implementado.
+
+- Página `/ayuda/` (+ `/en/ayuda/`, `/pt-br/ayuda/`): hero con **buscador en vivo** (filtra colecciones y FAQ; atajo Ctrl/⌘ K), **sidebar de temas** con scrollspy, grid de **Colecciones** (6 tarjetas con ícono tintado), **FAQ** en acordeón animado, **Cómo contratar** (3 pasos) y **Soporte** (WhatsApp real + panel). Reutiliza el chrome real y los tokens del sitio.
+- Pulido "Emil Kowalski": `:active`, acordeón animado + marcador que rota, curva `--ease-out`, `prefers-reduced-motion`, scroll suave + scrollspy, atajo según plataforma, hover del ícono. El filtro del buscador queda **instantáneo a propósito** (alta frecuencia).
+- Funciones no listas (recordatorios, pagos, Aria) en presente + "Próximamente"; **Aria** en negrita+turquesa; **DYNX Labs** enlazado; sin inventar correo de soporte (usa el WhatsApp del sitio).
+- Footer "Centro de ayuda / Help center / Central de ajuda" conectado a `/ayuda/` por idioma en las 30 páginas; `sitemap.xml` +3 URLs (total 30).
+- Verificado en local los 3 idiomas (claro/oscuro, móvil sin desbordamiento), 0 errores de consola.
 
 ### WEB-07 · Publicación trilingüe (ES/EN/PT-BR), sin noindex y sitemap
 **Implementado (2026-12-01).**

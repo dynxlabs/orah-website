@@ -218,4 +218,28 @@
     <xhtml:link rel="alternate" hreflang="pt-br"      href="https://useorah.com/pt-br/guias/tu-pagina-de-reservas/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://useorah.com/guias/tu-pagina-de-reservas/"/>
   </url>
+  <url>
+    <loc>https://useorah.com/ayuda/</loc>
+    <lastmod>2026-12-09</lastmod>
+    <xhtml:link rel="alternate" hreflang="es"         href="https://useorah.com/ayuda/"/>
+    <xhtml:link rel="alternate" hreflang="en"         href="https://useorah.com/en/ayuda/"/>
+    <xhtml:link rel="alternate" hreflang="pt-br"      href="https://useorah.com/pt-br/ayuda/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://useorah.com/ayuda/"/>
+  </url>
+  <url>
+    <loc>https://useorah.com/en/ayuda/</loc>
+    <lastmod>2026-12-09</lastmod>
+    <xhtml:link rel="alternate" hreflang="es"         href="https://useorah.com/ayuda/"/>
+    <xhtml:link rel="alternate" hreflang="en"         href="https://useorah.com/en/ayuda/"/>
+    <xhtml:link rel="alternate" hreflang="pt-br"      href="https://useorah.com/pt-br/ayuda/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://useorah.com/ayuda/"/>
+  </url>
+  <url>
+    <loc>https://useorah.com/pt-br/ayuda/</loc>
+    <lastmod>2026-12-09</lastmod>
+    <xhtml:link rel="alternate" hreflang="es"         href="https://useorah.com/ayuda/"/>
+    <xhtml:link rel="alternate" hreflang="en"         href="https://useorah.com/en/ayuda/"/>
+    <xhtml:link rel="alternate" hreflang="pt-br"      href="https://useorah.com/pt-br/ayuda/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://useorah.com/ayuda/"/>
+  </url>
 </urlset>
