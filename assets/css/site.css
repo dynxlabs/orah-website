@@ -651,3 +651,10 @@ p, li{text-wrap:pretty;}
 .legal-doc table { width: 100%; border-collapse: collapse; font-size: 13.5px; min-width: 460px; }
 .legal-doc th, .legal-doc td { text-align: left; padding: 10px 12px; border: 1px solid var(--line); vertical-align: top; line-height: 1.5; }
 .legal-doc th { background: color-mix(in srgb, var(--acc) 6%, var(--surface)); color: var(--ink); font-weight: 700; }
+
+
+/* === Telefono peek (ref Arois 2026-12-10): asoma y se corta limpio; sin fondo plano, sin barra de escritura === */
+.wa-compose{display:none;}
+.wa-body{height:340px;overflow:hidden;align-content:start;}
+.phone-peek{position:relative;overflow:hidden;height:412px;padding:0 11px;margin:0 -11px;}
+#prd-screen-body:has(.ip){overflow:hidden;height:412px;padding:0 11px;margin:0 -11px;}

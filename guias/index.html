@@ -21,7 +21,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Figtree:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="/assets/css/site.css?v=20261206">
+  <link rel="stylesheet" href="/assets/css/site.css?v=20261211">
   <style>
     :root{--font-sans:'Figtree';}
     *{box-sizing:border-box;}
@@ -108,6 +108,79 @@
     a.prd-detail-card:hover h3{color:var(--acc-text);}
     .legal-doc h2{margin-top:2em;}
   </style>
+  <style>
+    .ge{--e:cubic-bezier(.23,1,.32,1);}
+    .ge-wrap{max-width:1080px;margin:0 auto;padding:0 clamp(20px,5vw,40px);}
+    .ge h1,.ge h2,.ge h3,.ge h4{font-weight:600;}
+    .ge-hero{padding:clamp(60px,8vw,112px) 0 clamp(28px,4vw,42px);}
+    .ge-hero .prd-eyebrow{display:inline-flex;margin-bottom:16px;}
+    .ge-hero h1{margin:0;font-size:clamp(42px,5.3vw,68px);font-weight:600;letter-spacing:-.052em;line-height:1.02;max-width:15ch;color:var(--ink);}
+    .ge-hero p{margin:18px 0 0;color:var(--ink2);font-size:clamp(16px,1.6vw,18px);line-height:1.6;max-width:52ch;}
+    .ge-meta{margin-top:22px;display:flex;align-items:center;gap:14px;color:var(--muted);font-size:13px;font-weight:600;flex-wrap:wrap;}
+    .ge-meta b{color:var(--ink2);font-weight:700;}
+    .ge-meta .dot{width:3px;height:3px;border-radius:50%;background:currentColor;opacity:.5;}
+    .ge-top{display:grid;grid-template-columns:1.12fr .88fr;gap:clamp(16px,2vw,26px);align-items:stretch;}
+    .ge-feat{display:flex;flex-direction:column;padding:clamp(28px,3.4vw,44px);border:1px solid var(--line);border-radius:22px;background:radial-gradient(130% 120% at 100% 0%, color-mix(in srgb,var(--acc) 9%,transparent), transparent 52%), var(--surface);text-decoration:none;color:inherit;transition:border-color .2s var(--e),transform .2s var(--e),box-shadow .2s var(--e);}
+    .ge-feat:hover{border-color:color-mix(in srgb,var(--acc-text) 55%,var(--line));transform:translateY(-3px);box-shadow:0 24px 50px -30px color-mix(in srgb,var(--acc) 45%,transparent);}
+    .ge-feat .head{display:flex;align-items:center;gap:14px;margin-bottom:10px;}
+    .ge-feat .seq{font-size:clamp(30px,3.6vw,44px);font-weight:600;letter-spacing:-.04em;color:var(--acc-text);line-height:1;font-variant-numeric:tabular-nums;}
+    .ge-feat .kick{display:inline-flex;align-items:center;gap:7px;font-size:11px;font-weight:700;letter-spacing:.1em;color:var(--acc-text);text-transform:uppercase;padding:5px 11px;border-radius:999px;background:color-mix(in srgb,var(--acc) 12%,var(--surface));}
+    .ge-feat .kick svg{width:13px;height:13px;}
+    .ge-feat h2{margin:4px 0 10px;font-size:clamp(25px,3vw,36px);font-weight:600;letter-spacing:-.045em;line-height:1.08;max-width:16ch;}
+    .ge-feat .lede{margin:0;color:var(--ink2);font-size:15.5px;line-height:1.62;max-width:42ch;}
+    .ge-feat .read{margin-top:18px;display:flex;align-items:center;gap:8px;color:var(--muted);font-size:13px;font-weight:600;}
+    .ge-feat .read svg{width:15px;height:15px;}
+    .ge-feat .go{margin-top:auto;padding-top:24px;display:inline-flex;align-items:center;gap:9px;font-weight:700;color:var(--acc-text);font-size:14.5px;}
+    .ge-feat .go svg{width:18px;height:18px;transition:transform .2s var(--e);}
+    .ge-feat:hover .go svg{transform:translateX(4px);}
+    .ge-serie{display:flex;flex-direction:column;padding:clamp(20px,2.4vw,28px) clamp(18px,2vw,24px);border:1px solid var(--line);border-radius:22px;background:var(--surface);}
+    .ge-serie .lbl{font-size:10.5px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--muted);padding:4px 10px 14px;}
+    a.s-row,div.s-row{position:relative;display:grid;grid-template-columns:auto 1fr auto;gap:14px;align-items:center;padding:15px 12px;border-radius:12px;text-decoration:none;color:inherit;transition:background .18s var(--e);}
+    a.s-row + .s-row,div.s-row + .s-row{margin-top:2px;}
+    a.s-row::before{content:"";position:absolute;left:0;top:10px;bottom:10px;width:3px;border-radius:3px;background:var(--acc-text);transform:scaleY(0);transform-origin:center;transition:transform .2s var(--e);}
+    a.s-row:hover{background:color-mix(in srgb,var(--acc) 16%,var(--surface));}
+    a.s-row:hover::before{transform:scaleY(1);}
+    a.s-row:hover .tt{color:var(--acc-text);}
+    a.s-row:hover .sar{opacity:1;transform:translateX(0);}
+    .s-row .nn{font-size:13px;font-weight:700;color:var(--muted);font-variant-numeric:tabular-nums;letter-spacing:.02em;}
+    .s-row.on .nn{color:var(--acc-text);}
+    .s-row .tt{font-size:14px;font-weight:600;color:var(--ink);line-height:1.3;transition:color .15s var(--e);}
+    .s-row .sar{color:var(--acc-text);display:flex;opacity:0;transform:translateX(-4px);transition:opacity .2s var(--e),transform .2s var(--e);}
+    .s-row .sar svg{width:16px;height:16px;}
+    .s-row.soon{opacity:.7;}
+    .s-row.soon .tt{color:var(--ink2);}
+    .s-row .sp{font-size:10px;font-weight:700;letter-spacing:.03em;color:var(--warn);background:color-mix(in srgb,var(--warn) 14%,var(--surface));padding:3px 8px;border-radius:999px;white-space:nowrap;}
+    .ge-rule{height:1px;background:var(--line);margin:clamp(42px,6vw,76px) 0 clamp(6px,2vw,14px);}
+    .ge-h3{display:flex;align-items:baseline;justify-content:space-between;gap:16px;margin:0;}
+    .ge-h3 h3{margin:0;font-size:clamp(20px,2.4vw,27px);font-weight:600;letter-spacing:-.025em;}
+    .ge-h3 span{color:var(--muted);font-size:13px;font-weight:600;}
+    .ge-list{display:grid;grid-template-columns:1fr 1fr;gap:0 clamp(28px,4vw,56px);margin-top:14px;}
+    a.ge-item,div.ge-item{position:relative;display:grid;grid-template-columns:auto 1fr auto;gap:18px;align-items:start;padding:24px 12px;margin:0 -6px;border-top:1px solid var(--line);border-radius:0;text-decoration:none;color:inherit;transition:background .18s var(--e);}
+    a.ge-item::after{content:"";position:absolute;left:-6px;top:-1px;height:calc(100% + 1px);width:3px;background:var(--acc-text);transform:scaleY(0);transform-origin:top;transition:transform .2s var(--e);border-radius:3px;}
+    a.ge-item:hover{background:color-mix(in srgb,var(--acc) 15%,var(--surface));border-radius:12px;}
+    a.ge-item:hover::after{transform:scaleY(1);}
+    a.ge-item:hover h4{color:var(--acc-text);}
+    .ge-item .n{font-size:21px;font-weight:600;color:var(--muted);letter-spacing:-.02em;font-variant-numeric:tabular-nums;line-height:1.3;}
+    .ge-item h4{margin:0 0 5px;font-size:16.5px;font-weight:600;letter-spacing:-.01em;transition:color .15s var(--e);}
+    .ge-item p{margin:0;color:var(--ink2);font-size:13.5px;line-height:1.55;max-width:42ch;}
+    .ge-item .m{margin-top:10px;display:inline-flex;align-items:center;gap:6px;font-size:12px;font-weight:600;color:var(--muted);}
+    .ge-item .m svg{width:13px;height:13px;}
+    .ge-item.soon .m{color:var(--warn);}
+    .ge-item.soon .pill{color:var(--warn);background:color-mix(in srgb,var(--warn) 13%,var(--surface));}
+    .pill{font-size:10.5px;font-weight:700;letter-spacing:.03em;padding:3px 9px;border-radius:999px;background:color-mix(in srgb,var(--acc) 11%,var(--surface));color:var(--acc-text);white-space:nowrap;}
+    .ge-item .t{display:flex;align-items:flex-start;}
+    .ge-item.soon{opacity:.74;}
+    .ge-foot{margin-top:clamp(40px,6vw,70px);margin-bottom:clamp(64px,8vw,110px);display:flex;align-items:center;justify-content:space-between;gap:18px;flex-wrap:wrap;padding:22px 24px;border:1px solid var(--line);border-radius:16px;background:var(--surface);}
+    .ge-foot p{margin:0;font-size:14.5px;color:var(--ink2);}
+    .ge-foot a{display:inline-flex;align-items:center;gap:8px;font-weight:700;color:var(--acc-text);text-decoration:none;font-size:14px;}
+    .ge-foot a svg{width:16px;height:16px;transition:transform .2s var(--e);}
+    .ge-foot a:hover svg{transform:translateX(3px);}
+    @media(prefers-reduced-motion:no-preference){
+      .ge-rise{opacity:0;transform:translateY(14px);animation:geRise .62s var(--e) forwards;}
+      @keyframes geRise{to{opacity:1;transform:none;}}
+    }
+    @media(max-width:860px){.ge-top{grid-template-columns:1fr;}.ge-list{grid-template-columns:1fr;}}
+  </style>
 </head>
 <body>
 
@@ -165,39 +238,41 @@
   </div>
 </div>
 
-<div class="prd-page">
-
+<div class="prd-page ge">
   <main>
-    <section class="prd-page-hero" aria-labelledby="g-title">
-      <div class="prd-page-hero-inner">
-        <div class="prd-page-copy">
-          <span class="prd-eyebrow">RECURSOS · GUÍAS</span>
-          <h1 id="g-title">Guías para sacarle todo a Orah.</h1>
-          <p>Paso a paso para montar tu negocio: configurar servicios y horarios, dejar lista tu página de reservas y poner a <b class="aria-name">Aria</b> a reservar por ti. Guías breves y al grano.</p>
-          <div class="prd-page-actions">
-            <a class="prd-primary-link" href="#lista">Ver las guías <span aria-hidden="true">↓</span></a>
-          </div>
-        </div>
-      </div>
+    <div class="ge-wrap">
+    <section class="ge-hero ge-rise">
+      <span class="prd-eyebrow">RECURSOS · GUÍAS</span>
+      <h1>Guías para dominar Orah.</h1>
+      <p>Breves, al grano y con ejemplos reales. Empieza por lo esencial y avanza a tu ritmo.</p>
+      <div class="ge-meta"><span><b>4</b> guías</span><span class="dot"></span><span><b>2</b> publicadas</span><span class="dot"></span><span>~<b>7 min</b> en total</span></div>
     </section>
-
-    <section class="prd-capabilities" id="lista" aria-labelledby="g-list-title">
-      <div class="prd-content-width">
-        <div class="prd-section-heading">
-          <span class="prd-eyebrow">EMPIEZA AQUÍ</span>
-          <h2 id="g-list-title">Primeras guías.</h2>
-          <p>Cuatro guías para dejar tu operación lista en Orah desde cero.</p>
-        </div>
-        <div class="prd-detail-grid">
-          <a class="prd-detail-card" href="/guias/configura-servicios-horarios/"><span class="prd-detail-number">01</span><h3>Configura tus servicios y horarios</h3><p>Crea tu catálogo de servicios, define duraciones y precios, y abre la disponibilidad por profesional y sucursal.</p><span class="prd-detail-status">Guía</span></a>
-          <a class="prd-detail-card" href="/guias/tu-pagina-de-reservas/"><span class="prd-detail-number">02</span><h3>Tu página de reservas en minutos</h3><p>Deja lista la página pública con tu marca para que tus clientes reserven solos desde el teléfono.</p><span class="prd-detail-status">Guía</span></a>
-          <article class="prd-detail-card"><span class="prd-detail-number">03</span><h3>Reduce inasistencias con recordatorios</h3><p>Cómo funcionan los avisos de confirmación por WhatsApp y mensajería para que tus clientes no falten.</p><span class="prd-detail-status rb-dev">Próximamente</span></article>
-          <article class="prd-detail-card"><span class="prd-detail-number">04</span><h3>Pon a <b class="aria-name">Aria</b> a reservar por ti</h3><p>Activa a <b class="aria-name">Aria</b>, la IA de Orah, para que agende conversando por los canales que elijas.</p><span class="prd-detail-status rb-dev">Próximamente</span></article>
-        </div>
+    <div class="ge-top ge-rise" style="animation-delay:.08s">
+      <a class="ge-feat" href="/guias/configura-servicios-horarios/">
+        <div class="head"><span class="seq">01</span><span class="kick"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l2 5.6 5.6 2-5.6 2L12 18l-2-5.4-5.6-2L10 8.6z"/></svg> Empieza aquí</span></div>
+        <h2>Configura tus servicios y horarios</h2>
+        <p class="lede">Crea tu catálogo, define duraciones y precios, y abre la disponibilidad por profesional.</p>
+        <span class="read"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="13" r="8"/><path d="M12 9.3V13l2.6 1.6"/><path d="M8 2.6 6 5.2M16 2.6l2 2.6"/></svg> 4 min de lectura · Lo esencial</span>
+        <span class="go">Leer la guía <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
+      </a>
+      <nav class="ge-serie" aria-label="La serie">
+        <div class="lbl">La serie</div>
+        <a class="s-row on" href="/guias/configura-servicios-horarios/"><span class="nn">01</span><span class="tt">Configura tus servicios y horarios</span><span class="sar"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></a><a class="s-row" href="/guias/tu-pagina-de-reservas/"><span class="nn">02</span><span class="tt">Tu página de reservas en minutos</span><span class="sar"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></a><div class="s-row soon"><span class="nn">03</span><span class="tt">Reduce inasistencias con recordatorios</span><span class="sp">Próximamente</span></div><div class="s-row soon"><span class="nn">04</span><span class="tt">Pon a Aria a reservar por ti</span><span class="sp">Próximamente</span></div>
+      </nav>
+    </div>
+      <div class="ge-rule"></div>
+      <div class="ge-h3"><h3>Todas las guías</h3><span>En orden recomendado</span></div>
+      <div class="ge-list">
+        <a class="ge-item ge-rise" style="animation-delay:0.18s" href="/guias/tu-pagina-de-reservas/"><span class="n">02</span><div><h4>Tu página de reservas en minutos</h4><p>Deja lista la página pública con tu marca para que tus clientes reserven solos.</p><span class="m"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="13" r="8"/><path d="M12 9.3V13l2.6 1.6"/><path d="M8 2.6 6 5.2M16 2.6l2 2.6"/></svg> 3 min de lectura</span></div><div class="t"><span class="pill">Guía</span></div></a>
+        <div class="ge-item soon ge-rise" style="animation-delay:0.24s"><span class="n">03</span><div><h4>Reduce inasistencias con recordatorios</h4><p>Cómo funcionan los avisos de confirmación por WhatsApp para que tus clientes no falten.</p></div><div class="t"><span class="pill">Próximamente</span></div></div>
+        <div class="ge-item soon ge-rise" style="animation-delay:0.30s"><span class="n">04</span><div><h4>Pon a <b class="aria-name">Aria</b> a reservar por ti</h4><p>Activa a <b class="aria-name">Aria</b>, la IA de Orah, para que agende conversando por los canales que elijas.</p></div><div class="t"><span class="pill">Próximamente</span></div></div>
       </div>
-    </section>
+      <div class="ge-foot ge-rise" style="animation-delay:.34s">
+        <p>¿No encuentras lo que buscas?</p>
+        <a href="/ayuda/">Ir al Centro de ayuda <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+      </div>
+    </div>
   </main>
-
 <footer class="ftr" id="contacto">
   <div class="ftr-inner">
     <div class="ftr-grid">

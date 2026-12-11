@@ -21,7 +21,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Figtree:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="/assets/css/site.css?v=20261206">
+  <link rel="stylesheet" href="/assets/css/site.css?v=20261211">
   <style>
     :root{--font-sans:'Figtree';}
     *{box-sizing:border-box;}
@@ -102,26 +102,35 @@
   <link rel="alternate" hreflang="en" href="https://useorah.com/en/ayuda/"/>
   <link rel="alternate" hreflang="pt-br" href="https://useorah.com/pt-br/ayuda/"/>
   <link rel="alternate" hreflang="x-default" href="https://useorah.com/ayuda/"/>
-  <style>
+    <style>
     html{scroll-behavior:smooth;}
     @supports (interpolate-size: allow-keywords){html{interpolate-size:allow-keywords;}}
-    .help-hero{padding:clamp(48px,7vw,86px) clamp(20px,5vw,40px) clamp(26px,4vw,40px);text-align:center;}
-    .help-hero .prd-eyebrow{justify-content:center;display:flex;}
-    .help-hero h1{font-size:clamp(34px,5.2vw,56px);letter-spacing:-.022em;margin:.18em auto .42em;max-width:15ch;line-height:1.04;}
-    .help-hero .help-sub{color:var(--ink2);max-width:52ch;margin:0 auto 28px;font-size:16px;line-height:1.6;}
-    .help-search{max-width:640px;margin:0 auto;position:relative;}
-    .help-search input{width:100%;border:1px solid var(--line);background:var(--surface);border-radius:14px;padding:16px 94px 16px 48px;font:inherit;font-size:16px;color:var(--ink);box-shadow:0 14px 34px -22px rgba(0,0,0,.5);transition:border-color .15s var(--ease-out),box-shadow .2s var(--ease-out);}
+    .help-hero2{position:relative;overflow:hidden;background:radial-gradient(ellipse at 92% -10%, color-mix(in srgb,var(--acc) 13%,transparent), transparent 50%), var(--page);padding:clamp(64px,9vw,120px) clamp(24px,5vw,72px) clamp(48px,6vw,80px);}
+    .help-hero2-amb{position:absolute;inset:0;pointer-events:none;background-image:radial-gradient(color-mix(in srgb,var(--acc) 40%,transparent) .65px,transparent .65px);background-size:7px 7px;opacity:.07;}
+    .help-hero2-inner{position:relative;z-index:1;max-width:1200px;margin:0 auto;display:grid;grid-template-columns:minmax(0,1fr) minmax(320px,.8fr);gap:clamp(32px,5vw,72px);align-items:center;}
+    .help-hero2-copy .prd-eyebrow{display:inline-flex;margin-bottom:14px;}
+    .help-hero2-copy h1{margin:0;color:var(--ink);font-weight:600;letter-spacing:-.035em;line-height:1.04;font-size:clamp(34px,4.4vw,56px);}
+    .help-hero2-copy .help-sub{color:var(--ink2);max-width:48ch;margin:18px 0 0;font-size:16px;line-height:1.6;}
+    .help-search{position:relative;max-width:520px;margin:28px 0 0;}
+    .help-search input{width:100%;border:1px solid var(--line);background:var(--surface);border-radius:14px;padding:15px 16px 15px 46px;font:inherit;font-size:16px;color:var(--ink);box-shadow:0 14px 34px -22px rgba(0,0,0,.5);transition:border-color .15s var(--ease-out),box-shadow .2s var(--ease-out);}
     .help-search input::placeholder{color:var(--muted);}
     .help-search input:focus{outline:none;border-color:var(--acc-text);box-shadow:0 14px 36px -18px color-mix(in srgb,var(--acc) 48%,transparent);}
-    .help-search .hs-ic{position:absolute;left:16px;top:50%;transform:translateY(-50%);color:var(--muted);display:flex;pointer-events:none;}
-    .help-search kbd{position:absolute;right:13px;top:50%;transform:translateY(-50%);border:1px solid var(--line);border-radius:7px;padding:5px 9px;font:700 11px/1 ui-monospace,SFMono-Regular,Menlo,monospace;color:var(--muted);background:var(--page);}
-    .help-body{max-width:1120px;margin:0 auto;padding:clamp(18px,3vw,30px) clamp(20px,5vw,40px) clamp(56px,7vw,96px);display:grid;grid-template-columns:238px 1fr;gap:clamp(28px,4vw,56px);align-items:start;}
+    .help-search .hs-ic{position:absolute;left:15px;top:50%;transform:translateY(-50%);color:var(--muted);display:flex;pointer-events:none;}
+    .aria-sim{justify-self:center;width:100%;max-width:300px;}
+    .aria-sim .ip{width:100%;}
+    .aria-cap{margin:16px 0 0;text-align:center;font-size:12.5px;color:var(--muted);}
+    .wa-bub.ariain{animation:ariaMsgIn .4s var(--ease-out) both;}
+    .wa-typing{display:inline-flex!important;align-items:center;gap:4px;background:#fff;padding:9px 12px;}
+    .wa-typing span{width:6px;height:6px;border-radius:50%;background:#8696a0;animation:ariaDot 1s infinite ease-in-out;}
+    .wa-typing span:nth-child(2){animation-delay:.15s;}.wa-typing span:nth-child(3){animation-delay:.3s;}
+    @keyframes ariaMsgIn{from{opacity:0;transform:translateY(7px) scale(.97);}to{opacity:1;transform:none;}}
+    @keyframes ariaDot{0%,60%,100%{transform:translateY(0);opacity:.5;}30%{transform:translateY(-4px);opacity:1;}}
+    .help-body{max-width:1120px;margin:0 auto;padding:clamp(28px,4vw,48px) clamp(20px,5vw,40px) clamp(56px,7vw,96px);display:grid;grid-template-columns:238px 1fr;gap:clamp(28px,4vw,56px);align-items:start;}
     .help-side{position:sticky;top:90px;display:grid;gap:3px;}
     .help-side .side-h{font-size:11px;letter-spacing:.11em;text-transform:uppercase;color:var(--muted);margin:16px 0 6px;font-weight:800;}
     .help-side .side-h:first-child{margin-top:0;}
-    .help-side a{display:flex;align-items:center;gap:11px;padding:9px 11px;border-radius:9px;color:var(--ink2);text-decoration:none;font-size:14px;font-weight:600;transition:background .14s var(--ease-out),color .14s var(--ease-out),transform .12s var(--ease-out);}
+    .help-side a{display:flex;align-items:center;gap:11px;padding:9px 11px;border-radius:9px;color:var(--ink2);text-decoration:none;font-size:14px;font-weight:600;transition:background .14s var(--ease-out),color .14s var(--ease-out);}
     .help-side a:hover{background:var(--surface);color:var(--acc-text);}
-    .help-side a:active{transform:scale(.975);}
     .help-side a.is-active{background:var(--surface);color:var(--acc-text);}
     .help-side a svg{width:17px;height:17px;flex:none;color:var(--muted);transition:color .14s var(--ease-out);}
     .help-side a:hover svg,.help-side a.is-active svg{color:var(--acc-text);}
@@ -130,12 +139,11 @@
     .help-sect>h2{font-size:clamp(21px,2.6vw,27px);letter-spacing:-.012em;margin:0 0 4px;}
     .help-sect>.sect-p{color:var(--ink2);margin:0 0 22px;font-size:14.5px;}
     .col-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:14px;}
-    a.col-card,article.col-card{display:block;text-decoration:none;color:inherit;background:var(--surface);border:1px solid var(--line);border-radius:16px;padding:20px;transition:transform .18s var(--ease-out),border-color .18s var(--ease-out);}
+    a.col-card,article.col-card{display:block;text-decoration:none;color:inherit;background:var(--surface);border:1px solid var(--line);border-radius:16px;padding:22px 20px;transition:transform .18s var(--ease-out),border-color .18s var(--ease-out);}
     a.col-card:hover{transform:translateY(-2px);border-color:var(--acc-text);}
     a.col-card:active{transform:scale(.985);}
-    .col-ic{width:46px;height:46px;border-radius:12px;display:grid;place-items:center;background:color-mix(in srgb,var(--acc) 13%,var(--surface));color:var(--acc-text);margin-bottom:14px;transition:background .18s var(--ease-out),transform .18s var(--ease-out);}
-    a.col-card:hover .col-ic{background:color-mix(in srgb,var(--acc) 22%,var(--surface));transform:scale(1.05);}
-    .col-ic svg{width:22px;height:22px;}
+    .col-ic{display:block;color:var(--acc-text);margin-bottom:13px;}
+    .col-ic svg{width:30px;height:30px;}
     .col-card h3{margin:0 0 5px;font-size:16px;}
     .col-card p{margin:0;color:var(--ink2);font-size:13.5px;line-height:1.55;}
     .col-meta{margin-top:13px;font-size:12px;font-weight:700;color:var(--acc-text);display:inline-flex;align-items:center;gap:6px;}
@@ -143,7 +151,6 @@
     .ayuda-faq{display:grid;gap:10px;}
     details.faq-item{border:1px solid var(--line);border-radius:12px;background:var(--surface);overflow:hidden;}
     details.faq-item summary{list-style:none;cursor:pointer;padding:16px 18px;font-weight:650;font-size:15px;color:var(--ink);display:flex;justify-content:space-between;align-items:center;gap:16px;}
-    details.faq-item summary:active{transform:scale(.995);}
     details.faq-item summary::-webkit-details-marker{display:none;}
     details.faq-item summary::after{content:"+";font-size:24px;font-weight:300;color:var(--muted);line-height:1;flex:none;transition:transform .22s var(--ease-out),color .22s var(--ease-out);}
     details.faq-item[open] summary::after{transform:rotate(45deg);color:var(--acc-text);}
@@ -153,10 +160,28 @@
     details.faq-item::details-content{height:0;opacity:0;overflow:clip;transition:height .26s var(--ease-out),opacity .22s var(--ease-out),content-visibility .26s allow-discrete;}
     details.faq-item[open]::details-content{height:auto;opacity:1;}
     .help-nores{display:none;color:var(--ink2);padding:22px;border:1px dashed var(--line);border-radius:12px;text-align:center;font-size:14px;}
+    .help-steps{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(3,1fr);gap:clamp(16px,2.4vw,28px);counter-reset:s;}
+    .help-steps li{position:relative;padding-top:48px;}
+    .help-steps li::before{counter-increment:s;content:counter(s);position:absolute;top:0;left:0;width:34px;height:34px;border-radius:10px;display:grid;place-items:center;font-weight:700;font-size:15px;color:var(--acc-text);background:color-mix(in srgb,var(--acc) 12%,var(--surface));}
+    .help-steps li::after{content:"";position:absolute;top:17px;left:44px;right:-14px;height:1px;background:var(--line);}
+    .help-steps li:last-child::after{display:none;}
+    .help-steps h3{margin:0 0 5px;font-size:15.5px;}
+    .help-steps p{margin:0;color:var(--ink2);font-size:13.5px;line-height:1.55;}
     .help-support-card{background:var(--surface);border:1px solid var(--line);border-radius:18px;padding:clamp(26px,4vw,40px);text-align:center;}
     .help-support-card h2{margin:0 0 8px;font-size:clamp(22px,2.8vw,30px);}
-    .help-support-card p{color:var(--ink2);max-width:46ch;margin:0 auto 22px;font-size:14.5px;line-height:1.6;}
-    .help-support-card .prd-page-actions{justify-content:center;}
+    .help-support-card p{color:var(--ink2);max-width:46ch;margin:0 auto 24px;font-size:14.5px;line-height:1.6;}
+    .help-support-actions{display:flex;flex-wrap:wrap;gap:12px;justify-content:center;align-items:center;}
+    .help-panel-btn{display:inline-flex;align-items:center;gap:7px;border:1px solid var(--line);border-radius:10px;padding:12px 18px;font-size:13px;font-weight:700;color:var(--ink);text-decoration:none;background:var(--surface);transition:border-color .15s var(--ease-out),color .15s var(--ease-out),transform .12s var(--ease-out);}
+    .help-panel-btn:hover{border-color:var(--acc-text);color:var(--acc-text);}
+    .help-panel-btn:active{transform:scale(.98);}
+    .help-panel-btn svg{width:15px;height:15px;}
+    @media (max-width:900px){
+      .help-hero2-inner{grid-template-columns:1fr;gap:34px;justify-items:center;}
+      .help-hero2-copy{max-width:640px;}
+      .help-steps{grid-template-columns:1fr;}
+      .help-steps li{padding:0 0 0 48px;min-height:38px;}
+      .help-steps li::after{display:none;}
+    }
     @media (max-width:860px){
       .help-body{grid-template-columns:1fr;gap:26px;}
       .help-side{position:static;display:flex;flex-wrap:wrap;gap:6px;}
@@ -166,9 +191,8 @@
     }
     @media (prefers-reduced-motion: reduce){
       html{scroll-behavior:auto;}
-      .col-card,.col-ic,.help-side a,.help-search input,details.faq-item summary::after,details.faq-item::details-content{transition:none;}
+      .col-card,.col-ic,.help-side a,.help-search input,details.faq-item summary::after,details.faq-item::details-content,.wa-bub,.wa-typing span{transition:none;animation:none;opacity:1;transform:none;}
       a.col-card:hover{transform:none;}
-      a.col-card:hover .col-ic{transform:none;}
     }
   </style>
 </head>
@@ -231,38 +255,46 @@
 <div class="prd-page">
 
   <main>
-    <section class="help-hero" aria-labelledby="h-title">
-      <span class="prd-eyebrow">CENTRO DE AYUDA</span>
-      <h1 id="h-title">¿En qué te ayudamos?</h1>
-      <p class="help-sub">Busca una respuesta o explora por tema. Guías, preguntas frecuentes y cómo hablar con nuestro equipo.</p>
-      <div class="help-search">
-        <span class="hs-ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.2-3.2"/></svg></span>
-        <input id="help-q" type="search" autocomplete="off" placeholder="Buscar en la ayuda…" aria-label="Buscar en la ayuda…">
-        <kbd id="help-kbd">Ctrl K</kbd>
+    <section class="help-hero2" aria-labelledby="h-title">
+      <div class="help-hero2-amb" aria-hidden="true"></div>
+      <div class="help-hero2-inner">
+        <div class="help-hero2-copy">
+          <span class="prd-eyebrow">CENTRO DE AYUDA</span>
+          <h1 id="h-title">¿En qué te ayudamos?</h1>
+          <p class="help-sub">Busca una respuesta o explora por tema. Y muy pronto, <b class="aria-name">Aria</b> agendará por ti: conversa con tus clientes por WhatsApp y confirma la reserva al instante.</p>
+          <div class="help-search">
+            <span class="hs-ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.2-3.2"/></svg></span>
+            <input id="help-q" type="search" autocomplete="off" placeholder="Buscar en la ayuda…" aria-label="Buscar en la ayuda…">
+          </div>
+        </div>
+        <div class="aria-sim">
+          <div class="phone-peek"><div class="ip" aria-hidden="true"><span class="ip-b l b1"></span><span class="ip-b l b2"></span><span class="ip-b l b3"></span><span class="ip-b r b4"></span><div class="ip-screen"><div class="ip-di"><span class="ip-cam"></span></div><div class="ip-fade" aria-hidden="true"></div><div class="ip-status"><span>9:41</span><span class="ip-sys"><svg width="17" height="11" viewBox="0 0 17 11" aria-label="Señal"><rect x="0" y="7" width="3" height="4" rx=".9"/><rect x="4.65" y="5" width="3" height="6" rx=".9"/><rect x="9.3" y="2.5" width="3" height="8.5" rx=".9"/><rect x="13.95" y="0" width="3" height="11" rx=".9"/></svg><svg width="15" height="11" viewBox="0 0 15 11" aria-label="Wi-Fi" stroke="currentColor" stroke-width=".5" stroke-linejoin="round"><path d="M7.5 10.8 5.167 8.467A3.3 3.3 0 0 1 9.833 8.467Z"/><path d="M2.48 5.78A7.1 7.1 0 0 1 12.52 5.78L10.965 7.335A4.9 4.9 0 0 0 4.035 7.335Z"/><path d="M.146 3.446A10.4 10.4 0 0 1 14.854 3.446L13.581 4.719A8.6 8.6 0 0 0 1.419 4.719Z"/></svg><span class="ip-bat" aria-label="Batería 79%"><span class="ip-bat-body"><span class="ip-bat-lvl"></span><span class="ip-bat-n">79</span></span><span class="ip-bat-cap"></span></span></span></div><div class="wa-nav"><span class="wa-btn wa-lg"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="m15 18-6-6 6-6"/></svg></span><span class="wa-who wa-lg"><span class="wa-ava">CS</span><span><b>Clínica Sonrisa</b><small>Cuenta de empresa</small></span></span><span class="wa-calls wa-lg"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="6" width="13" height="12" rx="3"/><path d="m15 10 6-3.5v11L15 14"/></svg><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3 19.5 19.5 0 0 1-6-6 19.8 19.8 0 0 1-3-8.6A2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8.1 9.9a16 16 0 0 0 6 6l1.4-1.2a2 2 0 0 1 2.1-.5c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2z"/></svg></span></div><div class="wa-body" id="aria-body"><span class="wa-date wa-lg">Hoy</span></div><div class="wa-compose"><span class="wa-btn wa-lg"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M12 5v14M5 12h14"/></svg></span><span class="wa-field wa-lg"><span></span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12.5V7a4 4 0 0 0-4-4H7a4 4 0 0 0-4 4v10a4 4 0 0 0 4 4h5.5z"/><path d="M21 12.5 12.5 21v-4.5a4 4 0 0 1 4-4z"/></svg></span><span class="wa-btn wa-cam wa-lg"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 8h3l2-3h6l2 3h3a1 1 0 0 1 1 1v10a1 1 0 0 1-1 1H4a1 1 0 0 1-1-1V9a1 1 0 0 1 1-1z"/><circle cx="12" cy="13.5" r="3.5"/></svg></span><span class="wa-mic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="9" y="2" width="6" height="12" rx="3"/><path d="M5 10a7 7 0 0 0 14 0M12 17v4"/></svg></span></div></div></div></div>
+          <p class="aria-cap">Así agendará <b class="aria-name">Aria</b> por ti · llega próximamente</p>
+        </div>
       </div>
     </section>
 
     <div class="help-body">
       <aside class="help-side" aria-label="Colecciones">
-        <div class="side-h">Explora</div><a href="#colecciones"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l9 5-9 5-9-5z"/><path d="M3 13l9 5 9-5"/></svg><span>Colecciones</span></a><a href="#faq"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9.2"/><path d="M9.4 9.3a2.6 2.6 0 1 1 3.6 2.4c-.7.3-1 .8-1 1.6v.3"/><path d="M12 17h.01"/></svg><span>Preguntas frecuentes</span></a><a href="#contratar"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M3 4h2l1.3 11.2a1.5 1.5 0 0 0 1.5 1.3h8.7a1.5 1.5 0 0 0 1.5-1.2L20 7H6"/><circle cx="9" cy="20" r="1.1"/><circle cx="17" cy="20" r="1.1"/></svg><span>Cómo contratar</span></a><a href="#soporte"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M21 11.5a8.5 8.5 0 0 1-12.2 7.6L3 20.5l1.4-5.1A8.5 8.5 0 1 1 21 11.5z"/></svg><span>Soporte</span></a><div class="side-h">Guías</div><a href="/guias/configura-servicios-horarios/"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4.5" width="18" height="16.5" rx="2.5"/><path d="M3 9h18M8 2.5v4M16 2.5v4"/><circle cx="12" cy="14.5" r="3.2"/><path d="M12 13v1.6l1.1.9"/></svg><span>Servicios y horarios</span></a><a href="/guias/tu-pagina-de-reservas/"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9.2"/><path d="M3 12h18M12 2.8c2.4 2.3 3.7 5.7 3.7 9.2S14.4 18.9 12 21.2C9.6 18.9 8.3 15.5 8.3 12S9.6 5.1 12 2.8z"/></svg><span>Tu página de reservas</span></a><a href="/guias/"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4.5A2 2 0 0 1 6 2.5h13v16H6a2 2 0 0 0-2 2z"/><path d="M4 20.5A2 2 0 0 1 6 18.5h13"/></svg><span>Todas las guías</span></a>
+        <div class="side-h">Explora</div><a href="#colecciones"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l9 5-9 5-9-5z"/><path d="M3 13l9 5 9-5"/></svg><span>Colecciones</span></a><a href="#faq"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9.2"/><path d="M9.4 9.3a2.6 2.6 0 1 1 3.6 2.4c-.7.3-1 .8-1 1.6v.3"/><path d="M12 17h.01"/></svg><span>Preguntas frecuentes</span></a><a href="#contratar"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M3 4h2l1.3 11.2a1.5 1.5 0 0 0 1.5 1.3h8.7a1.5 1.5 0 0 0 1.5-1.2L20 7H6"/><circle cx="9" cy="20" r="1.1"/><circle cx="17" cy="20" r="1.1"/></svg><span>Cómo contratar</span></a><a href="#soporte"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M21 11.5a8.5 8.5 0 0 1-12.2 7.6L3 20.5l1.4-5.1A8.5 8.5 0 1 1 21 11.5z"/></svg><span>Soporte</span></a><div class="side-h">Guías</div><a href="/guias/configura-servicios-horarios/"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="13" r="8"/><path d="M12 9.3V13l2.6 1.6"/></svg><span>Servicios y horarios</span></a><a href="/guias/tu-pagina-de-reservas/"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="16" rx="3"/><path d="M3 9h18"/></svg><span>Tu página de reservas</span></a><a href="/guias/"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4.5A2 2 0 0 1 6 2.5h13v16H6a2 2 0 0 0-2 2z"/><path d="M4 20.5A2 2 0 0 1 6 18.5h13"/></svg><span>Todas las guías</span></a>
       </aside>
 
       <div class="help-main">
-        <section class="help-sect" id="colecciones" aria-labelledby="s-col">
-          <h2 id="s-col">Colecciones</h2>
+        <section class="help-sect" id="colecciones">
+          <h2>Colecciones</h2>
           <p class="sect-p">Elige un tema para ir directo a la guía o la respuesta.</p>
           <div class="col-grid">
-          <a class="col-card" href="/guias/" data-s="primeros pasos pon tu negocio en marcha en orah desde cero, paso a paso."><span class="col-ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M4.5 16.5c-1.5 1.26-2 5-2 5s3.74-.5 5-2c.71-.84.7-2.13-.09-2.91a2.18 2.18 0 0 0-2.91-.09z"/><path d="M12 15l-3-3a22 22 0 0 1 2-3.95A12.88 12.88 0 0 1 22 2c0 2.72-.78 7.5-6 11a22.35 22.35 0 0 1-4 2z"/><path d="M9 12H4s.55-3.03 2-4c1.62-1.08 5 0 5 0"/><path d="M12 15v5s3.03-.55 4-2c1.08-1.62 0-5 0-5"/></svg></span><h3>Primeros pasos</h3><p>Pon tu negocio en marcha en Orah desde cero, paso a paso.</p><span class="col-meta">3 guías →</span></a>
-          <a class="col-card" href="/guias/configura-servicios-horarios/" data-s="servicios y horarios crea tu catálogo, define duraciones y abre tu disponibilidad."><span class="col-ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4.5" width="18" height="16.5" rx="2.5"/><path d="M3 9h18M8 2.5v4M16 2.5v4"/><circle cx="12" cy="14.5" r="3.2"/><path d="M12 13v1.6l1.1.9"/></svg></span><h3>Servicios y horarios</h3><p>Crea tu catálogo, define duraciones y abre tu disponibilidad.</p><span class="col-meta">Guía →</span></a>
-          <a class="col-card" href="/guias/tu-pagina-de-reservas/" data-s="tu página de reservas la página pública con tu marca para que tus clientes reserven solos."><span class="col-ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9.2"/><path d="M3 12h18M12 2.8c2.4 2.3 3.7 5.7 3.7 9.2S14.4 18.9 12 21.2C9.6 18.9 8.3 15.5 8.3 12S9.6 5.1 12 2.8z"/></svg></span><h3>Tu página de reservas</h3><p>La página pública con tu marca para que tus clientes reserven solos.</p><span class="col-meta">Guía →</span></a>
-          <a class="col-card" href="#faq" data-s="agenda y reservas cómo llegan y se gestionan las reservas en tu agenda."><span class="col-ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4.5" width="18" height="16.5" rx="2.5"/><path d="M3 9.5h18M8 2.5v4M16 2.5v4"/><path d="M7.5 13h3v3h-3z"/></svg></span><h3>Agenda y reservas</h3><p>Cómo llegan y se gestionan las reservas en tu agenda.</p><span class="col-meta">Preguntas frecuentes →</span></a>
-          <article class="col-card" data-s="funciones que llegan pronto recordatorios por whatsapp, pagos en línea y aria, la ia de orah."><span class="col-ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l1.9 4.9L18.8 10l-4.9 2L12 17l-1.9-5L5.2 10l4.9-2.1z"/><path d="M19 15l.8 2.2L22 18l-2.2.9L19 21l-.8-2.1L16 18l2.2-.8z"/></svg></span><h3>Funciones que llegan pronto</h3><p>Recordatorios por WhatsApp, pagos en línea y <b class="aria-name">Aria</b>, la IA de Orah.</p><span class="col-meta soon">Próximamente</span></article>
-          <a class="col-card" href="/#precios" data-s="cuenta, planes y datos planes y facturación, y cómo tratamos tu información."><span class="col-ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2.5l7.5 3v5.5c0 4.8-3.2 8.6-7.5 10-4.3-1.4-7.5-5.2-7.5-10V5.5z"/><path d="M9 12l2 2 4-4"/></svg></span><h3>Cuenta, planes y datos</h3><p>Planes y facturación, y cómo tratamos tu información.</p><span class="col-meta">Planes y privacidad →</span></a>
+          <a class="col-card" href="/guias/" data-s="primeros pasos pon tu negocio en marcha en orah desde cero, paso a paso."><span class="col-ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M5 22V4"/><path d="M5 4h12l-2.6 4L17 12H5"/></svg></span><h3>Primeros pasos</h3><p>Pon tu negocio en marcha en Orah desde cero, paso a paso.</p><span class="col-meta">3 guías →</span></a>
+          <a class="col-card" href="/guias/configura-servicios-horarios/" data-s="servicios y horarios crea tu catálogo, define duraciones y abre tu disponibilidad."><span class="col-ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="13" r="8"/><path d="M12 9.3V13l2.6 1.6"/><path d="M8 2.6 6 5.2M16 2.6l2 2.6"/></svg></span><h3>Servicios y horarios</h3><p>Crea tu catálogo, define duraciones y abre tu disponibilidad.</p><span class="col-meta">Guía →</span></a>
+          <a class="col-card" href="/guias/tu-pagina-de-reservas/" data-s="tu página de reservas la página pública con tu marca para que tus clientes reserven solos."><span class="col-ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="16" rx="3"/><path d="M3 9h18"/><path d="M6.5 6.5h.01"/><path d="M7 14h7"/></svg></span><h3>Tu página de reservas</h3><p>La página pública con tu marca para que tus clientes reserven solos.</p><span class="col-meta">Guía →</span></a>
+          <a class="col-card" href="#faq" data-s="agenda y reservas cómo llegan y se gestionan las reservas en tu agenda."><span class="col-ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="16" rx="3"/><path d="M3 10h18M8 2.6v4M16 2.6v4"/><path d="m9 15.5 2 2 4-4"/></svg></span><h3>Agenda y reservas</h3><p>Cómo llegan y se gestionan las reservas en tu agenda.</p><span class="col-meta">Preguntas frecuentes →</span></a>
+          <article class="col-card" data-s="funciones que llegan pronto recordatorios por whatsapp, pagos en línea y aria, la ia de orah."><span class="col-ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l2 5.6 5.6 2-5.6 2L12 18l-2-5.4-5.6-2L10 8.6z"/><path d="M19 4.5 19.8 7 22 7.8 19.8 8.6 19 11l-.8-2.4L16 7.8l2.2-.8z"/></svg></span><h3>Funciones que llegan pronto</h3><p>Recordatorios por WhatsApp, pagos en línea y <b class="aria-name">Aria</b>, la IA de Orah.</p><span class="col-meta soon">Próximamente</span></article>
+          <a class="col-card" href="/#precios" data-s="cuenta, planes y datos planes y facturación, y cómo tratamos tu información."><span class="col-ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l8 3v6c0 5-3.4 8.8-8 10-4.6-1.2-8-5-8-10V6z"/><path d="m8.8 12.2 2.2 2.2 4.2-4.2"/></svg></span><h3>Cuenta, planes y datos</h3><p>Planes y facturación, y cómo tratamos tu información.</p><span class="col-meta">Planes y privacidad →</span></a>
           </div>
         </section>
 
-        <section class="help-sect" id="faq" aria-labelledby="s-faq">
-          <h2 id="s-faq">Preguntas frecuentes</h2>
+        <section class="help-sect" id="faq">
+          <h2>Preguntas frecuentes</h2>
           <p class="sect-p">Lo que más nos consultan antes de empezar.</p>
           <div class="ayuda-faq">
           <details class="faq-item" data-s="¿qué es orah? orah es la plataforma de reservas multicanal de dynx labs. reúne tu agenda, tu página de reservas y la gestión de tu equipo en un solo lugar."><summary><span>¿Qué es Orah?</span></summary><p class="faq-a">Orah es la plataforma de reservas multicanal de <a href="https://dynxlabs.com" target="_blank" rel="noopener noreferrer"><b>DYNX Labs</b></a>. Reúne tu agenda, tu página de reservas y la gestión de tu equipo en un solo lugar.</p></details>
@@ -270,31 +302,29 @@
           <details class="faq-item" data-s="¿cómo reservan mis clientes? desde tu página de reservas pública: eligen un servicio, ven los horarios libres y confirman en pocos pasos. está pensada para el móvil."><summary><span>¿Cómo reservan mis clientes?</span></summary><p class="faq-a">Desde tu página de reservas pública: eligen un servicio, ven los horarios libres y confirman en pocos pasos. Está pensada para el móvil.</p></details>
           <details class="faq-item" data-s="¿puedo tener varios servicios y profesionales? sí. defines tu catálogo de servicios y sumas a tu equipo, asociando a cada profesional los servicios que realiza y sus horarios."><summary><span>¿Puedo tener varios servicios y profesionales?</span></summary><p class="faq-a">Sí. Defines tu catálogo de servicios y sumas a tu equipo, asociando a cada profesional los servicios que realiza y sus horarios.</p></details>
           <details class="faq-item" data-s="¿en qué idiomas está disponible? el sitio y el producto están en español, inglés y portugués."><summary><span>¿En qué idiomas está disponible?</span></summary><p class="faq-a">El sitio y el producto están en español, inglés y portugués.</p></details>
-          <details class="faq-item" data-s="¿orah envía recordatorios por whatsapp? los recordatorios de confirmación por whatsapp llegan próximamente, para reducir las inasistencias."><summary><span>¿Orah envía recordatorios por WhatsApp?</span></summary><p class="faq-a">Los recordatorios de confirmación por WhatsApp llegan <span class="soon-pill">próximamente</span>, para reducir las inasistencias.</p></details>
-          <details class="faq-item" data-s="¿puedo cobrar pagos o anticipos en línea? los pagos y anticipos en línea llegan próximamente."><summary><span>¿Puedo cobrar pagos o anticipos en línea?</span></summary><p class="faq-a">Los pagos y anticipos en línea llegan <span class="soon-pill">próximamente</span>.</p></details>
-          <details class="faq-item" data-s="¿qué es aria? aria es la ia conversacional de orah: agenda conversando por los canales que elijas. llega próximamente."><summary><span>¿Qué es <b class="aria-name">Aria</b>?</span></summary><p class="faq-a"><b class="aria-name">Aria</b> es la IA conversacional de Orah: agenda conversando por los canales que elijas. Llega <span class="soon-pill">próximamente</span>.</p></details>
+          <details class="faq-item" data-s="¿cómo funcionará aria? aria es la ia conversacional de orah: agendará por ti conversando con tus clientes por whatsapp, instagram y más. llega próximamente."><summary><span>¿Cómo funcionará <b class="aria-name">Aria</b>?</span></summary><p class="faq-a"><b class="aria-name">Aria</b> es la IA conversacional de Orah: agendará por ti conversando con tus clientes por WhatsApp, Instagram y más. Llega <span class="soon-pill">próximamente</span>.</p></details>
           <details class="faq-item" data-s="¿qué pasa con mis datos? tratamos tus datos según nuestra política de privacidad."><summary><span>¿Qué pasa con mis datos?</span></summary><p class="faq-a">Tratamos tus datos según nuestra <a href="/privacidad/">Política de privacidad</a>.</p></details>
           </div>
           <p class="help-nores" id="help-nores">No encontramos resultados. Prueba con otra palabra o escríbenos por WhatsApp.</p>
         </section>
 
-        <section class="help-sect" id="contratar" aria-labelledby="s-con">
-          <h2 id="s-con">Cómo contratar Orah</h2>
-          <p class="sect-p">De la demo a tu cuenta lista, en tres pasos.</p>
-          <div class="prd-detail-grid">
-          <article class="prd-detail-card"><span class="prd-detail-number">01</span><h3>Prueba la demo</h3><p>Explora la agenda y la página de reservas con datos de ejemplo.</p></article>
-          <article class="prd-detail-card"><span class="prd-detail-number">02</span><h3>Habla con nosotros</h3><p>Escríbenos por WhatsApp y vemos juntos el plan que calza con tu negocio.</p></article>
-          <article class="prd-detail-card"><span class="prd-detail-number">03</span><h3>Activamos tu cuenta</h3><p>Configuramos tu negocio en Orah y te entregamos el acceso a tu panel.</p></article>
-          </div>
+        <section class="help-sect" id="contratar">
+          <h2>Cómo contratar Orah</h2>
+          <p class="sect-p">En tres pasos simples, sin vueltas.</p>
+          <ol class="help-steps">
+          <li><h3>Escríbenos</h3><p>Cuéntanos de tu negocio por WhatsApp y qué necesitas.</p></li>
+          <li><h3>Elegimos tu plan</h3><p>Vemos juntos el plan que calza con tu operación.</p></li>
+          <li><h3>Activamos tu cuenta</h3><p>Configuramos Orah a tu negocio y te entregamos el acceso a tu panel.</p></li>
+          </ol>
         </section>
 
-        <section class="help-sect" id="soporte" aria-labelledby="s-sop">
+        <section class="help-sect" id="soporte">
           <div class="help-support-card">
-            <h2 id="s-sop">¿Hablamos?</h2>
-            <p>¿No encuentras lo que buscas? Escríbenos y nuestro equipo te responde directo, en horario hábil.</p>
-            <div class="prd-page-actions">
+            <h2>¿No encuentras lo que buscas?</h2>
+            <p>Escríbenos y nuestro equipo te responde directo, en horario hábil.</p>
+            <div class="help-support-actions">
               <a class="prd-primary-link" href="https://wa.me/56984657801" target="_blank" rel="noopener noreferrer">Escríbenos por WhatsApp <span aria-hidden="true">→</span></a>
-              <a class="prd-secondary-link" href="https://app.useorah.com" rel="noopener">¿Ya eres cliente? Ingresa al panel →</a>
+              <a class="help-panel-btn" href="https://app.useorah.com" rel="noopener">Ingresar al panel <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7M9 7h8v8"/></svg></a>
             </div>
           </div>
         </section>
@@ -302,10 +332,41 @@
     </div>
     <script>
 (function(){
+  var body=document.getElementById('aria-body'); if(!body) return;
+  var flow=[{s:'out',t:'Hola, quiero reservar hora para una limpieza dental 🦷',m:'10:01'},{s:'in',t:'¡Hola! 😊 Tengo el jueves a las <b>15:00</b> o <b>16:30</b> con la Dra. Soto. ¿Cuál te acomoda?',m:'10:01'},{s:'out',t:'El jueves 16:30 👍',m:'10:02',tick:true},{s:'in',t:'¡Listo! ✅ Reservé tu limpieza el <b>jueves 16:30</b>. Te envié la confirmación.',m:'10:02'}];
+  var reduce=window.matchMedia&&window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  function bub(m){
+    var tick = m.tick ? ' <span class="wa-tick">✓✓</span>' : '';
+    var d=document.createElement('div'); d.className='wa-bub '+m.s+' ariain';
+    d.innerHTML=m.t+'<span class="wa-meta">'+m.m+tick+'</span>'; return d;
+  }
+  function clearMsgs(){[].slice.call(body.querySelectorAll('.wa-bub,.wa-typing')).forEach(function(n){n.remove();});}
+  var timers=[];
+  function run(){
+    timers.forEach(clearTimeout); timers=[]; clearMsgs();
+    if(reduce){ flow.forEach(function(m){body.appendChild(bub(m));}); return; }
+    var t=400;
+    flow.forEach(function(m){
+      if(m.s==='in'){
+        timers.push(setTimeout(function(){
+          var ty=document.createElement('div'); ty.className='wa-bub in wa-typing ariain';
+          ty.innerHTML='<span></span><span></span><span></span>'; body.appendChild(ty);
+          timers.push(setTimeout(function(){ ty.remove(); body.appendChild(bub(m)); },1200));
+        },t));
+        t+=1200+1000;
+      }else{
+        timers.push(setTimeout(function(){ body.appendChild(bub(m)); },t));
+        t+=1050;
+      }
+    });
+    timers.push(setTimeout(run, t+3600));
+  }
+  run();
+})();
+</script>
+    <script>
+(function(){
   var q=document.getElementById('help-q');
-  var k=document.getElementById('help-kbd');
-  var isMac=/Mac|iPhone|iPad|iPod/i.test(((navigator.userAgentData&&navigator.userAgentData.platform)||navigator.platform||navigator.userAgent||''));
-  if(k)k.textContent=isMac?'\u2318 K':'Ctrl K';
   if(q){
     var items=[].slice.call(document.querySelectorAll('[data-s]'));
     var nr=document.getElementById('help-nores');
@@ -314,9 +375,6 @@
       var v=n(q.value.trim()),any=false;
       items.forEach(function(el){var hit=v===''||n(el.getAttribute('data-s')).indexOf(v)>-1;el.style.display=hit?'':'none';if(hit)any=true;});
       if(nr)nr.style.display=(v!==''&&!any)?'block':'none';
-    });
-    document.addEventListener('keydown',function(e){
-      if((e.ctrlKey||e.metaKey)&&(e.key==='k'||e.key==='K')){e.preventDefault();q.focus();q.select();}
     });
   }
   var links=[].slice.call(document.querySelectorAll('.help-side a[href^="#"]'));

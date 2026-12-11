@@ -130,3 +130,12 @@
 - **Texto del hero** con los tamaños de DYNX (titular 44–100 px, bajada 17–21 px, botones 15 px) y titulares del carrusel en **3 líneas** (las dos negritas unidas).
 - **Cabecera (landing y /producto/):** idioma = toggle **ES · PT · EN** (estilo del interruptor; en oscuro, riel petróleo) y tema = **interruptor** (reutiliza el `.sw` de la reserva pública).
 - **Decidido (2026-11-28):** en móvil el orbe se mantiene como en DYNX (el texto pasa sobre él); Arois descartó atenuarlo o moverlo. Pendiente: `/en/` y `/pt-br/` aún no existen.
+
+
+---
+
+## Actualizaciones
+
+### 2026-12-11 — Rediseño de Centro de ayuda y Guías (Editorial) — Hecho
+- **WEB-10 (Centro de ayuda)** y **WEB-09 (Guías)**, ya publicadas, se **rediseñaron** con mockups aprobados por Arois: Centro de ayuda con hero de 2 columnas + mini-simulación de **Aria** reservando por WhatsApp; Guías con dirección **Editorial** (destacada + "La serie" + lista). Implementado ES/EN/PT (`scratchpad/build_pages.py`), `site.css` con recorte **"peek"** del teléfono, `?v=20261211` en las 36 páginas, sitemap `lastmod` 2026-12-11 en las 6 URLs. Verificado en local claro/oscuro/móvil. Detalle en `BITACORA.md` (2026-12-11).
+- **WEB-13** sigue abierto: ampliar contenido de las guías 1 y 2 y escribir las guías 3 y 4 cuando esas funciones estén listas.
