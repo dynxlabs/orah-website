@@ -21,7 +21,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Figtree:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="/assets/css/site.css?v=20261211">
+  <link rel="stylesheet" href="/assets/css/site.css?v=20261211b">
   <style>
     /* La app asigna Figtree a --font-sans vía next/font; aquí la definimos nosotros. */
     :root{--font-sans:'Figtree';}
@@ -283,6 +283,59 @@
   <link rel="alternate" hreflang="en" href="https://useorah.com/en/"/>
   <link rel="alternate" hreflang="pt-br" href="https://useorah.com/pt-br/"/>
   <link rel="alternate" hreflang="x-default" href="https://useorah.com/"/>
+<style id="cmp-style">
+  /* ===== Comparar planes (#comparar) — usa los tokens de .pri-section ===== */
+  .cmp-section{border-top:0;padding-top:0;scroll-margin-top:96px;}
+  .cmp-scroll{overflow-x:auto;-webkit-overflow-scrolling:touch;padding:22px 2px 6px;margin-top:8px;}
+  .cmp{display:grid;grid-template-columns:minmax(210px,1.3fr) repeat(5,minmax(148px,1fr));min-width:1000px;position:relative;}
+  .cmp>*{position:relative;z-index:1;}
+  .cmp>.cmp-fill{z-index:0;border-radius:0;}
+  .cmp>.cmp-fill.tone-l{background:var(--_surface);}
+  .cmp>.cmp-fill.tone-d{background:color-mix(in srgb,var(--_acc) 9%,var(--_surface));}
+  .cmp>.cmp-popcard{background:var(--_pop-bg);}
+  .cmp-hfeat{display:flex;align-items:flex-end;padding:0 14px 18px 4px;}
+  .cmp-hplan{display:flex;flex-direction:column;align-items:center;text-align:center;padding:30px 12px 22px;}
+  .cmp-name{font-size:22px;margin-top:9px;}
+  .cmp-tag{font-size:12px;min-height:36px;margin-top:7px;max-width:18ch;}
+  .cmp-pricebox{margin-top:14px;min-height:72px;display:flex;flex-direction:column;align-items:center;justify-content:flex-start;}
+  .cmp-amt{font-size:28px;white-space:nowrap;}
+  .cmp-amt-sm{font-size:22px;white-space:nowrap;line-height:1.27;}
+  .cmp-per{margin-top:5px;font-size:11.5px;white-space:nowrap;}
+  .cmp-bill{margin-top:1px;font-size:11.5px;white-space:nowrap;}
+  .cmp-btn{margin-top:auto;padding:10px 12px;font-size:12.5px;white-space:nowrap;}
+  .cmp-hplan .cmp-pricebox{margin-bottom:16px;}
+  .cmp-hplan.pop .pri-badge-top{background:#fff;color:var(--_pop-bg);}
+  .cmp-hplan.pop .pri-role{color:rgba(255,255,255,.85);}
+  .cmp-hplan.pop .pri-name,.cmp-hplan.pop .pri-amt{color:#fff;}
+  .cmp-hplan.pop .pri-tag,.cmp-hplan.pop .pri-per{color:rgba(255,255,255,.82);}
+  .cmp-hplan.pop .pri-btn{background:#fff;border-color:#fff;color:var(--_pop-bg);}
+  .cmp-hplan.pop .pri-btn:hover{background:rgba(255,255,255,.92);color:var(--_pop-bg);}
+  .cmp-feat{padding:14px 14px 14px 4px;font-size:13.5px;font-weight:600;color:var(--_ink);border-top:1px solid var(--_line);display:flex;align-items:center;line-height:1.35;}
+  .cmp-c{padding:14px 10px;border-top:1px solid var(--_line);display:flex;align-items:center;justify-content:center;text-align:center;}
+  .cmp-c.pop{border-top-color:rgba(255,255,255,.16);}
+  .cmp-c.seg-first,.cmp-feat.seg-first{border-top-color:transparent;}
+  .cmp-v{font-size:13px;font-weight:600;color:var(--_ink2);line-height:1.35;}
+  .cmp-c.pop .cmp-v{color:#fff;}
+  .cmp-chk{width:20px;height:20px;border-radius:50%;display:grid;place-items:center;background:color-mix(in srgb,var(--_acc) 14%,transparent);color:var(--_acc-text);}
+  .cmp-chk svg{width:11px;height:11px;fill:none;stroke:currentColor;stroke-width:2.6;stroke-linecap:round;stroke-linejoin:round;}
+  .cmp-c.pop .cmp-chk{background:rgba(255,255,255,.2);color:#fff;}
+  .cmp-no{display:block;width:12px;height:2px;border-radius:2px;background:color-mix(in srgb,var(--_muted) 55%,transparent);}
+  .cmp-c.pop .cmp-no{background:rgba(255,255,255,.3);}
+  .cmp-mtabs{display:none;}
+  @media (max-width:760px){
+    .cmp-mtabs{display:flex;justify-content:center;flex-wrap:wrap;gap:6px;margin:6px 0 4px;}
+    .cmp-mtabs button{appearance:none;border:1px solid var(--_line);background:var(--_surface);color:var(--_ink2);font:inherit;font-size:12.5px;font-weight:600;padding:7px 13px;border-radius:999px;cursor:pointer;}
+    .cmp-mtabs button.on{background:var(--_acc);border-color:var(--_acc);color:#fff;}
+    .cmp-scroll{overflow:visible;padding-top:22px;}
+    .cmp{min-width:0;grid-template-columns:minmax(0,1.15fr) minmax(0,1fr);}
+    .cmp [data-p]{grid-column:2 !important;}
+    .cmp .m-hide{display:none !important;}
+    .cmp-hfeat{padding-right:8px;}
+    .cmp-feat{font-size:13px;padding-right:8px;}
+    .cmp .pri-amt.cmp-amt-sm{font-size:22px;}
+    .cmp-per,.cmp-bill{white-space:normal;}
+  }
+</style>
 </head>
 <body>
 
@@ -741,6 +794,87 @@
 })();
 </script>
 
+
+
+
+
+<!-- cmp:start -->
+<section class="pri-section cmp-section" id="comparar" aria-labelledby="cmp-heading">
+  <div class="pri-inner">
+    <header class="pri-intro">
+      <span class="pri-eyebrow">Compare plans</span>
+      <h2 id="cmp-heading">Compare the plans in detail.</h2>
+      <p>Everything each plan includes, side by side. Choose based on your team and how much you want <span class="aria-name">Aria</span> to work for you.</p>
+    </header>
+    <div class="pri-controls">
+      <div class="segmented-control billing-control" role="group" aria-label="Billing frequency">
+        <span class="slider-pill" aria-hidden="true"></span>
+        <button type="button" class="seg-btn" data-billing="monthly" aria-pressed="false">Monthly</button>
+        <button type="button" class="seg-btn active" data-billing="annual" aria-pressed="true">Annual <span class="pill-badge">-20%</span></button>
+      </div>
+    </div>
+    <div class="cmp-mtabs" role="tablist" aria-label="Choose a plan"><button type="button" role="tab" data-sel="0" aria-selected="false">Core</button><button type="button" role="tab" data-sel="1" aria-selected="false">Sync</button><button type="button" role="tab" data-sel="2" class="on" aria-selected="true">Nexus</button><button type="button" role="tab" data-sel="3" aria-selected="false">Quantum</button><button type="button" role="tab" data-sel="4" aria-selected="false">Enterprise</button></div>
+    <div class="cmp-scroll" role="region" aria-label="Plan comparison" tabindex="0">
+      <div class="cmp">
+        <div class="cmp-fill tone-l" data-p="0" aria-hidden="true" style="grid-row:1 / 17;grid-column:2"></div><div class="cmp-fill tone-d" data-p="1" aria-hidden="true" style="grid-row:1 / 17;grid-column:3"></div><div class="cmp-fill cmp-popcard" data-p="2" aria-hidden="true" style="grid-row:1 / 17;grid-column:4"></div><div class="cmp-fill tone-d" data-p="3" aria-hidden="true" style="grid-row:1 / 17;grid-column:5"></div><div class="cmp-fill tone-l" data-p="4" aria-hidden="true" style="grid-row:1 / 17;grid-column:6"></div>
+        <div class="cmp-hfeat" style="grid-row:1;grid-column:1"></div><div class="cmp-hplan" data-p="0" style="grid-row:1;grid-column:2"><span class="pri-role">Centralize</span><h3 class="pri-name cmp-name">Core</h3><p class="pri-tag cmp-tag">For professionals starting out.</p><div class="cmp-pricebox"><div class="pri-price"><span class="pri-amt cmp-amt" data-annual="$15" data-monthly="$19">$15</span></div><div class="pri-per cmp-per">USD/mo</div><div class="pri-per cmp-bill">billed annually</div></div><a href="#contacto" class="pri-btn cmp-btn">Get started</a></div><div class="cmp-hplan" data-p="1" style="grid-row:1;grid-column:3"><span class="pri-role">Coordinate</span><h3 class="pri-name cmp-name">Sync</h3><p class="pri-tag cmp-tag">For small teams.</p><div class="cmp-pricebox"><div class="pri-price"><span class="pri-amt cmp-amt" data-annual="$31" data-monthly="$39">$31</span></div><div class="pri-per cmp-per">USD/mo</div><div class="pri-per cmp-bill">billed annually</div></div><a href="#contacto" class="pri-btn cmp-btn">Get started</a></div><div class="cmp-hplan pop" data-p="2" style="grid-row:1;grid-column:4"><div class="pri-badge-top"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg> Most recommended</div><span class="pri-role">Automate</span><h3 class="pri-name cmp-name">Nexus</h3><p class="pri-tag cmp-tag">To delegate scheduling to AI.</p><div class="cmp-pricebox"><div class="pri-price"><span class="pri-amt cmp-amt" data-annual="$55" data-monthly="$69">$55</span></div><div class="pri-per cmp-per">USD/mo</div><div class="pri-per cmp-bill">billed annually</div></div><a href="#contacto" class="pri-btn cmp-btn">Get started</a></div><div class="cmp-hplan" data-p="3" style="grid-row:1;grid-column:5"><span class="pri-role">Scale</span><h3 class="pri-name cmp-name">Quantum</h3><p class="pri-tag cmp-tag">For clinics and high volume.</p><div class="cmp-pricebox"><div class="pri-price"><span class="pri-amt cmp-amt" data-annual="$95" data-monthly="$119">$95</span></div><div class="pri-per cmp-per">USD/mo</div><div class="pri-per cmp-bill">billed annually</div></div><a href="#contacto" class="pri-btn cmp-btn">Get started</a></div><div class="cmp-hplan" data-p="4" style="grid-row:1;grid-column:6"><span class="pri-role">Integrate</span><h3 class="pri-name cmp-name">Enterprise</h3><p class="pri-tag cmp-tag">For franchises and large scale.</p><div class="cmp-pricebox"><div class="pri-price"><span class="pri-amt sm cmp-amt-sm">Custom</span></div><div class="pri-per cmp-per">based on locations and volume</div><div class="pri-per cmp-bill" aria-hidden="true">&nbsp;</div></div><a href="#contacto" class="pri-btn cmp-btn">Talk to us</a></div>
+        <div class="cmp-feat seg-first" style="grid-row:2;grid-column:1"><span>Branded booking page</span></div><div class="cmp-c seg-first" data-p="0" style="grid-row:2;grid-column:2"><span class="cmp-chk" role="img" aria-label="Included"><svg viewBox="0 0 12 12" aria-hidden="true"><path d="M2 6.5 4.8 9.2 10 3"/></svg></span></div><div class="cmp-c seg-first" data-p="1" style="grid-row:2;grid-column:3"><span class="cmp-chk" role="img" aria-label="Included"><svg viewBox="0 0 12 12" aria-hidden="true"><path d="M2 6.5 4.8 9.2 10 3"/></svg></span></div><div class="cmp-c pop seg-first" data-p="2" style="grid-row:2;grid-column:4"><span class="cmp-chk" role="img" aria-label="Included"><svg viewBox="0 0 12 12" aria-hidden="true"><path d="M2 6.5 4.8 9.2 10 3"/></svg></span></div><div class="cmp-c seg-first" data-p="3" style="grid-row:2;grid-column:5"><span class="cmp-chk" role="img" aria-label="Included"><svg viewBox="0 0 12 12" aria-hidden="true"><path d="M2 6.5 4.8 9.2 10 3"/></svg></span></div><div class="cmp-c seg-first" data-p="4" style="grid-row:2;grid-column:6"><span class="cmp-chk" role="img" aria-label="Included"><svg viewBox="0 0 12 12" aria-hidden="true"><path d="M2 6.5 4.8 9.2 10 3"/></svg></span></div>
+        <div class="cmp-feat" style="grid-row:3;grid-column:1"><span>Professionals</span></div><div class="cmp-c" data-p="0" style="grid-row:3;grid-column:2"><span class="cmp-v">1</span></div><div class="cmp-c" data-p="1" style="grid-row:3;grid-column:3"><span class="cmp-v">Up to 3</span></div><div class="cmp-c pop" data-p="2" style="grid-row:3;grid-column:4"><span class="cmp-v">Up to 8</span></div><div class="cmp-c" data-p="3" style="grid-row:3;grid-column:5"><span class="cmp-v">Unlimited</span></div><div class="cmp-c" data-p="4" style="grid-row:3;grid-column:6"><span class="cmp-v">Unlimited</span></div>
+        <div class="cmp-feat" style="grid-row:4;grid-column:1"><span>Locations</span></div><div class="cmp-c" data-p="0" style="grid-row:4;grid-column:2"><span class="cmp-v">1</span></div><div class="cmp-c" data-p="1" style="grid-row:4;grid-column:3"><span class="cmp-v">1</span></div><div class="cmp-c pop" data-p="2" style="grid-row:4;grid-column:4"><span class="cmp-v">1</span></div><div class="cmp-c" data-p="3" style="grid-row:4;grid-column:5"><span class="cmp-v">Up to 3</span></div><div class="cmp-c" data-p="4" style="grid-row:4;grid-column:6"><span class="cmp-v">Unlimited</span></div>
+        <div class="cmp-feat" style="grid-row:5;grid-column:1"><span>Connected channels</span></div><div class="cmp-c" data-p="0" style="grid-row:5;grid-column:2"><span class="cmp-v">1 of your choice</span></div><div class="cmp-c" data-p="1" style="grid-row:5;grid-column:3"><span class="cmp-v">All 4</span></div><div class="cmp-c pop" data-p="2" style="grid-row:5;grid-column:4"><span class="cmp-v">All 4</span></div><div class="cmp-c" data-p="3" style="grid-row:5;grid-column:5"><span class="cmp-v">All 4</span></div><div class="cmp-c" data-p="4" style="grid-row:5;grid-column:6"><span class="cmp-v">All 4</span></div>
+        <div class="cmp-feat" style="grid-row:6;grid-column:1"><span>Conversation inbox</span></div><div class="cmp-c" data-p="0" style="grid-row:6;grid-column:2"><span class="cmp-v">Individual</span></div><div class="cmp-c" data-p="1" style="grid-row:6;grid-column:3"><span class="cmp-v">Shared</span></div><div class="cmp-c pop" data-p="2" style="grid-row:6;grid-column:4"><span class="cmp-v">Shared</span></div><div class="cmp-c" data-p="3" style="grid-row:6;grid-column:5"><span class="cmp-v">Shared</span></div><div class="cmp-c" data-p="4" style="grid-row:6;grid-column:6"><span class="cmp-v">Shared</span></div>
+        <div class="cmp-feat" style="grid-row:7;grid-column:1"><span>Automatic reminders</span></div><div class="cmp-c" data-p="0" style="grid-row:7;grid-column:2"><span class="cmp-v">By email</span></div><div class="cmp-c" data-p="1" style="grid-row:7;grid-column:3"><span class="cmp-v">By WhatsApp</span></div><div class="cmp-c pop" data-p="2" style="grid-row:7;grid-column:4"><span class="cmp-v">By WhatsApp</span></div><div class="cmp-c" data-p="3" style="grid-row:7;grid-column:5"><span class="cmp-v">By WhatsApp</span></div><div class="cmp-c" data-p="4" style="grid-row:7;grid-column:6"><span class="cmp-v">By WhatsApp</span></div>
+        <div class="cmp-feat" style="grid-row:8;grid-column:1"><span><span class="aria-name">Aria</span> replies</span></div><div class="cmp-c" data-p="0" style="grid-row:8;grid-column:2"><span class="cmp-no" role="img" aria-label="Not included"></span></div><div class="cmp-c" data-p="1" style="grid-row:8;grid-column:3"><span class="cmp-v">Quick (Lite)</span></div><div class="cmp-c pop" data-p="2" style="grid-row:8;grid-column:4"><span class="cmp-chk" role="img" aria-label="Included"><svg viewBox="0 0 12 12" aria-hidden="true"><path d="M2 6.5 4.8 9.2 10 3"/></svg></span></div><div class="cmp-c" data-p="3" style="grid-row:8;grid-column:5"><span class="cmp-chk" role="img" aria-label="Included"><svg viewBox="0 0 12 12" aria-hidden="true"><path d="M2 6.5 4.8 9.2 10 3"/></svg></span></div><div class="cmp-c" data-p="4" style="grid-row:8;grid-column:6"><span class="cmp-chk" role="img" aria-label="Included"><svg viewBox="0 0 12 12" aria-hidden="true"><path d="M2 6.5 4.8 9.2 10 3"/></svg></span></div>
+        <div class="cmp-feat" style="grid-row:9;grid-column:1"><span>24/7 scheduling with <span class="aria-name">Aria</span></span></div><div class="cmp-c" data-p="0" style="grid-row:9;grid-column:2"><span class="cmp-no" role="img" aria-label="Not included"></span></div><div class="cmp-c" data-p="1" style="grid-row:9;grid-column:3"><span class="cmp-no" role="img" aria-label="Not included"></span></div><div class="cmp-c pop" data-p="2" style="grid-row:9;grid-column:4"><span class="cmp-v">Up to 400 chats/mo</span></div><div class="cmp-c" data-p="3" style="grid-row:9;grid-column:5"><span class="cmp-v">Unlimited</span></div><div class="cmp-c" data-p="4" style="grid-row:9;grid-column:6"><span class="cmp-v">Unlimited</span></div>
+        <div class="cmp-feat" style="grid-row:10;grid-column:1"><span>Custom training</span></div><div class="cmp-c" data-p="0" style="grid-row:10;grid-column:2"><span class="cmp-no" role="img" aria-label="Not included"></span></div><div class="cmp-c" data-p="1" style="grid-row:10;grid-column:3"><span class="cmp-no" role="img" aria-label="Not included"></span></div><div class="cmp-c pop" data-p="2" style="grid-row:10;grid-column:4"><span class="cmp-no" role="img" aria-label="Not included"></span></div><div class="cmp-c" data-p="3" style="grid-row:10;grid-column:5"><span class="cmp-chk" role="img" aria-label="Included"><svg viewBox="0 0 12 12" aria-hidden="true"><path d="M2 6.5 4.8 9.2 10 3"/></svg></span></div><div class="cmp-c" data-p="4" style="grid-row:10;grid-column:6"><span class="cmp-v">Custom</span></div>
+        <div class="cmp-feat" style="grid-row:11;grid-column:1"><span>Online payments and deposits</span></div><div class="cmp-c" data-p="0" style="grid-row:11;grid-column:2"><span class="cmp-no" role="img" aria-label="Not included"></span></div><div class="cmp-c" data-p="1" style="grid-row:11;grid-column:3"><span class="cmp-no" role="img" aria-label="Not included"></span></div><div class="cmp-c pop" data-p="2" style="grid-row:11;grid-column:4"><span class="cmp-chk" role="img" aria-label="Included"><svg viewBox="0 0 12 12" aria-hidden="true"><path d="M2 6.5 4.8 9.2 10 3"/></svg></span></div><div class="cmp-c" data-p="3" style="grid-row:11;grid-column:5"><span class="cmp-chk" role="img" aria-label="Included"><svg viewBox="0 0 12 12" aria-hidden="true"><path d="M2 6.5 4.8 9.2 10 3"/></svg></span></div><div class="cmp-c" data-p="4" style="grid-row:11;grid-column:6"><span class="cmp-chk" role="img" aria-label="Included"><svg viewBox="0 0 12 12" aria-hidden="true"><path d="M2 6.5 4.8 9.2 10 3"/></svg></span></div>
+        <div class="cmp-feat" style="grid-row:12;grid-column:1"><span>Detailed reports</span></div><div class="cmp-c" data-p="0" style="grid-row:12;grid-column:2"><span class="cmp-no" role="img" aria-label="Not included"></span></div><div class="cmp-c" data-p="1" style="grid-row:12;grid-column:3"><span class="cmp-no" role="img" aria-label="Not included"></span></div><div class="cmp-c pop" data-p="2" style="grid-row:12;grid-column:4"><span class="cmp-chk" role="img" aria-label="Included"><svg viewBox="0 0 12 12" aria-hidden="true"><path d="M2 6.5 4.8 9.2 10 3"/></svg></span></div><div class="cmp-c" data-p="3" style="grid-row:12;grid-column:5"><span class="cmp-chk" role="img" aria-label="Included"><svg viewBox="0 0 12 12" aria-hidden="true"><path d="M2 6.5 4.8 9.2 10 3"/></svg></span></div><div class="cmp-c" data-p="4" style="grid-row:12;grid-column:6"><span class="cmp-chk" role="img" aria-label="Included"><svg viewBox="0 0 12 12" aria-hidden="true"><path d="M2 6.5 4.8 9.2 10 3"/></svg></span></div>
+        <div class="cmp-feat" style="grid-row:13;grid-column:1"><span>API and Webhook integrations</span></div><div class="cmp-c" data-p="0" style="grid-row:13;grid-column:2"><span class="cmp-no" role="img" aria-label="Not included"></span></div><div class="cmp-c" data-p="1" style="grid-row:13;grid-column:3"><span class="cmp-no" role="img" aria-label="Not included"></span></div><div class="cmp-c pop" data-p="2" style="grid-row:13;grid-column:4"><span class="cmp-no" role="img" aria-label="Not included"></span></div><div class="cmp-c" data-p="3" style="grid-row:13;grid-column:5"><span class="cmp-chk" role="img" aria-label="Included"><svg viewBox="0 0 12 12" aria-hidden="true"><path d="M2 6.5 4.8 9.2 10 3"/></svg></span></div><div class="cmp-c" data-p="4" style="grid-row:13;grid-column:6"><span class="cmp-chk" role="img" aria-label="Included"><svg viewBox="0 0 12 12" aria-hidden="true"><path d="M2 6.5 4.8 9.2 10 3"/></svg></span></div>
+        <div class="cmp-feat" style="grid-row:14;grid-column:1"><span>Custom ERP/CRM integrations</span></div><div class="cmp-c" data-p="0" style="grid-row:14;grid-column:2"><span class="cmp-no" role="img" aria-label="Not included"></span></div><div class="cmp-c" data-p="1" style="grid-row:14;grid-column:3"><span class="cmp-no" role="img" aria-label="Not included"></span></div><div class="cmp-c pop" data-p="2" style="grid-row:14;grid-column:4"><span class="cmp-no" role="img" aria-label="Not included"></span></div><div class="cmp-c" data-p="3" style="grid-row:14;grid-column:5"><span class="cmp-no" role="img" aria-label="Not included"></span></div><div class="cmp-c" data-p="4" style="grid-row:14;grid-column:6"><span class="cmp-chk" role="img" aria-label="Included"><svg viewBox="0 0 12 12" aria-hidden="true"><path d="M2 6.5 4.8 9.2 10 3"/></svg></span></div>
+        <div class="cmp-feat" style="grid-row:15;grid-column:1"><span>Guaranteed SLA and advanced security</span></div><div class="cmp-c" data-p="0" style="grid-row:15;grid-column:2"><span class="cmp-no" role="img" aria-label="Not included"></span></div><div class="cmp-c" data-p="1" style="grid-row:15;grid-column:3"><span class="cmp-no" role="img" aria-label="Not included"></span></div><div class="cmp-c pop" data-p="2" style="grid-row:15;grid-column:4"><span class="cmp-no" role="img" aria-label="Not included"></span></div><div class="cmp-c" data-p="3" style="grid-row:15;grid-column:5"><span class="cmp-no" role="img" aria-label="Not included"></span></div><div class="cmp-c" data-p="4" style="grid-row:15;grid-column:6"><span class="cmp-chk" role="img" aria-label="Included"><svg viewBox="0 0 12 12" aria-hidden="true"><path d="M2 6.5 4.8 9.2 10 3"/></svg></span></div>
+        <div class="cmp-feat" style="grid-row:16;grid-column:1"><span>Support</span></div><div class="cmp-c" data-p="0" style="grid-row:16;grid-column:2"><span class="cmp-v">By email</span></div><div class="cmp-c" data-p="1" style="grid-row:16;grid-column:3"><span class="cmp-v">By email</span></div><div class="cmp-c pop" data-p="2" style="grid-row:16;grid-column:4"><span class="cmp-v">Priority</span></div><div class="cmp-c" data-p="3" style="grid-row:16;grid-column:5"><span class="cmp-v">Dedicated + onboarding</span></div><div class="cmp-c" data-p="4" style="grid-row:16;grid-column:6"><span class="cmp-v">Account manager</span></div>
+      </div>
+    </div>
+    <p class="pri-note">Prices in USD. All plans include ongoing updates and support. <span class="aria-name">Aria</span>, WhatsApp reminders and online payments are coming soon.</p>
+  </div>
+</section>
+<script>
+(function () {
+  var sec = document.getElementById('comparar');
+  if (!sec) return;
+  function moveSlider(control, btn) {
+    var slider = control.querySelector('.slider-pill');
+    if (!slider || !btn) return;
+    slider.style.width = btn.offsetWidth + 'px';
+    slider.style.transform = 'translateX(' + btn.offsetLeft + 'px)';
+  }
+  var ctl = sec.querySelector('.billing-control');
+  var btns = Array.prototype.slice.call(ctl.querySelectorAll('.seg-btn'));
+  function setBilling(btn) {
+    var annual = btn.dataset.billing === 'annual';
+    btns.forEach(function (b) { var a = b === btn; b.classList.toggle('active', a); b.setAttribute('aria-pressed', a ? 'true' : 'false'); });
+    moveSlider(ctl, btn);
+    sec.querySelectorAll('.cmp-amt').forEach(function (el) { el.textContent = annual ? el.dataset.annual : el.dataset.monthly; });
+    sec.querySelectorAll('.cmp-hplan .cmp-bill:not([aria-hidden])').forEach(function (el) { el.textContent = annual ? 'billed annually' : 'billed monthly'; });
+  }
+  btns.forEach(function (b) { b.addEventListener('click', function () { setBilling(b); }); });
+  function sync() { moveSlider(ctl, ctl.querySelector('.seg-btn.active')); }
+  sync();
+  var rp = (document.fonts && document.fonts.ready) ? document.fonts.ready : Promise.resolve();
+  rp.then(function () { sync(); requestAnimationFrame(function () { ctl.classList.add('animated'); }); });
+  window.addEventListener('resize', sync);
+  var cmp = sec.querySelector('.cmp');
+  var tabs = Array.prototype.slice.call(sec.querySelectorAll('.cmp-mtabs button'));
+  function pick(sel) {
+    cmp.querySelectorAll('[data-p]').forEach(function (el) { el.classList.toggle('m-hide', el.getAttribute('data-p') !== String(sel)); });
+    tabs.forEach(function (t) { var a = t.dataset.sel === String(sel); t.classList.toggle('on', a); t.setAttribute('aria-selected', a ? 'true' : 'false'); });
+  }
+  tabs.forEach(function (t) { t.addEventListener('click', function () { pick(t.dataset.sel); }); });
+  pick('2');
+})();
+</script>
+<!-- cmp:end -->
+
 <!-- ───────────── Footer ───────────── -->
 <footer class="ftr" id="contacto">
   <div class="ftr-inner">
@@ -771,7 +905,7 @@
   </div>
 </footer>
 
-<script src="/assets/js/orb.js?v=20261211" defer></script>
-<script src="/assets/js/site.en.js?v=20261211" defer></script>
+<script src="/assets/js/orb.js?v=20261211b" defer></script>
+<script src="/assets/js/site.en.js?v=20261211b" defer></script>
 </body>
 </html>

@@ -109,7 +109,7 @@
       primary: [{ t: "Clínicas y centros dentales", href: "/rubros/clinicas-dentales/" }, { t: "Belleza y estética", href: "/rubros/belleza-estetica/" }],
       sk: "¿No está tu rubro?", secondary: [{ t: "Hablemos", href: "/#contacto", arrow: true }] },
     { id: "precios", label: "Precios", pk: "Planes",
-      primary: [{ t: "Ver planes", href: "/#precios" }, { t: "Preguntas frecuentes", href: "/ayuda/#faq" }],
+      primary: [{ t: "Ver planes", href: "/#precios" }, { t: "Comparar planes", href: "/#comparar" }, { t: "Preguntas frecuentes", href: "/ayuda/#faq" }],
       sk: "¿Dudas?", secondary: [{ t: "Centro de ayuda", href: "/ayuda/", arrow: true }] },
     { id: "recursos", label: "Recursos", pk: "Aprende",
       primary: [{ t: "Guías", href: "/guias/" }, { t: "Centro de ayuda", href: "/ayuda/" }, { t: "Casos de éxito", href: "/#contacto" }],

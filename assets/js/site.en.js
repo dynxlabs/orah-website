@@ -109,7 +109,7 @@
       primary: [{ t: "Dental clinics and offices", href: "/en/rubros/clinicas-dentales/" }, { t: "Beauty and aesthetics", href: "/en/rubros/belleza-estetica/" }],
       sk: "Industry not listed?", secondary: [{ t: "Let's talk", href: "/en/#contacto", arrow: true }] },
     { id: "precios", label: "Pricing", pk: "Plans",
-      primary: [{ t: "See plans", href: "/en/#precios" }, { t: "FAQ", href: "/en/ayuda/#faq" }],
+      primary: [{ t: "See plans", href: "/en/#precios" }, { t: "Compare plans", href: "/en/#comparar" }, { t: "FAQ", href: "/en/ayuda/#faq" }],
       sk: "Questions", secondary: [{ t: "Help center", href: "/en/ayuda/", arrow: true }] },
     { id: "recursos", label: "Resources", pk: "Learn",
       primary: [{ t: "Guides", href: "/en/guias/" }, { t: "Help center", href: "/en/ayuda/" }, { t: "Success stories", href: "/en/#contacto" }],

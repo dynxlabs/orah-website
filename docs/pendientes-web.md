@@ -139,3 +139,7 @@
 ### 2026-12-11 — Rediseño de Centro de ayuda y Guías (Editorial) — Hecho
 - **WEB-10 (Centro de ayuda)** y **WEB-09 (Guías)**, ya publicadas, se **rediseñaron** con mockups aprobados por Arois: Centro de ayuda con hero de 2 columnas + mini-simulación de **Aria** reservando por WhatsApp; Guías con dirección **Editorial** (destacada + "La serie" + lista). Implementado ES/EN/PT (`scratchpad/build_pages.py`), `site.css` con recorte **"peek"** del teléfono, `?v=20261211` en las 36 páginas, sitemap `lastmod` 2026-12-11 en las 6 URLs. Verificado en local claro/oscuro/móvil. Detalle en `BITACORA.md` (2026-12-11).
 - **WEB-13** sigue abierto: ampliar contenido de las guías 1 y 2 y escribir las guías 3 y 4 cuando esas funciones estén listas.
+
+### 2026-12-11 — Tabla «Comparar planes» — Hecho
+- Nueva sección `#comparar` en la home (ES/EN/PT), tras mockup aprobado por Arois: los 5 planes lado a lado con el estilo de Precios, relleno continuo por columna, toggle Mensual/Anual y selector de plan en móvil. Menú Precios → «Comparar planes» restaurado hacia `/#comparar`. Detalle en `BITACORA.md` (2026-12-11).
+
