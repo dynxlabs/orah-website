@@ -109,8 +109,8 @@
       primary: [{ t: "Clínicas e consultórios odontológicos", href: "/pt-br/rubros/clinicas-dentales/" }, { t: "Beleza e estética", href: "/pt-br/rubros/belleza-estetica/" }],
       sk: "Seu segmento não está aqui?", secondary: [{ t: "Vamos conversar", href: "/pt-br/#contacto", arrow: true }] },
     { id: "precios", label: "Preços", pk: "Planos",
-      primary: [{ t: "Ver planos", href: "/pt-br/#precios" }, { t: "Comparar planos", href: "/pt-br/#comparar" }, { t: "Perguntas frequentes", href: "/pt-br/ayuda/#faq" }],
-      sk: "Dúvidas", secondary: [{ t: "Central de ajuda", href: "/pt-br/ayuda/", arrow: true }] },
+      primary: [{ t: "Ver planos", href: "/pt-br/#precios" }, { t: "Comparar planos", href: "/pt-br/#comparar" }],
+      sk: "Dúvidas", secondary: [{ t: "Perguntas frequentes", href: "/pt-br/ayuda/#faq", arrow: true }] },
     { id: "recursos", label: "Recursos", pk: "Aprenda",
       primary: [{ t: "Guias", href: "/pt-br/guias/" }, { t: "Central de ajuda", href: "/pt-br/ayuda/" }, { t: "Casos de sucesso", href: "/pt-br/#contacto" }],
       sk: "Suporte", secondary: [{ t: "Contato", href: "/pt-br/#contacto", arrow: true }] },
@@ -179,10 +179,16 @@
       '<svg viewBox="0 0 24 24" fill="none"><path d="m6 9 6 6 6-6" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"/></svg></button>' +
       '<div class="mm-dlinks" hidden>' + [...m.primary, ...m.secondary].map((l) => '<a href="' + l.href + '">' + ariaHL(l.t) + "</a>").join("") + "</div></div>"
     ).join("");
-    burger.addEventListener("click", () => {
-      const o = drawer.classList.toggle("open");
+    const setOpen = (o) => {
+      drawer.classList.toggle("open", o);
       burger.setAttribute("aria-expanded", o ? "true" : "false");
-    });
+      document.documentElement.classList.toggle("mm-lock", o);
+    };
+    burger.addEventListener("click", () => setOpen(!drawer.classList.contains("open")));
+    $$("a", drawer).forEach((a) => a.addEventListener("click", () => setOpen(false)));
+    const wide = window.matchMedia("(min-width: 1024px)");
+    const onWide = () => { if (wide.matches) setOpen(false); };
+    if (wide.addEventListener) wide.addEventListener("change", onWide); else wide.addListener(onWide);
     $$(".mm-dbtn", drawer).forEach((b) => b.addEventListener("click", () => {
       const links = b.nextElementSibling, o = b.classList.toggle("open");
       b.setAttribute("aria-expanded", o ? "true" : "false");

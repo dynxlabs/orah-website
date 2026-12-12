@@ -143,3 +143,6 @@
 ### 2026-12-11 — Tabla «Comparar planes» — Hecho
 - Nueva sección `#comparar` en la home (ES/EN/PT), tras mockup aprobado por Arois: los 5 planes lado a lado con el estilo de Precios, relleno continuo por columna, toggle Mensual/Anual y selector de plan en móvil. Menú Precios → «Comparar planes» restaurado hacia `/#comparar`. Detalle en `BITACORA.md` (2026-12-11).
 
+### 2026-12-12 — Menú del header corregido (móvil + Precios) — Hecho
+- Menú móvil a pantalla completa, con el fondo bloqueado y cierre al tocar un enlace. En Precios se quitaron los duplicados: queda Ver planes · Comparar planes / ¿Dudas? → Preguntas frecuentes. Detalle en `BITACORA.md` (2026-12-12).
+
