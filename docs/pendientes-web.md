@@ -151,3 +151,4 @@
 
 ### 2026-12-13 — SEO: títulos, descripciones, datos estructurados y «orah.app» — Hecho
 - Portadas ES/EN/PT con título y descripción por categoría (solo funciones disponibles), JSON-LD (Organization + WebSite + SoftwareApplication) y «app.useorah.com» en la maqueta de 12 páginas. Pendiente fuera del código: Google Search Console y perfiles externos (LinkedIn, Product Hunt, G2/Capterra). Detalle en `BITACORA.md` (2026-12-13).
+- Publicado y validado con la prueba de resultados enriquecidos de Google (1 elemento válido). Se quitó `priceSpecification` (Google no lo reconocía). `aggregateRating` queda pendiente hasta tener reseñas reales.
