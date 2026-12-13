@@ -110,7 +110,7 @@
       sk: "Seu segmento não está aqui?", secondary: [{ t: "Vamos conversar", href: "/pt-br/#contacto", arrow: true }] },
     { id: "precios", label: "Preços", pk: "Planos",
       primary: [{ t: "Ver planos", href: "/pt-br/#precios" }, { t: "Comparar planos", href: "/pt-br/#comparar" }],
-      sk: "Dúvidas", secondary: [{ t: "Perguntas frequentes", href: "/pt-br/ayuda/#faq", arrow: true }] },
+      sk: "", secondary: [] },
     { id: "recursos", label: "Recursos", pk: "Aprenda",
       primary: [{ t: "Guias", href: "/pt-br/guias/" }, { t: "Central de ajuda", href: "/pt-br/ayuda/" }, { t: "Casos de sucesso", href: "/pt-br/#contacto" }],
       sk: "Suporte", secondary: [{ t: "Contato", href: "/pt-br/#contacto", arrow: true }] },
@@ -127,7 +127,7 @@
       const sec = m.secondary.map((l) => '<a href="' + l.href + '" class="mm-s-link' + (l.arrow ? "" : " mm-s-sub") + '">' + ariaHL(l.t) + (l.arrow ? ARROW : "") + "</a>").join("");
       inner.innerHTML =
         '<div class="mm-col-p"><div class="mm-kick">' + m.pk + '</div><div class="mm-plinks">' + prim + "</div></div>" +
-        '<div class="mm-col-s"><div class="mm-kick">' + m.sk + '</div><div class="mm-slinks">' + sec + "</div></div>";
+        (m.secondary.length ? '<div class="mm-col-s"><div class="mm-kick">' + m.sk + '</div><div class="mm-slinks">' + sec + "</div></div>" : "");
     }
     function show(id) {
       open = id; render(id);
@@ -177,7 +177,8 @@
     drawer.innerHTML = MENU.map((m) =>
       '<div class="mm-dsec"><button type="button" class="mm-dbtn" data-d="' + m.id + '" aria-expanded="false">' + m.label +
       '<svg viewBox="0 0 24 24" fill="none"><path d="m6 9 6 6 6-6" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"/></svg></button>' +
-      '<div class="mm-dlinks" hidden>' + [...m.primary, ...m.secondary].map((l) => '<a href="' + l.href + '">' + ariaHL(l.t) + "</a>").join("") + "</div></div>"
+      '<div class="mm-dlinks" hidden>' + m.primary.map((l) => '<a href="' + l.href + '">' + ariaHL(l.t) + "</a>").join("") +
+      (m.secondary.length ? '<div class="mm-dsub"><span class="mm-dkick">' + m.sk + '</span>' + m.secondary.map((l) => '<a href="' + l.href + '" class="mm-darrow">' + ariaHL(l.t) + ARROW + "</a>").join("") + "</div>" : "") + "</div></div>"
     ).join("");
     const setOpen = (o) => {
       drawer.classList.toggle("open", o);

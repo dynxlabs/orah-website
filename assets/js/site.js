@@ -110,7 +110,7 @@
       sk: "¿No está tu rubro?", secondary: [{ t: "Hablemos", href: "/#contacto", arrow: true }] },
     { id: "precios", label: "Precios", pk: "Planes",
       primary: [{ t: "Ver planes", href: "/#precios" }, { t: "Comparar planes", href: "/#comparar" }],
-      sk: "¿Dudas?", secondary: [{ t: "Preguntas frecuentes", href: "/ayuda/#faq", arrow: true }] },
+      sk: "", secondary: [] },
     { id: "recursos", label: "Recursos", pk: "Aprende",
       primary: [{ t: "Guías", href: "/guias/" }, { t: "Centro de ayuda", href: "/ayuda/" }, { t: "Casos de éxito", href: "/#contacto" }],
       sk: "Soporte", secondary: [{ t: "Contacto", href: "/#contacto", arrow: true }] },
@@ -127,7 +127,7 @@
       const sec = m.secondary.map((l) => '<a href="' + l.href + '" class="mm-s-link' + (l.arrow ? "" : " mm-s-sub") + '">' + ariaHL(l.t) + (l.arrow ? ARROW : "") + "</a>").join("");
       inner.innerHTML =
         '<div class="mm-col-p"><div class="mm-kick">' + m.pk + '</div><div class="mm-plinks">' + prim + "</div></div>" +
-        '<div class="mm-col-s"><div class="mm-kick">' + m.sk + '</div><div class="mm-slinks">' + sec + "</div></div>";
+        (m.secondary.length ? '<div class="mm-col-s"><div class="mm-kick">' + m.sk + '</div><div class="mm-slinks">' + sec + "</div></div>" : "");
     }
     function show(id) {
       open = id; render(id);
@@ -177,7 +177,8 @@
     drawer.innerHTML = MENU.map((m) =>
       '<div class="mm-dsec"><button type="button" class="mm-dbtn" data-d="' + m.id + '" aria-expanded="false">' + m.label +
       '<svg viewBox="0 0 24 24" fill="none"><path d="m6 9 6 6 6-6" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"/></svg></button>' +
-      '<div class="mm-dlinks" hidden>' + [...m.primary, ...m.secondary].map((l) => '<a href="' + l.href + '">' + ariaHL(l.t) + "</a>").join("") + "</div></div>"
+      '<div class="mm-dlinks" hidden>' + m.primary.map((l) => '<a href="' + l.href + '">' + ariaHL(l.t) + "</a>").join("") +
+      (m.secondary.length ? '<div class="mm-dsub"><span class="mm-dkick">' + m.sk + '</span>' + m.secondary.map((l) => '<a href="' + l.href + '" class="mm-darrow">' + ariaHL(l.t) + ARROW + "</a>").join("") + "</div>" : "") + "</div></div>"
     ).join("");
     const setOpen = (o) => {
       drawer.classList.toggle("open", o);

@@ -146,3 +146,6 @@
 ### 2026-12-12 — Menú del header corregido (móvil + Precios) — Hecho
 - Menú móvil a pantalla completa, con el fondo bloqueado y cierre al tocar un enlace. En Precios se quitaron los duplicados: queda Ver planes · Comparar planes / ¿Dudas? → Preguntas frecuentes. Detalle en `BITACORA.md` (2026-12-12).
 
+### 2026-12-13 — Menú: Precios sin FAQ y enlaces de apoyo separados en móvil — Hecho
+- Precios queda «Ver planes · Comparar planes». En móvil, el enlace de apoyo de cada sección va separado, con su pregunta encima (como en escritorio). Detalle en `BITACORA.md` (2026-12-13).
+
