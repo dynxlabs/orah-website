@@ -330,5 +330,18 @@
   el.querySelector('.lang-hint-go').addEventListener('click', function () { choose(want); });
   el.querySelector('.lang-hint-x').addEventListener('click', function () { choose(page); hide(); });
   document.body.appendChild(el);
+  // Alinear la tarjeta a pixeles fisicos (pantallas escaladas 125/150 %): evita texto borroso.
+  function snap() {
+    el.style.right = ''; el.style.top = ''; el.style.width = '';
+    var d = window.devicePixelRatio || 1, cs = getComputedStyle(el);
+    el.style.width = Math.ceil(el.getBoundingClientRect().width) + 'px';
+    var t = el.querySelector('.lang-hint-t').getBoundingClientRect();
+    var fx = t.left * d - Math.round(t.left * d), fy = t.top * d - Math.round(t.top * d);
+    el.style.right = (parseFloat(cs.right) + fx / d) + 'px';
+    el.style.top = (parseFloat(cs.top) - fy / d) + 'px';
+  }
+  snap();
+  if (document.fonts && document.fonts.ready) document.fonts.ready.then(snap);
+  window.addEventListener('resize', snap);
   setTimeout(function () { el.classList.add('visible'); }, 700);
 })();
