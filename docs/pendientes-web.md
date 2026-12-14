@@ -28,6 +28,11 @@
 - **Actualización (2026-12-06):** la política de privacidad ya está **publicada** (WEB-08), así que ese bloqueante queda resuelto; si se hace con formulario propio, falta aún el CAPTCHA/anti-spam (ver WEB-14).
 - Estado: **pendiente (diferido)** · Prioridad: normal.
 
+### SEO-01 · Ficha de Orah para Google (datos de la organización)
+**Decisión de Arois (2026-12-14):** se deja para **cuando Orah esté lista por completo**.
+- Alcance: completar el JSON-LD de las portadas (logo, redes por país, datos de la empresa), revisando antes con Arois qué datos incluir y cuáles sobran.
+- Estado: **pendiente (diferido)** · Prioridad: normal.
+
 ### WEB-11 · Casos de éxito
 **Decisión de Arois (2026-12-06):** diferido hasta tener clientes reales.
 
