@@ -289,3 +289,46 @@
     if (m && C[m[1]]) apply(m[1]);
   }).catch(function () {});
 })();
+
+/* ===== Sugerencia de idioma: segun el idioma del navegador; nunca redirige ===== */
+(function () {
+  var KEY = 'orah-lang-choice';
+  var T = {
+    'es': { t: 'Este sitio también está en español.', b: 'Ver en español', x: 'Cerrar' },
+    'en': { t: 'This site is also available in English.', b: 'View in English', x: 'Close' },
+    'pt-br': { t: 'Este site também está em português.', b: 'Ver em português', x: 'Fechar' }
+  };
+  var page = (document.documentElement.lang || 'es').toLowerCase();
+  function choose(v) { try { localStorage.setItem(KEY, v); } catch (e) {} }
+  // Elegir idioma en el selector cuenta como decision.
+  document.querySelectorAll('#mm-langsw a[hreflang]').forEach(function (a) {
+    a.addEventListener('click', function () { choose(a.getAttribute('hreflang')); });
+  });
+  var saved = null; try { saved = localStorage.getItem(KEY); } catch (e) {}
+  if (saved) return;
+  if (/\/404(\.html)?$/.test(location.pathname)) return;
+  var forced = window.__orahNavLang;
+  var langs = forced ? [forced] : (navigator.languages && navigator.languages.length ? navigator.languages : [navigator.language || '']);
+  var want = null;
+  for (var i = 0; i < langs.length; i++) {
+    var l = String(langs[i]).toLowerCase();
+    var k = l.indexOf('pt') === 0 ? 'pt-br' : l.indexOf('en') === 0 ? 'en' : l.indexOf('es') === 0 ? 'es' : null;
+    if (k) { want = k; break; }
+  }
+  if (!want || want === page) return;
+  var alt = document.querySelector('link[rel="alternate"][hreflang="' + want + '"]');
+  if (!alt) return;
+  var href = new URL(alt.getAttribute('href'), location.href); href = href.pathname + location.hash;
+  var tx = T[want];
+  var el = document.createElement('div');
+  el.className = 'lang-hint'; el.setAttribute('role', 'region'); el.setAttribute('aria-label', tx.t); el.lang = want === 'pt-br' ? 'pt-BR' : want;
+  el.innerHTML = '<svg class="lang-hint-ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9.5"/><path d="M2.5 12h19M12 2.5c2.6 2.8 3.9 6 3.9 9.5S14.6 18.7 12 21.5C9.4 18.7 8.1 15.5 8.1 12S9.4 5.3 12 2.5z"/></svg>'
+    + '<p class="lang-hint-t">' + tx.t + '</p>'
+    + '<a class="lang-hint-go" href="' + href + '" hreflang="' + want + '">' + tx.b + '</a>'
+    + '<button type="button" class="lang-hint-x" aria-label="' + tx.x + '"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18"/></svg></button>';
+  function hide() { el.classList.remove('visible'); setTimeout(function () { if (el.parentNode) el.parentNode.removeChild(el); }, 320); }
+  el.querySelector('.lang-hint-go').addEventListener('click', function () { choose(want); });
+  el.querySelector('.lang-hint-x').addEventListener('click', function () { choose(page); hide(); });
+  document.body.appendChild(el);
+  setTimeout(function () { el.classList.add('visible'); }, 700);
+})();

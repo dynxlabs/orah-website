@@ -669,3 +669,17 @@ p, li{text-wrap:pretty;}
 .ftr-extra a { font-size: 14px; color: var(--muted); text-decoration: none; transition: color .2s ease; }
 .ftr-extra a:hover { color: var(--acc-text); }
 .ftr-extra a:focus-visible { color: var(--link-hover); }
+
+/* ===== Sugerencia de idioma (no redirige) ===== */
+.lang-hint { position: fixed; top: 76px; right: clamp(16px, 5vw, 72px); z-index: 990; display: flex; align-items: center; gap: 12px; max-width: min(460px, calc(100vw - 32px)); padding: 10px 10px 10px 16px; border-radius: 14px; background: var(--surface); border: 1px solid color-mix(in srgb, var(--acc) 28%, var(--line)); box-shadow: 0 1px 2px rgba(8, 27, 35, .06), 0 12px 28px -14px rgba(8, 27, 35, .32); opacity: 0; transform: translateY(-8px); transition: opacity .3s var(--ease-out, ease), transform .3s var(--ease-out, ease); }
+.lang-hint.visible { opacity: 1; transform: none; }
+.lang-hint-ic { width: 18px; height: 18px; flex: none; color: var(--acc-text); }
+.lang-hint-t { margin: 0; font-size: 13px; line-height: 1.4; color: var(--ink2); }
+.lang-hint-go { flex: none; padding: 8px 14px; border-radius: 999px; background: var(--acc); color: #fff; font-size: 12.5px; font-weight: 700; text-decoration: none; white-space: nowrap; transition: background .2s ease, transform .16s var(--ease-out, ease); }
+.lang-hint-go:active { transform: scale(.97); }
+.lang-hint-x { flex: none; display: grid; place-items: center; width: 30px; height: 30px; border: 0; border-radius: 50%; background: transparent; color: var(--muted); cursor: pointer; font: inherit; }
+.lang-hint-x:hover, .lang-hint-x:focus-visible { color: var(--ink); background: color-mix(in srgb, var(--ink) 6%, transparent); }
+.lang-hint-x svg { width: 14px; height: 14px; }
+@media (hover: hover) and (pointer: fine) { .lang-hint-go:hover { background: color-mix(in srgb, var(--acc) 88%, black); } }
+@media (max-width: 640px) { .lang-hint { left: 12px; right: 12px; top: 72px; max-width: none; } .lang-hint-t { font-size: 12.5px; } }
+@media (prefers-reduced-motion: reduce) { .lang-hint, .lang-hint-go { transition: none; } }
