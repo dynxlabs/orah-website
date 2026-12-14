@@ -155,3 +155,6 @@
 
 ### 2026-12-14 — «Comparar planes» con vista previa desplegable — Hecho
 - La comparación de la home se muestra recortada, con desvanecido y el botón «Ver comparación completa». La celda vacía de la tabla ahora dice «Qué incluye cada plan · 15 características». Detalle en `BITACORA.md` (2026-12-14).
+
+### 2026-12-14 — Ruta de navegación, WhatsApp EN/PT, contacto por país y columna legal — Hecho
+- BreadcrumbList en 15 páginas más y corrección de los datos de Rubros EN/PT. Mensajes de WhatsApp traducidos. Pie de página: Instagram y «Contacto» según el país (11 países), columna «Términos y políticas» como dynxlabs.com con Contacto y FAQ. Enlaces de las páginas 404 corregidos. Detalle en `BITACORA.md` (2026-12-14).

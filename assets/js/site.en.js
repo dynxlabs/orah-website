@@ -269,3 +269,23 @@
   }
   if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', init); else init();
 })();
+
+/* ===== Contacto por pais: Instagram y correo segun el pais del visitante ===== */
+(function () {
+  var C = {'CL': ['orah.chile', 'chile'], 'AR': ['orah.argentina', 'argentina'], 'CO': ['orah.colombia', 'colombia'], 'VE': ['orah.venezuela', 'venezuela'], 'PA': ['orah.panama', 'panama'], 'MX': ['orah.mexico', 'mexico'], 'US': ['orah.estadosunidos', 'usa'], 'BR': ['orah.brasil', 'brasil'], 'PE': ['orah.peru', 'peru'], 'UY': ['orah.uruguay', 'uruguay'], 'DO': ['orah.republicadominicana', 'dominicana']};
+  var DEF = { 'es': 'CL', 'en': 'US', 'pt-BR': 'BR' };
+  function apply(code) {
+    var c = C[code] || C[DEF[document.documentElement.lang] || 'CL'];
+    var ig = 'https://www.instagram.com/' + c[0] + '/';
+    var mail = c[1] + '@useorah.com';
+    document.querySelectorAll('[data-orah-ig]').forEach(function (a) { a.href = ig; });
+    document.querySelectorAll('[data-orah-mail]').forEach(function (a) { a.href = 'mailto:' + mail; });
+  }
+  window.orahApplyCountry = apply;
+  if (!document.querySelector('[data-orah-ig],[data-orah-mail]')) return;
+  if (typeof fetch !== 'function') return;
+  fetch('/cdn-cgi/trace', { cache: 'no-store' }).then(function (r) { return r.ok ? r.text() : ''; }).then(function (t) {
+    var m = /(?:^|\n)loc=([A-Z]{2})/.exec(t || '');
+    if (m && C[m[1]]) apply(m[1]);
+  }).catch(function () {});
+})();

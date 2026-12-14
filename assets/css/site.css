@@ -663,3 +663,9 @@ p, li{text-wrap:pretty;}
 .wa-body{height:340px;overflow:hidden;align-content:start;}
 .phone-peek{position:relative;overflow:hidden;height:412px;padding:0 11px;margin:0 -11px;}
 #prd-screen-body:has(.ip){overflow:hidden;height:412px;padding:0 11px;margin:0 -11px;}
+
+/* ===== Contacto por pais (pie de pagina, mismo patron que dynxlabs.com) ===== */
+.ftr-extra { display: flex; flex-direction: column; gap: 11px; margin-top: 16px; padding-top: 16px; border-top: 1px solid var(--line); }
+.ftr-extra a { font-size: 14px; color: var(--muted); text-decoration: none; transition: color .2s ease; }
+.ftr-extra a:hover { color: var(--acc-text); }
+.ftr-extra a:focus-visible { color: var(--link-hover); }
