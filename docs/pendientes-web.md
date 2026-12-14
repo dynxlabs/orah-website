@@ -152,3 +152,6 @@
 ### 2026-12-13 — SEO: títulos, descripciones, datos estructurados y «orah.app» — Hecho
 - Portadas ES/EN/PT con título y descripción por categoría (solo funciones disponibles), JSON-LD (Organization + WebSite + SoftwareApplication) y «app.useorah.com» en la maqueta de 12 páginas. Pendiente fuera del código: Google Search Console y perfiles externos (LinkedIn, Product Hunt, G2/Capterra). Detalle en `BITACORA.md` (2026-12-13).
 - Publicado y validado con la prueba de resultados enriquecidos de Google (1 elemento válido). Se quitó `priceSpecification` (Google no lo reconocía). `aggregateRating` queda pendiente hasta tener reseñas reales.
+
+### 2026-12-14 — «Comparar planes» con vista previa desplegable — Hecho
+- La comparación de la home se muestra recortada, con desvanecido y el botón «Ver comparación completa». La celda vacía de la tabla ahora dice «Qué incluye cada plan · 15 características». Detalle en `BITACORA.md` (2026-12-14).

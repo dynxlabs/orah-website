@@ -337,6 +337,32 @@
   ]
 }
   </script>
+<style id="cmp-peek-style">
+  /* ===== Comparar planes: vista previa desplegable ===== */
+  .cmp-peek{position:relative;overflow:hidden;transition:height .41s cubic-bezier(.24,1,.4,1);}
+  .cmp-peek.is-closing{transition:height .3s cubic-bezier(.4,0,1,1);}
+  .cmp-peek.no-anim{transition:none;}
+  .cmp-peek-fade{position:absolute;z-index:1;left:0;right:0;bottom:0;height:150px;pointer-events:none;background:linear-gradient(to bottom,transparent 0%,color-mix(in srgb,var(--page,#f4f7f8) 70%,transparent) 45%,var(--page,#f4f7f8) 80%);transition:opacity .3s ease;}
+  .cmp-peek.is-open .cmp-peek-fade{opacity:0;}
+  .cmp-peek-hit{position:absolute;inset:0;z-index:2;cursor:pointer;}
+  .cmp-peek.is-open .cmp-peek-hit{display:none;}
+  .cmp-peek-bar{position:relative;z-index:3;display:flex;justify-content:center;margin:-34px 0 0;padding:0 20px clamp(64px,8vw,96px);background:var(--page,#f4f7f8);}
+  .cmp-peek.is-open + .cmp-peek-bar{margin-top:0;}
+  .cmp-peek-btn{display:inline-flex;align-items:center;gap:10px;padding:15px 26px;border:0;border-radius:999px;cursor:pointer;font:inherit;font-size:15px;font-weight:700;color:#fff;background:var(--acc,#0e5a64);box-shadow:0 12px 26px -10px color-mix(in srgb,var(--acc,#0e5a64) 70%,transparent);transition:transform .175s cubic-bezier(.24,1,.4,1),background .2s ease,box-shadow .2s ease;}
+  .cmp-peek-btn:active{transform:scale(.97);}
+  .cmp-peek-btn:focus-visible{outline:2px solid var(--acc-text,#0d5e69);outline-offset:3px;}
+  .cmp-peek-ic{width:17px;height:17px;flex:none;transition:transform .41s cubic-bezier(.24,1,.4,1);}
+  .cmp-peek-btn[aria-expanded="true"] .cmp-peek-ic{transform:rotate(180deg);}
+  @media (hover:hover) and (pointer:fine){.cmp-peek-btn:hover{transform:translateY(-2px);background:color-mix(in srgb,var(--acc,#0e5a64) 88%,black);}}
+  .cmp-peek:not(.is-open) .cmp-section{padding-bottom:0;}
+  @media (prefers-reduced-motion:reduce){.cmp-peek,.cmp-peek.is-closing,.cmp-peek-fade,.cmp-peek-btn,.cmp-peek-ic{transition:none;}}
+</style>
+<style id="cmp-corner-style">
+  .cmp-hfeat.cmp-corner{display:flex;flex-direction:column;align-items:flex-start;justify-content:flex-start;padding:30px 14px 22px 4px;}
+  .cmp-corner-t{margin:9px 0 0;font-size:20px;font-weight:800;line-height:1.15;letter-spacing:-.02em;color:var(--_ink);}
+  .cmp-corner-s{margin:6px 0 0;font-size:12.5px;font-weight:600;line-height:1.45;color:var(--_muted);}
+  @media (max-width:760px){.cmp-hfeat.cmp-corner{padding:22px 10px 18px 2px;}.cmp-corner-t{font-size:18px;}}
+</style>
 <style id="cmp-style">
   /* ===== Comparar planes (#comparar) — usa los tokens de .pri-section ===== */
   .cmp-section{border-top:0;padding-top:0;scroll-margin-top:96px;}
@@ -853,6 +879,7 @@
 
 
 <!-- cmp:start -->
+<div class="cmp-peek" id="comparar-peek"><div class="cmp-peek-in">
 <section class="pri-section cmp-section" id="comparar" aria-labelledby="cmp-heading">
   <div class="pri-inner">
     <header class="pri-intro">
@@ -871,7 +898,7 @@
     <div class="cmp-scroll" role="region" aria-label="Comparação de planos" tabindex="0">
       <div class="cmp">
         <div class="cmp-fill tone-l" data-p="0" aria-hidden="true" style="grid-row:1 / 17;grid-column:2"></div><div class="cmp-fill tone-d" data-p="1" aria-hidden="true" style="grid-row:1 / 17;grid-column:3"></div><div class="cmp-fill cmp-popcard" data-p="2" aria-hidden="true" style="grid-row:1 / 17;grid-column:4"></div><div class="cmp-fill tone-d" data-p="3" aria-hidden="true" style="grid-row:1 / 17;grid-column:5"></div><div class="cmp-fill tone-l" data-p="4" aria-hidden="true" style="grid-row:1 / 17;grid-column:6"></div>
-        <div class="cmp-hfeat" style="grid-row:1;grid-column:1"></div><div class="cmp-hplan" data-p="0" style="grid-row:1;grid-column:2"><span class="pri-role">Centralize</span><h3 class="pri-name cmp-name">Core</h3><p class="pri-tag cmp-tag">Para profissionais que estão começando.</p><div class="cmp-pricebox"><div class="pri-price"><span class="pri-amt cmp-amt" data-annual="R$47" data-monthly="R$59">R$47</span></div><div class="pri-per cmp-per">BRL/mês</div><div class="pri-per cmp-bill">cobrado anualmente</div></div><a href="#contacto" class="pri-btn cmp-btn">Contratar agora</a></div><div class="cmp-hplan" data-p="1" style="grid-row:1;grid-column:3"><span class="pri-role">Coordene</span><h3 class="pri-name cmp-name">Sync</h3><p class="pri-tag cmp-tag">Para equipes pequenas.</p><div class="cmp-pricebox"><div class="pri-price"><span class="pri-amt cmp-amt" data-annual="R$95" data-monthly="R$119">R$95</span></div><div class="pri-per cmp-per">BRL/mês</div><div class="pri-per cmp-bill">cobrado anualmente</div></div><a href="#contacto" class="pri-btn cmp-btn">Contratar agora</a></div><div class="cmp-hplan pop" data-p="2" style="grid-row:1;grid-column:4"><div class="pri-badge-top"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg> Mais recomendado</div><span class="pri-role">Automatize</span><h3 class="pri-name cmp-name">Nexus</h3><p class="pri-tag cmp-tag">Para delegar o agendamento à IA.</p><div class="cmp-pricebox"><div class="pri-price"><span class="pri-amt cmp-amt" data-annual="R$159" data-monthly="R$199">R$159</span></div><div class="pri-per cmp-per">BRL/mês</div><div class="pri-per cmp-bill">cobrado anualmente</div></div><a href="#contacto" class="pri-btn cmp-btn">Contratar agora</a></div><div class="cmp-hplan" data-p="3" style="grid-row:1;grid-column:5"><span class="pri-role">Escale</span><h3 class="pri-name cmp-name">Quantum</h3><p class="pri-tag cmp-tag">Para clínicas e alto volume.</p><div class="cmp-pricebox"><div class="pri-price"><span class="pri-amt cmp-amt" data-annual="R$279" data-monthly="R$349">R$279</span></div><div class="pri-per cmp-per">BRL/mês</div><div class="pri-per cmp-bill">cobrado anualmente</div></div><a href="#contacto" class="pri-btn cmp-btn">Contratar agora</a></div><div class="cmp-hplan" data-p="4" style="grid-row:1;grid-column:6"><span class="pri-role">Integre</span><h3 class="pri-name cmp-name">Enterprise</h3><p class="pri-tag cmp-tag">Para franquias e grande escala.</p><div class="cmp-pricebox"><div class="pri-price"><span class="pri-amt sm cmp-amt-sm">Sob medida</span></div><div class="pri-per cmp-per">conforme unidades e volume</div><div class="pri-per cmp-bill" aria-hidden="true">&nbsp;</div></div><a href="#contacto" class="pri-btn cmp-btn">Fale conosco</a></div>
+        <div class="cmp-hfeat cmp-corner" style="grid-row:1;grid-column:1"><span class="pri-role">Em detalhe</span><p class="cmp-corner-t">O que cada plano inclui</p><p class="cmp-corner-s">15 recursos, lado a lado</p></div><div class="cmp-hplan" data-p="0" style="grid-row:1;grid-column:2"><span class="pri-role">Centralize</span><h3 class="pri-name cmp-name">Core</h3><p class="pri-tag cmp-tag">Para profissionais que estão começando.</p><div class="cmp-pricebox"><div class="pri-price"><span class="pri-amt cmp-amt" data-annual="R$47" data-monthly="R$59">R$47</span></div><div class="pri-per cmp-per">BRL/mês</div><div class="pri-per cmp-bill">cobrado anualmente</div></div><a href="#contacto" class="pri-btn cmp-btn">Contratar agora</a></div><div class="cmp-hplan" data-p="1" style="grid-row:1;grid-column:3"><span class="pri-role">Coordene</span><h3 class="pri-name cmp-name">Sync</h3><p class="pri-tag cmp-tag">Para equipes pequenas.</p><div class="cmp-pricebox"><div class="pri-price"><span class="pri-amt cmp-amt" data-annual="R$95" data-monthly="R$119">R$95</span></div><div class="pri-per cmp-per">BRL/mês</div><div class="pri-per cmp-bill">cobrado anualmente</div></div><a href="#contacto" class="pri-btn cmp-btn">Contratar agora</a></div><div class="cmp-hplan pop" data-p="2" style="grid-row:1;grid-column:4"><div class="pri-badge-top"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg> Mais recomendado</div><span class="pri-role">Automatize</span><h3 class="pri-name cmp-name">Nexus</h3><p class="pri-tag cmp-tag">Para delegar o agendamento à IA.</p><div class="cmp-pricebox"><div class="pri-price"><span class="pri-amt cmp-amt" data-annual="R$159" data-monthly="R$199">R$159</span></div><div class="pri-per cmp-per">BRL/mês</div><div class="pri-per cmp-bill">cobrado anualmente</div></div><a href="#contacto" class="pri-btn cmp-btn">Contratar agora</a></div><div class="cmp-hplan" data-p="3" style="grid-row:1;grid-column:5"><span class="pri-role">Escale</span><h3 class="pri-name cmp-name">Quantum</h3><p class="pri-tag cmp-tag">Para clínicas e alto volume.</p><div class="cmp-pricebox"><div class="pri-price"><span class="pri-amt cmp-amt" data-annual="R$279" data-monthly="R$349">R$279</span></div><div class="pri-per cmp-per">BRL/mês</div><div class="pri-per cmp-bill">cobrado anualmente</div></div><a href="#contacto" class="pri-btn cmp-btn">Contratar agora</a></div><div class="cmp-hplan" data-p="4" style="grid-row:1;grid-column:6"><span class="pri-role">Integre</span><h3 class="pri-name cmp-name">Enterprise</h3><p class="pri-tag cmp-tag">Para franquias e grande escala.</p><div class="cmp-pricebox"><div class="pri-price"><span class="pri-amt sm cmp-amt-sm">Sob medida</span></div><div class="pri-per cmp-per">conforme unidades e volume</div><div class="pri-per cmp-bill" aria-hidden="true">&nbsp;</div></div><a href="#contacto" class="pri-btn cmp-btn">Fale conosco</a></div>
         <div class="cmp-feat seg-first" style="grid-row:2;grid-column:1"><span>Página de reservas com sua marca</span></div><div class="cmp-c seg-first" data-p="0" style="grid-row:2;grid-column:2"><span class="cmp-chk" role="img" aria-label="Incluído"><svg viewBox="0 0 12 12" aria-hidden="true"><path d="M2 6.5 4.8 9.2 10 3"/></svg></span></div><div class="cmp-c seg-first" data-p="1" style="grid-row:2;grid-column:3"><span class="cmp-chk" role="img" aria-label="Incluído"><svg viewBox="0 0 12 12" aria-hidden="true"><path d="M2 6.5 4.8 9.2 10 3"/></svg></span></div><div class="cmp-c pop seg-first" data-p="2" style="grid-row:2;grid-column:4"><span class="cmp-chk" role="img" aria-label="Incluído"><svg viewBox="0 0 12 12" aria-hidden="true"><path d="M2 6.5 4.8 9.2 10 3"/></svg></span></div><div class="cmp-c seg-first" data-p="3" style="grid-row:2;grid-column:5"><span class="cmp-chk" role="img" aria-label="Incluído"><svg viewBox="0 0 12 12" aria-hidden="true"><path d="M2 6.5 4.8 9.2 10 3"/></svg></span></div><div class="cmp-c seg-first" data-p="4" style="grid-row:2;grid-column:6"><span class="cmp-chk" role="img" aria-label="Incluído"><svg viewBox="0 0 12 12" aria-hidden="true"><path d="M2 6.5 4.8 9.2 10 3"/></svg></span></div>
         <div class="cmp-feat" style="grid-row:3;grid-column:1"><span>Profissionais</span></div><div class="cmp-c" data-p="0" style="grid-row:3;grid-column:2"><span class="cmp-v">1</span></div><div class="cmp-c" data-p="1" style="grid-row:3;grid-column:3"><span class="cmp-v">Até 3</span></div><div class="cmp-c pop" data-p="2" style="grid-row:3;grid-column:4"><span class="cmp-v">Até 8</span></div><div class="cmp-c" data-p="3" style="grid-row:3;grid-column:5"><span class="cmp-v">Ilimitados</span></div><div class="cmp-c" data-p="4" style="grid-row:3;grid-column:6"><span class="cmp-v">Ilimitados</span></div>
         <div class="cmp-feat" style="grid-row:4;grid-column:1"><span>Unidades</span></div><div class="cmp-c" data-p="0" style="grid-row:4;grid-column:2"><span class="cmp-v">1</span></div><div class="cmp-c" data-p="1" style="grid-row:4;grid-column:3"><span class="cmp-v">1</span></div><div class="cmp-c pop" data-p="2" style="grid-row:4;grid-column:4"><span class="cmp-v">1</span></div><div class="cmp-c" data-p="3" style="grid-row:4;grid-column:5"><span class="cmp-v">Até 3</span></div><div class="cmp-c" data-p="4" style="grid-row:4;grid-column:6"><span class="cmp-v">Ilimitadas</span></div>
@@ -892,6 +919,8 @@
     <p class="pri-note">Preços em BRL. Todos os planos incluem atualizações contínuas e suporte. A <span class="aria-name">Aria</span>, os lembretes pelo WhatsApp e os pagamentos online chegam em breve.</p>
   </div>
 </section>
+</div><div class="cmp-peek-fade" aria-hidden="true"></div><div class="cmp-peek-hit" aria-hidden="true"></div></div>
+<div class="cmp-peek-bar"><button type="button" class="cmp-peek-btn" aria-expanded="false" aria-controls="comparar-peek" data-closed="Ver comparação completa" data-open="Ocultar comparação"><span class="cmp-peek-label">Ver comparação completa</span><svg class="cmp-peek-ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></button></div>
 <script>
 (function () {
   var sec = document.getElementById('comparar');
@@ -925,6 +954,80 @@
   }
   tabs.forEach(function (t) { t.addEventListener('click', function () { pick(t.dataset.sel); }); });
   pick('2');
+})();
+</script>
+<script id="cmp-peek-js">
+(function () {
+  var box = document.getElementById('comparar-peek');
+  var sec = document.getElementById('comparar');
+  var btn = document.querySelector('.cmp-peek-btn');
+  if (!box || !sec || !btn) return;
+  var inner = box.querySelector('.cmp-peek-in');
+  var label = btn.querySelector('.cmp-peek-label');
+  var hit = box.querySelector('.cmp-peek-hit');
+  var reduce = window.matchMedia('(prefers-reduced-motion: reduce)');
+  function peekHeight() {
+    var ref = sec.querySelector('.cmp-hplan:not(.m-hide) .cmp-tag') || sec.querySelector('.cmp-tag');
+    if (!ref) return 420;
+    return Math.round(ref.getBoundingClientRect().bottom - box.getBoundingClientRect().top + 56);
+  }
+  function setState(open) {
+    box.classList.toggle('is-open', open);
+    if (open) { inner.removeAttribute('inert'); } else { inner.setAttribute('inert', ''); }
+    btn.setAttribute('aria-expanded', open ? 'true' : 'false');
+    label.textContent = open ? btn.dataset.open : btn.dataset.closed;
+  }
+  function settle() { box.classList.remove('no-anim', 'is-closing'); }
+  function open(instant) {
+    if (box.classList.contains('is-open')) return;
+    var from = box.offsetHeight;
+    setState(true);
+    if (instant || reduce.matches) { box.style.height = ''; return; }
+    box.style.height = from + 'px';
+    var to = inner.scrollHeight;
+    requestAnimationFrame(function () { box.style.height = to + 'px'; });
+  }
+  function close() {
+    if (!box.classList.contains('is-open')) return;
+    var from = box.offsetHeight;
+    setState(false);
+    var to = peekHeight();
+    if (reduce.matches) { box.style.height = to + 'px'; return; }
+    box.classList.add('is-closing');
+    box.style.height = from + 'px';
+    requestAnimationFrame(function () { box.style.height = to + 'px'; });
+    var top = box.getBoundingClientRect().top;
+    if (top < 0) { window.scrollTo({ top: window.scrollY + top - 96, behavior: 'smooth' }); }
+  }
+  box.addEventListener('transitionend', function (e) {
+    if (e.target !== box || e.propertyName !== 'height') return;
+    if (box.classList.contains('is-open')) { box.style.height = ''; }
+    settle();
+  });
+  function initClosed() {
+    box.classList.add('no-anim');
+    setState(false);
+    box.style.height = peekHeight() + 'px';
+    requestAnimationFrame(settle);
+  }
+  initClosed();
+  var rp = (document.fonts && document.fonts.ready) ? document.fonts.ready : Promise.resolve();
+  rp.then(function () { if (!box.classList.contains('is-open')) { box.style.height = peekHeight() + 'px'; } });
+  window.addEventListener('resize', function () { if (!box.classList.contains('is-open')) { box.style.height = peekHeight() + 'px'; } });
+  btn.addEventListener('click', function () { if (box.classList.contains('is-open')) { close(); } else { open(false); } });
+  hit.addEventListener('click', function () { open(false); });
+  function goTo() { open(true); requestAnimationFrame(function () { sec.scrollIntoView({ block: 'start' }); }); }
+  if (location.hash === '#comparar') { goTo(); }
+  window.addEventListener('hashchange', function () { if (location.hash === '#comparar') goTo(); });
+  document.addEventListener('click', function (e) {
+    var a = e.target.closest && e.target.closest('a[href]');
+    if (!a) return;
+    var u = new URL(a.getAttribute('href'), location.href);
+    if (u.hash !== '#comparar' || u.pathname !== location.pathname) return;
+    e.preventDefault();
+    if (location.hash !== '#comparar') { history.pushState(null, '', '#comparar'); }
+    goTo();
+  });
 })();
 </script>
 <!-- cmp:end -->
